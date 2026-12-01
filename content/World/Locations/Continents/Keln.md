@@ -22,3 +22,8 @@ Queen [[Jeen Rollo]] of [[Kelar]], the neighboring country to the south, has sto
 - [[Porto Bella]]
 - [[Aurelia]]
 - [[Cuevas de Verde]]
+
+**In [[Mirelle]]**
+- [[Bresisis]]
+**In [[Marella]]**
+- [[Noria]]
