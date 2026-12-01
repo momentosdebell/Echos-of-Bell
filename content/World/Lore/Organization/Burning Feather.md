@@ -1,7 +1,7 @@
 ---
 Updated: 2026-10-28
 title:
-Campaign: "[[Homebrew/private/Ledger of Broken Vows/index|Echoes in the Dark]]"
+Campaign: "[[World/private/Ledger of Broken Vows/index|Echoes in the Dark]]"
 draft: false
 Links:
   - "[[The Cell]]"

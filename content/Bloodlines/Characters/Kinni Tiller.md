@@ -8,7 +8,7 @@ Img: "[[Kinni Tiller.jpeg]]"
 Race:
   - Elf
 Gender: Female
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Origin:
   - "[[Everfall]]"
   - "[[Dong]]"

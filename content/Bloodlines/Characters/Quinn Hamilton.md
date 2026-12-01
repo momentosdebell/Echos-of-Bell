@@ -9,7 +9,7 @@ Race:
   - Gnome
   - Dwarf
 Gender: Male
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Origin:
   - "[[Hamilton]]"
 Father: "[[Orin Hamilton]]"

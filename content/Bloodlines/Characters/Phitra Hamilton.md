@@ -8,7 +8,7 @@ Img:
 Race:
   - Halfling
 Gender: Female
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Origin:
   - "[[Tickelfoot]]"
 Father: "[[Eldar Tarrintel]]"

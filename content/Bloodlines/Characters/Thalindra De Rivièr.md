@@ -9,7 +9,7 @@ Race:
   - Elf
 Gender: Female
 Occupation: "[[World/Locations/Venues/River Royal|Winemaker]]"
-Residence: "[[Liora (Velen)]]"
+Residence: "[[Liora]]"
 Origin:
   - "[[De Rivièr]]"
 Partner: "[[Alerion De Rivièr]]"

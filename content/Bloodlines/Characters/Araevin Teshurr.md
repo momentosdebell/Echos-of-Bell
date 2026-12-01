@@ -9,7 +9,7 @@ Birth: 1001
 Death:
 Gender: Male
 Class: Sorcerer
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
 Father: "[[Aric Teshurr]]"

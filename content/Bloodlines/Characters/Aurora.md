@@ -8,7 +8,7 @@ Img: "[[Aurora.jpeg]]"
 Race:
   - Human
 Gender: Female
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Origin:
   - "[[Winterfrost]]"
   - "[[Hamilton]]"

@@ -7,7 +7,7 @@ title: Hef Dong
 Img: "[[Hef Dong]]"
 Race: Elf
 Gender: Male
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Origin:
   - "[[Everfall]]"
   - "[[Dong]]"

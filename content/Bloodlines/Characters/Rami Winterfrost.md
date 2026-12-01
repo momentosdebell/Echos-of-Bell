@@ -10,7 +10,7 @@ Race:
 Gender: Male
 Class: Bard
 Occupation: Musician
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Origin:
   - "[[Winterfrost]]"
 Father: "[[Samo Winterfrost]]"

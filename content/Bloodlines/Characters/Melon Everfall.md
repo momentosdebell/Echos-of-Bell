@@ -8,7 +8,7 @@ Img: "[[Mellon Everfall.jpeg]]"
 Race:
   - Elf
 Gender: Female
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
 Siblings:

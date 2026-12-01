@@ -8,7 +8,7 @@ Img: "[[King Theodemar Yllaris Everfall.jpeg]]"
 Race: Elf
 Gender: Male
 Occupation: King
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
   - "[[Yllaris]]"

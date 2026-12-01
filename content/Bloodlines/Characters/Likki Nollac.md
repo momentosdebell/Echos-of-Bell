@@ -10,7 +10,7 @@ Race:
 Gender: Female
 Class: Cleric
 Occupation: Spy
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Nollac]]"
 Father: "[[Lucy Nollac]]"

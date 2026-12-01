@@ -10,7 +10,7 @@ Race:
 Gender: Male
 Class: Artificer
 Occupation: Mechanic
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Origin:
   - "[[Hamilton]]"
   - "[[Nollac]]"

@@ -9,7 +9,7 @@ Race:
   - Goliath
 Gender: Female
 Class: Babarian
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Origin:
   - "[[Winterfrost]]"
 Father: "[[Samo Winterfrost]]"

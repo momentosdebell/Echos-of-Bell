@@ -8,7 +8,7 @@ Img: "[[Helga Nollac.jpeg]]"
 Race:
   - Human
 Gender: Female
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Nollac]]"
 Father: "[[Lucy Nollac]]"
@@ -17,7 +17,7 @@ Siblings:
   - "[[Likki Nollac]]"
 Partner: "[[John Von Je'Den]]"
 Children:
-  - "[[Lord Andross von Je'Den]]"
+  - "[[Andross von Je'Den]]"
 draft: false
 ---
 ![[Helga Nollac.jpeg]]

@@ -8,7 +8,7 @@ Img: "[[Caleb Fallow.png]]"
 Race:
   - Gnome
 Gender: Male
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Occupation: Student
 Origin:
   - "[[Hamilton]]"

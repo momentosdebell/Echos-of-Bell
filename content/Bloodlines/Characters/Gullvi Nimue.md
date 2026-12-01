@@ -8,7 +8,7 @@ Img: "[[Gullvi Tealeaf.jpeg]]"
 Race:
   - Firbolg
 Gender: Female
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Father: "[[Flow Windgust]]"
 Mother: "[[Safir Windgust]]"
 Siblings:

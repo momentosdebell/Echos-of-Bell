@@ -9,7 +9,7 @@ Death:
 Gender: Female
 Class: Paladin.
 Occupation: Pirate
-Residence: "[[Liora (Velen)]]"
+Residence: "[[Liora]]"
 draft: false
 ---
 

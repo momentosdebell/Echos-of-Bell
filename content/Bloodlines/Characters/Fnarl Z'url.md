@@ -9,7 +9,7 @@ Race:
   - Orc
 Gender: Male
 Occupation: Florist
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Partner: "[[Hef Dong]]"
 draft: false
 ---

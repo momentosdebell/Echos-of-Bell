@@ -9,7 +9,7 @@ Race:
   - Dwarf
   - Human
 Gender: Male
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Origin:
   - "[[Hamilton]]"
 Father: "[[Sean Christopher Hamilton II]]"

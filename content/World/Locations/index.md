@@ -18,7 +18,7 @@ When you write your own backstory, you need names, places, lore. Here you'll fin
 - [[World/Locations/Venues/River Royal]] - vinjard that produce vine for centuries.
 - [[World/Locations/Venues/Dynamic Office Of Reality]] - the best Magic shop in the Kingdom. 
 - [[World/Locations/Venues/The Seven Cats Inn]] - Country spread concern inn, first of its kind. 
-- Great Peak Gate in [[Ever Peak (Sundabar)]] - Land mark
-- Moonhall Gardens in [[Silvergrove City (Silverymoon)]] - An extra ordinarie garden.
-- Eternal Archive in [[Silvergrove City (Silverymoon)]] - the oldest library in the country.
+- Great Peak Gate in [[Ever Peak]] - Land mark
+- Moonhall Gardens in [[Silvergrove City]] - An extra ordinarie garden.
+- Eternal Archive in [[Silvergrove City]] - the oldest library in the country.
 ---

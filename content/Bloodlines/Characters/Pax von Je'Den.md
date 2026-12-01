@@ -9,12 +9,12 @@ Race:
   - Human
   - Elf
 Gender: Male
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Nollac]]"
   - "[[Everfall]]"
   - "[[Dong]]"
-Father: "[[Lord Andross von Je'Den]]"
+Father: "[[Andross von Je'Den]]"
 Mother: "[[Eiliss von Je'Den]]"
 Siblings:
   - "[[Hepzibah Smith]]"

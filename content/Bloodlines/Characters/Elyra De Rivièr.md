@@ -10,7 +10,7 @@ Race:
 Gender: Female
 Class: Sorcerer
 Occupation: Artist
-Residence: "[[Liora (Velen)]]"
+Residence: "[[Liora]]"
 Origin:
   - "[[De Rivièr]]"
 Father: "[[Alerion De Rivièr]]"

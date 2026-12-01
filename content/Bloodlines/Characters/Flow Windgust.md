@@ -9,7 +9,7 @@ Race:
   - Firbolg
 Gender: Male
 Class: Druid
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Partner: "[[Safir Windgust]]"
 Children:
   - "[[Gustav Ekblad]]"

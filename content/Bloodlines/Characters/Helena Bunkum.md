@@ -11,7 +11,7 @@ Race:
 Gender: Female
 Class: Rogue
 Occupation: Assasin
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Nollac]]"
   - "[[Hamilton]]"

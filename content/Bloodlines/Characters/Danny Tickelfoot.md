@@ -9,7 +9,7 @@ Race:
   - Halfling
   - Half-Elf
 Gender: Male
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Origin:
   - "[[Tickelfoot]]"
 Father: "[[Jami-Lee Wolfaxe]]"

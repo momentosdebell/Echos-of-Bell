@@ -7,7 +7,7 @@ title: Agnes Ekblad
 Race: Human
 Gender: Female
 Occupation: "[[World/Locations/Venues/The Shelf|Innkeeper]]"
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Father: "[[Agust Ekblad]]"
 Mother: "[[Bromhilda Winterfrost]]"
 Siblings:
@@ -22,7 +22,7 @@ Origin:
 ---
 ![[Agnes Ekblad.png]]
 ## 📜 Overview
-**Agnes Ekblad** is a tall, resilient human innkeeper in **[[Ever Peak (Sundabar)]]** and longtime proprietor of **[[World/Locations/Venues/The Shelf]]**. Inheriting her notable stature and grit from her Goliath grandmother, she spent decades transforming a century-old hillside home alongside her husband, **[[Gustav Ekblad]]** ("GusGus"). Warm, lively, and known to every guest by name, Agnes turned the tavern she inherited from her mother, **[[Bromhilda Winterfrost]]**, into a living time capsule of stories, comfort, and community.
+**Agnes Ekblad** is a tall, resilient human innkeeper in **[[Ever Peak]]** and longtime proprietor of **[[World/Locations/Venues/The Shelf]]**. Inheriting her notable stature and grit from her Goliath grandmother, she spent decades transforming a century-old hillside home alongside her husband, **[[Gustav Ekblad]]** ("GusGus"). Warm, lively, and known to every guest by name, Agnes turned the tavern she inherited from her mother, **[[Bromhilda Winterfrost]]**, into a living time capsule of stories, comfort, and community.
 
 ## 🎭 Personality
  Bubbly, warm, and tough-minded, Agnes combines a playful spark and welcoming hospitality with the stubborn grit inherited from her grandmother. She loves reminiscing about her youth and adventures with **[[Gustav Ekblad]]**, greets every guest by name, and stays steady through hard times.
@@ -32,7 +32,7 @@ Origin:
 
 **Upbringing** Agnes grew up in the hillside building that became **[[World/Locations/Venues/The Shelf]]** alongside her sister, **[[Aurora Ekblad|Aurora]]**, after their mother, **[[Bromhilda Winterfrost]]**, bought the house from the Moliner family. Agnes began helping out with the tavern around ten years old, learning early on how to keep a gathering place welcoming through hard work and care before inheriting the property from her mother.
 
-**Culture** Rooted in the tavern and village life of **[[Ever Peak (Sundabar)]]**, shaped by local history, and decades of shared stories around the hearth.
+**Culture** Rooted in the tavern and village life of **[[Ever Peak]]**, shaped by local history, and decades of shared stories around the hearth.
 
 **Education** Practical, hands-on experience in hospitality, tavern operations, and keeping **[[World/Locations/Venues/The Shelf]]** afloat through lean years and shifting times.
 
@@ -41,7 +41,7 @@ Origin:
 - **A living legacy:** Decades of work by Agnes and GusGus, adding the basement and balcony, updating rooms, and collecting souvenirs, murals, and guestbooks, turned the building into a landmark for the village.
 
 **Affiliations**
-- **[[World/Locations/Venues/The Shelf]]:** Longtime host and proprietor in **[[Ever Peak (Sundabar)]]**, supported for two months each year by apprentices **Pil** and **Rut** (the Rosenkrans sisters, in their thirties).
+- **[[World/Locations/Venues/The Shelf]]:** Longtime host and proprietor in **[[Ever Peak]]**, supported for two months each year by apprentices **Pil** and **Rut** (the Rosenkrans sisters, in their thirties).
 - **Ekblad / Winterfrost / Windgust Family:** Married to **[[Gustav Ekblad]]**, connecting her to her "child" **[[Princess Wiggles]]**, her mother **[[Bromhilda Winterfrost]]**, her sister **[[Aurora Ekblad|Aurora]]**, and her in-laws **[[Flow Windgust]]**, **[[Safir Windgust]]**, **[[Gullvi Nimue]]**, and **[[Sequoia]]**.
     
 

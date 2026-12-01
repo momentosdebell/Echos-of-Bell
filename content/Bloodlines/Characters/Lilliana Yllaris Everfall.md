@@ -8,7 +8,7 @@ Img: "[[Queen Lilliana Yllaris Everfall.jpeg]]"
 Race:
   - Elf
 Gender: Female
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Partner: "[[Theodemar Yllaris Everfall]]"
 Children:
   - "[[Lily Everfall]]"

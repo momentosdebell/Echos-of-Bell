@@ -1,1 +1,0 @@
-![[nuvamire.jpg]]

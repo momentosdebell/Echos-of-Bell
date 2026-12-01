@@ -9,7 +9,7 @@ Race:
   - Tiefling
 Gender: Male
 Occupation: "[[The Seven Cats Inn]]"
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 draft: false
 ---
 

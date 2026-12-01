@@ -9,7 +9,7 @@ Race:
   - Human
   - Dwarf
 Gender: Female
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Origin:
   - "[[Hamilton]]"
   - "[[McGlagen]]"

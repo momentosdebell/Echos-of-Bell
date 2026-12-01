@@ -10,7 +10,7 @@ Death: 1221
 Gender: Female
 Class: Sorcerer
 Occupation:
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
 Partner: "[[Isilnor Everfall]]"

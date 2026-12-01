@@ -11,7 +11,7 @@ Race:
 Gender: Female
 Class: Fighter
 Occupation: Viking
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Origin:
   - "[[Winterfrost]]"
   - "[[Hamilton]]"

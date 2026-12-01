@@ -8,7 +8,7 @@ Img: "[[Zoros Tiller.jpeg]]"
 Race:
   - Satyr
 Gender: Male
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Partner: "[[Kinni Tiller]]"
 Children:
   - "[[Kinto Tiller]]"

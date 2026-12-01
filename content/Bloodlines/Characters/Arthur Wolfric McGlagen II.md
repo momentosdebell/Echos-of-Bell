@@ -8,7 +8,7 @@ Img:
 Race:
   - Dwarf
 Gender: Male
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Occupation: Politician
 Origin:
   - "[[McGlagen]]"

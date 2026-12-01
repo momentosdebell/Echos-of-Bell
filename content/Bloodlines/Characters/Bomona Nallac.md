@@ -8,7 +8,7 @@ Img:
 Race:
   - Human
 Gender: Female
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Nollac]]"
 Partner: "[[Lucy Nollac]]"

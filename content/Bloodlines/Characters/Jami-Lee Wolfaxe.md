@@ -9,7 +9,7 @@ Race:
   - Half-Elf
 Gender: Male
 Occupation: Criminal
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Partner: "[[Eldana Tickelfoot]]"
 Children:
   - "[[Daniela Tickelfoot]]"

@@ -8,7 +8,7 @@ Img: "[[Eiliss von Je'Den.jpeg]]"
 Race:
   - Elf
 Gender: Female
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
   - "[[Dong]]"
@@ -17,7 +17,7 @@ Mother: "[[Vilya Dong]]"
 Siblings:
   - "[[Kinni Tiller]]"
   - "[[Hef Dong]]"
-Partner: "[[Lord Andross von Je'Den]]"
+Partner: "[[Andross von Je'Den]]"
 Children:
   - "[[Hepzibah Smith]]"
   - "[[Pax von Je'Den]]"

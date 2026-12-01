@@ -9,7 +9,7 @@ Race:
 Gender: Male
 Class: Wizard
 Occupation: Arch Mage
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Former Partner: "[[Melon Everfall]]"
 Children:
   - "[[Theodemar Yllaris Everfall]]"

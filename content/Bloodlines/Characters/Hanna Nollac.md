@@ -11,7 +11,7 @@ Race:
 Gender: Female
 Class: Bard
 Occupation: Musician
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Origin:
   - "[[Nollac]]"
 Father: "[[Mog Yotul]]"

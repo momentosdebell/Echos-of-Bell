@@ -11,12 +11,12 @@ Race:
 Gender: Female
 Class: Cleric
 Occupation: Priest
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Nollac]]"
   - "[[Everfall]]"
   - "[[Dong]]"
-Father: "[[Lord Andross von Je'Den]]"
+Father: "[[Andross von Je'Den]]"
 Mother: "[[Eiliss von Je'Den]]"
 Siblings:
   - "[[Pax von Je'Den]]"

@@ -9,7 +9,7 @@ Race:
   - Halfling
   - Half-Elf
 Gender: Female
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Occupation: Student
 Origin:
   - "[[Tickelfoot]]"

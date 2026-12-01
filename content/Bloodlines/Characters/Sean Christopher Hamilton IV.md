@@ -9,7 +9,7 @@ Race:
   - Halfling
   - Dwarf
 Gender: Male
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Origin:
   - "[[Hamilton]]"
 Father: "[[Sean Christopher Hamilton III]]"

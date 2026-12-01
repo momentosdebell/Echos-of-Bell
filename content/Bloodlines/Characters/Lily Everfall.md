@@ -8,7 +8,7 @@ Img: "[[Lily Yllaris Everfall.jpg]]"
 Race:
   - Elf
 Gender: Female
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
   - "[[Yllaris]]"

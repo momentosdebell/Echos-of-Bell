@@ -8,7 +8,7 @@ Img: "[[Lord Hilivard Everfall.jpeg]]"
 Race:
   - Dragonborn
 Gender: Male
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Partner: "[[Enya Everfall]]"
 Children:
   - "[[Vilya Dong]]"

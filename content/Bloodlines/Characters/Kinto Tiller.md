@@ -9,7 +9,7 @@ Race:
   - Satyr
   - Elf
 Gender: Male
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Origin:
   - "[[Everfall]]"
   - "[[Dong]]"

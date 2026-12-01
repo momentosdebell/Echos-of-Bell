@@ -10,7 +10,7 @@ Race:
   - Elf
   - Dragonborn
 Gender: Male
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
 Father: "[[Hilivard Everfall]]"

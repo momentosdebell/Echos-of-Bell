@@ -10,7 +10,7 @@ Race:
 Gender: Male
 Class: Bard
 Occupation: Captain
-Residence: "[[Liora (Velen)]]"
+Residence: "[[Liora]]"
 Origin:
   - "[[Ikran]]"
 Father: "[[Tsu'tey Ikran]]"

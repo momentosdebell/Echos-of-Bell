@@ -44,13 +44,13 @@ draft: false
 Along time ago Seahag started its sailing in the Shining Sea, working its way up to Lake of Steam, where there wernt much to do,  heard that there were some locrative island just north of Shipwrek Neck, there were shot of clouds tight sports before reaching Vilhon Reach. From there it was mainly "down hill".
 Ever since they been in Sea of Fallen Stars, around everywhere basically. 
 
-The crew picked up a treasure map, a map of a place no one tutched . But it was the same hard travel he once did. Well back on The Shingsea they stopped at [[Rivergold (Maxal)]], to stuck up food and water, there they lost [[Sappho Vindtop]], due to a scheduling miss. 
+The crew picked up a treasure map, a map of a place no one tutched . But it was the same hard travel he once did. Well back on The Shingsea they stopped at [[Rivergold]], to stuck up food and water, there they lost [[Sappho Vindtop]], due to a scheduling miss. 
 
 So they headed out, traveling around Duchy of Valen, past the Cimarin Isles and up to Baldurs Gate and finaly the Sword Coast.
 
 A long time ago, the Seahag cut its first waves across the Shining Sea and headed straight down into the Crowded Sea, where the real action was. [[Adoot Ironneck|Ironneck]] had caught wind of some lucrative little hideouts tucked away in the southern runs. Ever since then, they’ve lived their lives chewing up the Great Sea and, above all, the Crowded Sea, poking around every port and cove worth mentioning.
 
-Somewhere along the line, the crew fished up an old treasure map, a chart of a place nobody dared touch: [[Campaign/DoSI/index|Stormwreck Isle]]. Later on, heading west across the ocean wave, they made port at [[Rivergold (Maxal)]] in Maztica to stock up on food and water. That’s where they lost [[Sappho Vindtop]], thanks to a classic scheduling screw-up.
+Somewhere along the line, the crew fished up an old treasure map, a chart of a place nobody dared touch: [[Campaign/DoSI/index|Stormwreck Isle]]. Later on, heading west across the ocean wave, they made port at [[Rivergold]] in Maztica to stock up on food and water. That’s where they lost [[Sappho Vindtop]], thanks to a classic scheduling screw-up.
 
 Turning back east from the western continent, they pushed past the Lantan, dodging the Chult, hauling north past Nelanthere Islands, and finally breaking into the Sword Coast.
 ## 🏝️Landing Parties
@@ -95,7 +95,7 @@ Doc has officially stopped complaining about having to stitch up flesh wounds an
 Moody and Powder Keg loaded the cannons in thick fog. Sap was first over the bulwarks alongside Sharks and Pawnshop, firing pistol with one hand and swinging sword with the other. You can't tell if she's smiling because she loves the fight or because she's terrified of her own superstitions. We took three chests of silver and two casks of salt beef.
 
 #### Day 1178
-Dropped anchor near [[Rivergold (Maxal)]] to load up on fresh water and [[Sunday Market]] black powder. Sap went ashore to "say a quick hi" to her folks and pick up supplies from her cousin [[Rocksan Tickelfoot| Rocksan]]. We gave her a strict deadline before the tide turned. Local guards started snooping around the docks looking for pirates, so we had to cast off fast.
+Dropped anchor near [[Rivergold]] to load up on fresh water and [[Sunday Market]] black powder. Sap went ashore to "say a quick hi" to her folks and pick up supplies from her cousin [[Rocksan Tickelfoot| Rocksan]]. We gave her a strict deadline before the tide turned. Local guards started snooping around the docks looking for pirates, so we had to cast off fast.
 
 #### Day 1180 
 Sap missed the boat. Literally. We waited as long as we dared, but with navy cutters patrolling the harbor, Ironneck had to give the order to weigh anchor. Saltgrip left a word with the local [[Fogline]] smugglers to keep an eye on her. She's a smart kid, she'll find a way back to us eventually.

@@ -10,7 +10,7 @@ Death:
 Gender: Male
 Class: Wizard
 Residence:
-  - "[[Silvergrove City (Silverymoon)]]"
+  - "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
   - "[[Yllaris]]"

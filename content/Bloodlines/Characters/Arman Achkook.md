@@ -8,7 +8,7 @@ Img: "[[Arman Achkook.jpeg]]"
 Race:
   - Dragonborn
 Gender: Male
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Partner: "[[Saphira Ashkook]]"
 Children:
   - "[[Morgani Achkook]]"

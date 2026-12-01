@@ -9,7 +9,7 @@ Birth:
 Death:
 Gender: Female
 Occupation: Courier
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Origin:
   - "[[Ikran]]"
 Father: "[[Captain Blue Whale]]"

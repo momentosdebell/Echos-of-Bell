@@ -7,7 +7,7 @@ title: Agust Ekblad
 Race: Human
 Gender: Male
 Occupation: Viking
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Partner: "[[Bromhilda Winterfrost]]"
 Children:
   - "[[Aurora]]"

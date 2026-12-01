@@ -9,7 +9,7 @@ Race:
   - Warforged
 Gender: Non-Binary
 Class: Druid
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Father: "[[Flow Windgust]]"
 Mother: "[[Gaganesis Thorne]]"
 Siblings:
@@ -20,7 +20,7 @@ Occupation: "[[World/Locations/Venues/Dynamic Office Of Reality|Store Employ]]"
 ---
 ![[Sequoia.png]]
 ## 📜 Overview
- Sequoia is a living, tree-like Warforged druid "born" through the combined arcane and primal magic of the renowned Loxodon wizard **[[Gaganesis Thorne]]** and the Firbolg archdruid **[[Flow Windgust]]**. Originally begun as a workshop project when Gaganesis needed an assistant, Sequoia became far more than intended once Flow lent his druidic craft to the work. Raised in **[[Silvergrove City (Silverymoon)]]** as Gaganesis's assistant, friend, and child, Sequoia blends traits of both parents while still figuring out who they truly are. Now on an open-ended pilgrimage encouraged by their mother, they travel the world to learn, grow, and understand themselves before one day taking over **[[Dynamic Office Of Reality]]**.
+ Sequoia is a living, tree-like Warforged druid "born" through the combined arcane and primal magic of the renowned Loxodon wizard **[[Gaganesis Thorne]]** and the Firbolg archdruid **[[Flow Windgust]]**. Originally begun as a workshop project when Gaganesis needed an assistant, Sequoia became far more than intended once Flow lent his druidic craft to the work. Raised in **[[Silvergrove City]]** as Gaganesis's assistant, friend, and child, Sequoia blends traits of both parents while still figuring out who they truly are. Now on an open-ended pilgrimage encouraged by their mother, they travel the world to learn, grow, and understand themselves before one day taking over **[[Dynamic Office Of Reality]]**.
 
 ## 🎭 Personality
  Sequoia is an unhurried blend of both parents-carrying Flow’s calm, unbothered steadiness alongside Gaganesis’s sense of fairness, practical order, and quiet strength, even if they have not quite figured themselves out yet. Observant and earnest, they tend to wear their heart plainly on their branches, where shifting leaves and seasonal fruit often give away what words do not.
@@ -28,9 +28,9 @@ Occupation: "[[World/Locations/Venues/Dynamic Office Of Reality|Store Employ]]"
 ## 🏠 Background
 **Origin** Sequoia was created when **[[Gaganesis Thorne]]**, who loved crafting and needed an assistant for her shop, began building a construct. After corresponding with **[[Flow Windgust]]**, an archdruid, Flow lent his primal magic to her arcane work, bringing Sequoia to life as something far more living and complex than either had planned.
 
-**Upbringing** Sequoia grew up in **[[Silvergrove City (Silverymoon)]]** alongside **[[Gaganesis Thorne]]**, working as her assistant at **[[Dynamic Office Of Reality]]** while sharing a close bond with her as both friend and child. Though they know **[[Flow Windgust]]** well and have spoken with him several times, their bond is more that of friendly acquaintances than parent and child.
+**Upbringing** Sequoia grew up in **[[Silvergrove City]]** alongside **[[Gaganesis Thorne]]**, working as her assistant at **[[Dynamic Office Of Reality]]** while sharing a close bond with her as both friend and child. Though they know **[[Flow Windgust]]** well and have spoken with him several times, their bond is more that of friendly acquaintances than parent and child.
 
-**Culture** Shaped primarily by life in **[[Silvergrove City (Silverymoon)]]** and the daily rhythm of **[[Dynamic Office Of Reality]]**, Sequoia grew up surrounded by high arcane craft, structured city life, and fair-minded practicality, balanced against the quiet, instinctive pull of the natural magic woven into their ironwood body.
+**Culture** Shaped primarily by life in **[[Silvergrove City]]** and the daily rhythm of **[[Dynamic Office Of Reality]]**, Sequoia grew up surrounded by high arcane craft, structured city life, and fair-minded practicality, balanced against the quiet, instinctive pull of the natural magic woven into their ironwood body.
 
 **Education** Most of Sequoia's practical education came directly from assisting **[[Gaganesis Thorne]]** in her shop, learning the basics of running a business, handling customers, and navigating an arcane environment, while their druidic magic developed naturally from the primal core Flow helped awaken.
 
@@ -43,9 +43,9 @@ Occupation: "[[World/Locations/Venues/Dynamic Office Of Reality|Store Employ]]"
     
 
 **Affiliations**
-- **[[Dynamic Office Of Reality]]:** Gaganesis’s shop in **[[Silvergrove City (Silverymoon)]]**, where Sequoia worked as an assistant and which they are meant to inherit one day.
+- **[[Dynamic Office Of Reality]]:** Gaganesis’s shop in **[[Silvergrove City]]**, where Sequoia worked as an assistant and which they are meant to inherit one day.
 - **[[Gaganesis Thorne]]:** Their mother, mentor, and closest tie in the world.
-- **[[Flow Windgust]] & the Windgust family:** Their creator-father and his family across the continent in **[[Ever Peak (Sundabar)]]**.
+- **[[Flow Windgust]] & the Windgust family:** Their creator-father and his family across the continent in **[[Ever Peak]]**.
     
 
 **Motivations**
@@ -105,13 +105,13 @@ All of Sequoia's magic flows directly from within their own biological and mecha
 
 ## 💞 Relationships
 - **[[Gaganesis Thorne]] (Mother):** A renowned, strict yet fair Loxodon wizard and owner of **[[Dynamic Office Of Reality]]**. She began creating Sequoia as a shop assistant, came to love them as her own child, and sent them out into the world to grow before one day inheriting the store.    
-- **[[Flow Windgust]] (Father):** A calm Firbolg archdruid living in **[[Ever Peak (Sundabar)]]**. Though his primal magic helped bring Sequoia to life, the two share a warm, friendly acquaintance rather than a traditional parent-child dynamic.
-- **[[Gustav Ekblad]] & [[Gullvi Nimue]] (Siblings):** Flow’s children in **[[Ever Peak (Sundabar)]]**. Because they live on the opposite side of the continent, Sequoia has only met them a few times, but they stay on good terms and happily call each other siblings.
+- **[[Flow Windgust]] (Father):** A calm Firbolg archdruid living in **[[Ever Peak]]**. Though his primal magic helped bring Sequoia to life, the two share a warm, friendly acquaintance rather than a traditional parent-child dynamic.
+- **[[Gustav Ekblad]] & [[Gullvi Nimue]] (Siblings):** Flow’s children in **[[Ever Peak]]**. Because they live on the opposite side of the continent, Sequoia has only met them a few times, but they stay on good terms and happily call each other siblings.
 - **[[Safir Windgust]]:** Flow’s partner, whom Sequoia is very fond of despite the distance between their homes.
     
 ## 🗓️ Events
-- **Created in [[Silvergrove City (Silverymoon)]] (1471):** Brought to life through the combined wizardry of **[[Gaganesis Thorne]]** and archdruid magic of **[[Flow Windgust]]**.
-- **Assistant at [[Dynamic Office Of Reality]]:** Grew up working alongside Gaganesis in her shop in **[[Silvergrove City (Silverymoon)]]**, learning the trade while developing their own druidic abilities.
+- **Created in [[Silvergrove City]] (1471):** Brought to life through the combined wizardry of **[[Gaganesis Thorne]]** and archdruid magic of **[[Flow Windgust]]**.
+- **Assistant at [[Dynamic Office Of Reality]]:** Grew up working alongside Gaganesis in her shop in **[[Silvergrove City]]**, learning the trade while developing their own druidic abilities.
 - **Set out on pilgrimage:** Encouraged by Gaganesis to travel the world without a fixed destination, learn from experience, and discover themselves before eventually taking over the shop.
     
 

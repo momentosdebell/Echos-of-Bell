@@ -9,7 +9,7 @@ Race:
   - Warforged
 Gender: Non-Binary
 Occupation: Monk
-Residence: "[[Ever Peak (Sundabar)]]"
+Residence: "[[Ever Peak]]"
 Partner: "[[Hanna Nollac]]"
 draft: false
 ---

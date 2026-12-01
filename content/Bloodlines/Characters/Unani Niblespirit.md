@@ -8,7 +8,7 @@ Img: "[[Unani Niblespirit.jpeg]]"
 Race:
   - Halfling
 Gender: Female
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Occupation: Farmer
 Origin:
   - "[[Tickelfoot]]"

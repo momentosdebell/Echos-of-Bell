@@ -10,7 +10,7 @@ Race:
 Gender: Male
 Class: Fighter
 Occupation: Soldier
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Hamilton]]"
 Father: "[[Sean Hamilton]]"

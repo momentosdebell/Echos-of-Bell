@@ -8,7 +8,7 @@ Img:
 Race: Elf
 Gender: Male
 Occupation: "[[World/Locations/Venues/River Royal|Winemaker]]"
-Residence: "[[Liora (Velen)]]"
+Residence: "[[Liora]]"
 Origin:
   - "[[De Rivièr]]"
 Partner: "[[Thalindra De Rivièr]]"

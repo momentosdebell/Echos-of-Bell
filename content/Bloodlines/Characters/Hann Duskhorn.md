@@ -8,7 +8,7 @@ Img: "[[Hann Duskhorn.jpeg]]"
 Race:
   - Dwarf
 Gender: Male
-Residence: "[[Rivergold (Maxal)]]"
+Residence: "[[Rivergold]]"
 Occupation: Military
 Origin:
   - "[[Duskhorn]]"

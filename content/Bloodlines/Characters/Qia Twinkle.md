@@ -10,7 +10,7 @@ Race:
 Gender: Female
 Class: Monk
 Occupation: Bounty Hunter
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
   - "[[Dong]]"

@@ -9,7 +9,7 @@ Birth: 887
 Death: 1650
 Gender: Female
 Class: Sorcerer
-Residence: "[[Silvergrove City (Silverymoon)]]"
+Residence: "[[Silvergrove City]]"
 Origin:
   - "[[Everfall]]"
 Father: "[[Isilnor Everfall]]"

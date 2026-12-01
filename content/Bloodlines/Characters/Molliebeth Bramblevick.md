@@ -12,7 +12,7 @@ Death:
 Gender: Female
 Class: Cleric
 Occupation: "[[The Circle of the Blooming Table|Field Worker]]"
-Residence: "[[Ambervale (Matil)]]"
+Residence: "[[Ambervale]]"
 Origin:
   - "[[Hamilton]]"
   - "[[McGlagen]]"
