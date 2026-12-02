@@ -1,7 +1,7 @@
 ---
 Updated: 2026-08-31
 title: Bram’vorn
-Type: Land
+Type: Continent
 Location: Unknown
 Cityzens:
   - House-Elves
@@ -9,6 +9,7 @@ Cityzens:
   - Firbolgs
   - Drow
   - Kobolds
+  - Deep Gnome
 draft: false
 Emoji:
   - 🪙
