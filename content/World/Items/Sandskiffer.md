@@ -19,3 +19,5 @@ Economy:
   - 2–5 sp/h traveled
 ---
 ![[Sandskiffer.jpeg]]
+## Description
+A Sandskiff is a fast passenger land ferry that runs fixed routes between the major cities, way faster than a wagon, and only runs you two silver an hour.
