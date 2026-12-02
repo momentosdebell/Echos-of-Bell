@@ -1,13 +1,13 @@
 ---
 Updated: 2026-09-02
-title: Nuvamire
+title: Nuvamir
 draft: false
 ---
  
 ![[nuvamire.jpg]]
 
 ## 📜Overview
-Welcome to **Nuvamire**!
+Welcome to **Nuvamir**!
 We got four major known continents, one secret and one that really aint a continent.
 
 ## 🌊 The six seas
