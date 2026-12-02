@@ -14,6 +14,6 @@ Damage: 10d10
 Damage Type: Bludgeoning
 Properties: Crew (2-3), Passengers (20–40), Cargo (2 tons)
 draft: false
-Speed: 300 ft
+Speed: 450 ft (74 km/h)
 ---
 ![[Sandskiffer.jpeg]]
