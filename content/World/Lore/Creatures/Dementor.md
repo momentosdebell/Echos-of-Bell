@@ -5,7 +5,7 @@ Category:
   - Undead
 Size: Medium
 draft: false
-AC: "12"
+AC: "13"
 Hit Points: 27 (6d8)
 Speed: fly 45 ft.
 STR: 6 (-2)
