@@ -4,28 +4,14 @@ title: Nuvamir
 draft: false
 ---
  
-![[nuvamire.jpg]]
+![[nuvamir.jpg]]
 
 ## 📜Overview
 Welcome to **Nuvamir**!
 We got four major known continents, one secret and one that really aint a continent.
 
-## 🌊 The six seas
-#### [[Northdrift]]
-The top northern waters above all continents.
-#### [[Mistwell]]
-Outer northeastern and southwestern sea.
-#### [[Heartdeep]]
-Large central sea between the continents.
-#### [[Islegulf]]
-Just north of Keln
-#### [[Galesea]]
-Southwestern sea off Mavaro and west of Keln.
-#### [[Arafur]]
-Western Duvon
-
 ## 🏝️Continents
-​
+
 #### [[Mavaro]]
 ​Mavaro lies in the west, a lush, humid expanse of dense rainforests, river basins, and untamed wetlands fringed by rugged highlands in the northwest.
 #### [[Velon]]
