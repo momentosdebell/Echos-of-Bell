@@ -1,6 +1,6 @@
 ---
 Updated: 2026-09-02
-title: Nuvamir
+title: World
 draft: false
 ---
  
