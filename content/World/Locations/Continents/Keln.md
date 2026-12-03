@@ -51,7 +51,7 @@ Queen [[Jeen Rollo]] of [[Kelar]], the neighboring country to the south, has sto
 **In [[Sparkfall]]**
 - No known citys
 
-## Skippy Rutes
+## [[Sandskiffer]] Rutes
 [[Silvergrove City]] to [[Ambervale]] 72sp (36 h)
 [[Silvergrove City]] to [[Ibera]] 94sp (47 h)
 [[Silvergrove City]] to [[Liora]] 195sp (97,5 h)
