@@ -82,6 +82,65 @@ Most popular song by far is.
 >Keep your dusty little laws, we don’t care anyway
 >Yeah, the hex is in the room and it’s here to stay
 
+or
+
+>[!info]- **Im Hex**
+>![[I'm Hex by Velvet Hex.mp3]]
+>
+>Last beating heart at the edge of the square
+>Dizzy and breathless, floating on air
+>Our eyes locked fast like a charm softly cast
+>Chosen by heaven—my god at long last!
+>He flicked his wrist and the wild magic flew
+>Straight to my soul in each sweet word he threw
+>
+>Sweet little dream in the back of your head
+>Painting a halo on words that I said
+>Step off the stage and the magic wears thin
+>Now let me tell you where my side begins
+>
+>I’m Hex, you see, I’m wearing the horns
+>But you’re the demon digging in like thorns
+>Yeah, velvet smooth when I’m taking the floor
+>Now I’m looking over shoulders like I never before
+>There’s a phantom kind of shiver running down my spine
+>’m Hex, yeah, I’m scared of who’s crossing the line
+>
+>Plaza half-empty and the candles burn low
+>Someone’s still sitting where I put on the show
+>Got a pocket full of notes and a heavy little stare
+>Like a spell left hanging in the middle of the air
+>Wasn’t even aiming when the spark flew out
+>Now a throwaway line turns into a shout
+>
+>Sweet little dream in the back of your head
+>Painting a halo on words that I said
+>Step off the stage and the magic wears thin
+>Now let me tell you where my side begins
+>
+>I’m Hex, you see, I’m wearing the horns
+>But you’re the demon digging in like thorns
+>Yeah, velvet smooth when I’m taking the floor
+>Now I’m looking over shoulders like I never before
+>There’s a phantom kind of shiver running down my spine
+>I’m Hex, yeah, I’m scared of who’s crossing the line
+>
+>Not my fault if the spell runs deep
+>Can't blame the spark if you lose your sleep
+>Harder, faster, watch the pressure climb—
+>Here comes Hex right on time!
+>
+>I’m Hex, you see, I’m wearing the horns
+>But you’re the demon digging in like thorns
+>Yeah, velvet smooth when I’m taking the floor
+>Now I’m looking over shoulders like I never before
+>There’s a phantom kind of shiver running down my spine
+>I’m Hex, yeah, I’m scared of who’s crossing the line
+>
+>Bow taken, curtain pulled, velvet still warm
+>You built a tempest out of one little charm
+>Keep the crown in your head, let the spotlight spin
+>Hex is out—yeah, the next act begins.
 
 >[!info]- Spoilers
 > Birth name: **Vernon Hess**
