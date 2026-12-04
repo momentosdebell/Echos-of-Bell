@@ -1,3 +1,4 @@
+- [[Velvet Hex]] - Singer Mega Star!
 - [[Hanna Nollac|The Golden Lute]] - for her music.
 - [[Rami Winterfrost]] - for the songs he wrote.
 - [[Elyra De Rivièr]] - for her arts.

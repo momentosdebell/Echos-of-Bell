@@ -17,6 +17,7 @@ Father: "[[Kaelen Hess]]"
 Mother: "[[Mercy Hess]]"
 draft: false
 ---
+![[Velvet Hex.png]]
 >[!info]- Spoilers
 > Birth name: **Vernon Hess**
 
