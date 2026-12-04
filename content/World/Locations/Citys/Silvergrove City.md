@@ -65,8 +65,6 @@ The city feels wealthy, controlled, and quietly powerful.
 #### Kingsgrove
 #### Elmward
 #### Birchfield 
-## 👥 Citizens
-![[Silvergrove City.base]]
 
 ---
 #### 🍺 Lodge
