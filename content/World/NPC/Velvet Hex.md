@@ -19,7 +19,8 @@ draft: false
 ---
 ![[Velvet Hex.png]]
 ## Songs
-Most popular song by far is.
+Some of his more popular songs:
+
 >[!info]- **Haarfakh**
 >![[Haarfakh by Velvet Hex.mp3]]
 >Pink on the crown, watch the high-born frown
@@ -82,15 +83,13 @@ Most popular song by far is.
 >Keep your dusty little laws, we don’t care anyway
 >Yeah, the hex is in the room and it’s here to stay
 
-or
-
->[!info]- **Im Hex**
+>[!info]- **I’m Hex**
 >![[I'm Hex by Velvet Hex.mp3]]
 >
 >Last beating heart at the edge of the square
 >Dizzy and breathless, floating on air
 >Our eyes locked fast like a charm softly cast
->Chosen by heaven—my god at long last!
+>Chosen by heaven, my god at long last!
 >He flicked his wrist and the wild magic flew
 >Straight to my soul in each sweet word he threw
 >
@@ -127,7 +126,7 @@ or
 >
 >Not my fault if the spell runs deep
 >Can't blame the spark if you lose your sleep
->Harder, faster, watch the pressure climb—
+>Harder, faster, watch the pressure climb, 
 >Here comes Hex right on time!
 >
 >I’m Hex, you see, I’m wearing the horns
@@ -140,7 +139,11 @@ or
 >Bow taken, curtain pulled, velvet still warm
 >You built a tempest out of one little charm
 >Keep the crown in your head, let the spotlight spin
->Hex is out—yeah, the next act begins.
+>Hex is out, yeah, the next act begins.
+
+
+
+
 
 >[!info]- Spoilers
 > Birth name: **Vernon Hess**
