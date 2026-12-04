@@ -13,14 +13,11 @@ Occupation:
   - Artist
 Residence:
   - "[[Mirelle]]"
-Father: "[[Kaelen Hess]]"
-Mother: "[[Mercy Hess]]"
+Father: Kaelen Hess
+Mother: Mercy Hess
 draft: false
 ---
 ![[Velvet Hex.png]]
->[!info]- Spoilers
-> Birth name: **Vernon Hess**
-
 ## Songs
 Most popular song by far is.
 >[!info]- **Haarfakh**
@@ -84,3 +81,7 @@ Pink on the crown, yeah, you feel the curse
 One tap of the boot and it gets much worse
 Keep your dusty little laws, we don’t care anyway
 Yeah, the hex is in the room and it’s here to stay
+
+
+>[!info]- Spoilers
+> Birth name: **Vernon Hess**
