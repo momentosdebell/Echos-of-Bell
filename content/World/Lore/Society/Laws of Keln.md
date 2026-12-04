@@ -1,0 +1,7 @@
+[[Central Shields]] keeps order and enforces the law.
+
+- **Weapon Law**: In major cities, carrying visible martial weapons is strictly illegal without special charter or clearance, though small everyday blades are often tolerated and penalties scale with trouble, yet in practice, honest steel carries a quiet social upside because commoners trust visible blades more than an unarmed stranger who might be a hidden spellcaster.
+- **Arcana**: Unsanctioned or public spellcasting is heavily restricted or outlawed, with even minor cantrips or obvious magical effects risking panic, rumor, and immediate heat.
+- **Beasts & Mounts**: Large mounts and draft animals must be stabled at the city gates or kept out of narrow wards, while exotic or dangerous creatures, including monster-like familiars, are confiscated on sight without a special permit.
+- **Potions**: Because magical healing is scarce or mistrusted, potions, herbs, and poisons are strictly regulated; selling or carrying unsealed brews without an apothecary guild stamp is treated as quackery or poisoning.
+- **Lodging**: Innkeepers are legally required to log new guests for the city watch and flag anyone flashing heavy gold, meaning an anonymous room costs extra and demands shady contacts.

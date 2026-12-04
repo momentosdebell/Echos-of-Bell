@@ -1,0 +1,6 @@
+- [[River Royal]] - vinjard that produce vine for centuries.
+- [[Dynamic Office Of Reality]] - the best Magic shop in the Kingdom. 
+- [[The Seven Cats Inn]] - Country spread concern inn, first of its kind. 
+- Great Peak Gate in [[Ever Peak]] - Land mark
+- Moonhall Gardens in [[Silvergrove City]] - An extra ordinarie garden.
+- Eternal Archive in [[Silvergrove City]] - the oldest library in the country
