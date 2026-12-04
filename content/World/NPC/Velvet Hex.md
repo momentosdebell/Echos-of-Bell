@@ -20,9 +20,9 @@ draft: false
 ![[Velvet Hex.png]]
 ## Songs
 Most popular song by far is.
+![[Haarfakh.mp3]]
 >[!info]- **Haarfakh**
->![[Haarfakh.mp3]]
-Pink on the crown, watch the high-born frown
+>Pink on the crown, watch the high-born frown
 You already know how it usually goes down
 Keep your dusty little laws in your silk-lined coat
 I’m the Haarfakh rumor sitting right at your throat
