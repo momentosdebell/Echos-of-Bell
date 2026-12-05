@@ -18,6 +18,7 @@ Mother: Mercy Hess
 draft: false
 ---
 ![[Velvet Hex.png]]
+This [[Hexchella]] is the 176 show and he got a netwurth of above 3 500 000 gp
 ## Songs
 Some of his more popular songs:
 
