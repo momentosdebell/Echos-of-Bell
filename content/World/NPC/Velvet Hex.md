@@ -141,7 +141,68 @@ Some of his more popular songs:
 >Keep the crown in your head, let the spotlight spin
 >Hex is out, yeah, the next act begins.
 
-
+>[!info]- **Monster Hunt**
+>![[Monster Hunt by Velvet Hex .mp3]]
+>
+>Roll up, roll up, hold everything, freeze!
+>What the hell is crawling down the main street?!
+>
+>I booked a little tent for a standard sort of show
+>Velvet coat, bright lights, ready for the glow
+>Then a Beholder floated in with a dozen rolling eyes
+>While a Mimic ate the ticket booth before my very eyes!
+>Owlbear hooting like a freight train on the loose
+>Gelatinous Cube is a giant wobbling juice
+>Goblins in the rafters, Kobolds under every chair
+>Somebody tell me why a Dragon’s is here!
+>
+>Hear the rumble building, tension’s getting loud
+>Monsters are lurking right inside my very own crowd
+>Step out of the shadow, let the rhythm take control, 
+>Time to raise the volume up and let it move your soul!
+>
+>Bring on the monsters, let the spotlight ignite!
+>Let’s write your own fate in the hex tonight!
+>Trade roar for a chorus, let the battle begin, 
+>As long as you’re dancing, you’re welcome in!
+>Belt out the melody, hit it on time, 
+>Come sing with me now and make the best in you shine!
+>
+>What’s up with all the heroes, where’d they even go?
+>There’s plenty of monsters left to run this show!
+>Banshees screaming lyrics that shatter every glass
+>Zombies shuffling forward with a groaning pass!
+>Skeletons rattling bones to keep the rhythm tight
+>No heroes left to stop us from our opening night!
+>
+>Hear the rumble building, tension’s getting loud
+>Monsters are lurking right inside my very own crowd
+>Step out of the shadow, let the rhythm take control, 
+>Time to raise the volume up and let it move your soul!
+>
+>Bring on the monsters, let the spotlight ignite!
+>Let’s write your own fate in the hex tonight!
+>Trade roar for a chorus, let the battle begin, 
+>As long as you’re dancing, you’re welcome in!
+>Belt out the melody, hit it on time, 
+>Come sing with me now and make the best in you shine!
+>
+>If the ceiling’s gonna cave in, let the brass ring out!
+>If the Basilisk is staring, let the whole room shout!
+>Beholder, Goblin, Dragon, Lich, and everything between, 
+>Put your claws up on the beat, this is the wildest hex you’ve seen!
+>
+>Bring on the monsters, let the spotlight ignite!
+>Let’s write your own fate in the hex tonight!
+>Trade roar for a chorus, let the battle begin, 
+>As long as you’re dancing, you’re welcome in!
+>Belt out the melody, hit it on time,
+>Come sing with me now and make the best in you shine!
+>
+>I’ll bake every monster all night long, 
+>Just keep it on the stage and sing along!
+>Stay off the air and leave the claws behind,
+>Best damn show that you’ll ever find!
 
 
 
