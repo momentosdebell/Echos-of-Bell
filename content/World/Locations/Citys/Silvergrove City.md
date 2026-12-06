@@ -80,3 +80,5 @@ The city feels wealthy, controlled, and quietly powerful.
 - Seven Cats Central House - Administrative headquarters of [[The Seven Cats Inn]] network
 - Crystal Plaza - Wealthy commercial and financial district
 - Eternal Archive - An grand and old Library
+#### Misc
+- Brant’s Works in Birchfield
