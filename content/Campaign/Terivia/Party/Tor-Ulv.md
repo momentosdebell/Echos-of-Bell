@@ -10,7 +10,7 @@ draft: false
 ---
 
 <div class="dnd-stat">
-  <div class="dnd-stat-hdr">Babarian 2</div>
+  <div class="dnd-stat-hdr">Babarian 3</div>
   <div class="dnd-stat-row">
     <div class="dnd-stat-token">
       <img src="img/med.png" alt="Token">

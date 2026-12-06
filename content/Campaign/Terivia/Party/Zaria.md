@@ -11,7 +11,7 @@ draft: false
 ---
 
 <div class="dnd-stat">
-  <div class="dnd-stat-hdr">Paladin 2</div>
+  <div class="dnd-stat-hdr">Hunter 3</div>
   <div class="dnd-stat-row">
     <div class="dnd-stat-token">
       <img src="img/zaria.png" alt="Token">
