@@ -10,4 +10,4 @@ draft: false
 ---
 ## 📜 Overview
 ## 📖 Lore
-- [[Tara]]s cat, went missing several months ago
+- [[Tara Dalais]]s cat, went missing several months ago
