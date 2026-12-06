@@ -13,7 +13,7 @@ Players:
   - "[[Justin Case|Zammy]]"
   - "[[Cerersio|Kevin]]"
 Location: Online
-draft: true
+draft: false
 ---
 
 <div class="dnd-stat">
