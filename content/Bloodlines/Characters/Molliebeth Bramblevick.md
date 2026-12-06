@@ -33,14 +33,14 @@ draft: false
 
 
 <div class="dnd-stat">
-  <div class="dnd-stat-hdr">Cleric 2</div>
+  <div class="dnd-stat-hdr">Cleric 3</div>
   <div class="dnd-stat-row">
     <div class="dnd-stat-token">
       <img src="Molliebeth Bramblevick.png" alt="Token">
     </div>
     <div class="dnd-stat-topgrid">
       <div class="dnd-stat-box"><span class="dnd-stat-lbl">AC</span><span class="dnd-stat-val">14</span></div>
-      <div class="dnd-stat-box"><span class="dnd-stat-lbl">MAX HP</span><span class="dnd-stat-val">15</span></div>
+      <div class="dnd-stat-box"><span class="dnd-stat-lbl">MAX HP</span><span class="dnd-stat-val">21</span></div>
       <div class="dnd-stat-box"><span class="dnd-stat-lbl">SPEED</span><span class="dnd-stat-val">30ft</span></div>
       <div class="dnd-stat-box"><span class="dnd-stat-lbl">INITIATIVE</span><span class="dnd-stat-val">-1</span></div>
     </div>
