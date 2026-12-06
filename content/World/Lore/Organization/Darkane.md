@@ -54,5 +54,7 @@ Darkane operates as a widespread, underground plague across the world.
 Darkane was born in the wake of the cataclysm of [[The Great Storm of Valanor]], where an archmage's failed ritual erased a city and mutated thousands of innocents in seconds. A group of surviving captains, scholars, and bereaved commoners swore an oath that no spellcaster would ever hold the fate of mortals in their hands again.
 
 What began as a desperate resistance movement slowly evolved into a cold, highly organized, and brutal inquisitorial machine spanning the entire continent.
-tory 
+
+## Members
+- [[Soren Pike]]
 
