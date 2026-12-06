@@ -7,6 +7,8 @@ Gender: Female
 Residence: "[[Littlecost]]"
 Session: "[[C2S1]]"
 draft: false
+Siblings:
+  - "[[Gillie Dalais]]"
 ---
 ## 📜 Overview
 ## 📖 Lore
