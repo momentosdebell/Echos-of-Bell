@@ -4,7 +4,7 @@ title: Balsa
 Img:
 Race: Tiefling
 Gender: Female
-Class: Hunter
+Class: Paladin
 draft: false
 ---
 
