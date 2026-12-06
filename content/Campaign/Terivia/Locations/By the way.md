@@ -9,3 +9,5 @@ Session:
   - "[[C2S4]]"
 draft: false
 ---
+## 📖 Lore
+- His sister lost a cat [[Lucy]], a wierd cat, that grew bones, a monster?
