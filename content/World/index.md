@@ -15,7 +15,7 @@ We got four major known continents, one secret and one that really aint a contin
 #### [[Mavaro]]
 ​Mavaro lies in the west, a lush, humid expanse of dense rainforests, river basins, and untamed wetlands fringed by rugged highlands in the northwest.
 #### [[Velon]]
-​Velon sits in the northeast, an elongatd.sxced landmass divided by a central mountain spine with snowy peaks in the far north.
+​Velon sits in the northeast, an elongated landmass divided by a central mountain spine with snowy peaks in the far north.
 #### [[Keln]]
 ​Keln is located in the east, defined by a curved mountain range that shields its calm, sunlit inner bay, where terraced hillsides of olive groves and vineyards slope down toward limestone cliffs.
 #### [[Duvon]]
