@@ -27,7 +27,7 @@ Boastful and self-absorbed in a warm, magnetic way, he commands any room with th
 ## Songs
 Some of his more popular songs:
 
->[!info]- **Haarfakh**
+>[!info]- **Haarfakh (first hit)**
 >![[Haarfakh by Velvet Hex.mp3]]
 >Pink on the crown, watch the high-born frown
 >You already know how it usually goes down
@@ -89,7 +89,7 @@ Some of his more popular songs:
 >Keep your dusty little laws, we don’t care anyway
 >Yeah, the hex is in the room and it’s here to stay
 
->[!info]- **I’m Hex**
+>[!info]- **I’m Hex (most popular song)** 
 >![[I'm Hex by Velvet Hex.mp3]]
 >
 >Last beating heart at the edge of the square
@@ -109,7 +109,7 @@ Some of his more popular songs:
 >Yeah, velvet smooth when I’m taking the floor
 >Now I’m looking over shoulders like I never before
 >There’s a phantom kind of shiver running down my spine
->’m Hex, yeah, I’m scared of who’s crossing the line
+>I’m Hex, yeah, I’m scared of who’s crossing the line
 >
 >Plaza half-empty and the candles burn low
 >Someone’s still sitting where I put on the show
@@ -147,7 +147,7 @@ Some of his more popular songs:
 >Keep the crown in your head, let the spotlight spin
 >Hex is out, yeah, the next act begins.
 
->[!info]- **Monster Hunt**
+>[!info]- **Monster Hunt** (newest single)
 >![[Monster Hunt by Velvet Hex .mp3]]
 >
 >Roll up, roll up, hold everything, freeze!
