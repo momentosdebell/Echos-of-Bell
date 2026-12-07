@@ -5,7 +5,7 @@ Category:
   - Concert
 Leader: "[[Velvet Hex]]"
 Size: Huge
-draft: false
+draft: true
 ---
 ![[Hexchella.png]]
 ## 💰 Prices & Merch
