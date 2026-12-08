@@ -12,6 +12,8 @@ views:
       - Residence
       - Age
     sort:
+      - property: Residence
+        direction: ASC
       - property: Age
         direction: ASC
       - property: Race
