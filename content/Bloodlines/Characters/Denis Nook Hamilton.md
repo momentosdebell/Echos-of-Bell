@@ -1,5 +1,5 @@
 ---
-Age: Alive, 41y/o
+Age: Alive, 21y/o
 Updated: 2026-08-28
 title: Denis Nook Hamilton
 Img:

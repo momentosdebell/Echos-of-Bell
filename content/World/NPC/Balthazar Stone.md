@@ -4,7 +4,7 @@ title: Bally
 Img:
 Race: Firbolg
 Class: Fighter
-Age: Died 74 years ago at 80
+Age: Died 54 years ago at 80
 Gender: Male
 Occupation:
   - Cargo Master

@@ -2,7 +2,7 @@
 Updated: 2026-08-28
 title: Captain Adoot Ironneck
 Img: "[[Adoot Ironneck.jpg]]"
-Age: Died 74 years ago at 45
+Age: Died 54 years ago at 45
 Race: Human
 Class: Monk
 Birth: 1423

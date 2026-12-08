@@ -4,7 +4,7 @@ title: Powder Keg
 Img:
 Race: Dwarf
 Class: Fighter
-Age: Alive, 327y/o
+Age: Alive, 307y/o
 Gender: Male
 Occupation:
   - Cannoneer

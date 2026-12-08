@@ -4,7 +4,7 @@ title: Pip
 Img:
 Race: Grung
 Class: Rogue
-Age: Alive, 102y/o
+Age: Alive, 82y/o
 Gender: Female
 Occupation:
   - Cabin Girl

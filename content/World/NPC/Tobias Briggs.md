@@ -4,7 +4,7 @@ title: Mr T
 Img:
 Race: Half-Orc
 Class: Monk
-Age: Alive, 101y/o
+Age: Alive, 81y/o
 Gender: Male
 Occupation: Rigger
 Residence: "[[Old-Hag]]"

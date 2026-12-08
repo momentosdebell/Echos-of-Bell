@@ -4,7 +4,7 @@ title: Sharks
 Img:
 Race: Dragonborn
 Class: Fighter
-Age: Alive, 110y/o
+Age: Alive, 90y/o
 Gender: Male
 Occupation: Boarding Specialist
 Residence: "[[Old-Hag]]"

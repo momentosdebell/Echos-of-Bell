@@ -1,5 +1,5 @@
 ---
-Age: Died 177 years ago at 37
+Age: Died 157 years ago at 37
 Updated: 2026-08-28
 title: Sami Winterfrost
 Img:

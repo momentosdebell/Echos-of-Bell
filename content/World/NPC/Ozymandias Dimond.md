@@ -4,7 +4,7 @@ title: Ozy
 Img:
 Race: Human
 Class: Cleric
-Age: Alive, 107y/o
+Age: Alive, 87y/o
 Gender: Non-Binary
 Occupation: Scout
 Residence: "[[Old-Hag]]"

@@ -5,7 +5,7 @@ Img:
 Race:
   - Human
 Class: Wizard
-Age: Died 74 years ago at 51
+Age: Died 54 years ago at 51
 Gender: Male
 Occupation:
   - Quartermaster's Mate

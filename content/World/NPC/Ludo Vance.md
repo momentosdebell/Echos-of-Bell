@@ -4,7 +4,7 @@ title: Dodo
 Img:
 Race: Aarakocra
 Class: Bard
-Age: Alive, 102y/o
+Age: Alive, 82y/o
 Gender: Male
 Occupation: Bard
 Residence: "[[Old-Hag]]"

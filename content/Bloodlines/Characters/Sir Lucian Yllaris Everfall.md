@@ -1,5 +1,5 @@
 ---
-Age: Alive, 44y/o
+Age: Alive, 24y/o
 Updated: 2026-08-28
 title:
 Img:

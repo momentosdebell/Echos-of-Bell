@@ -3,7 +3,7 @@ Updated: 2026-08-27
 Birth: 1372
 Death: 1470
 title: Bromhilda Winterfrost
-Age: Died 72 years ago at 98
+Age: Died 52 years ago at 98
 Img:
 Race:
   - Goliath

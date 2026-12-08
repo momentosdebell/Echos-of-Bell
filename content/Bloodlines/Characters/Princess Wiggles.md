@@ -1,5 +1,5 @@
 ---
-Age: Alive, 2y/o
+Age: Unborn 18 years before there time
 Updated: 2026-08-28
 Birth: 1540
 Death: 1552

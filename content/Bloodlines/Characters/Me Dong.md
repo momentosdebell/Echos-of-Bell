@@ -1,5 +1,5 @@
 ---
-Age: Died 741 years ago at 85
+Age: Died 721 years ago at 85
 Updated: 2026-08-28
 Birth: 716
 Death: 801

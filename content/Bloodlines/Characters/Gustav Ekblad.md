@@ -1,5 +1,5 @@
 ---
-Age: Alive, {age}y/o
+Age: Alive, 64y/o
 Updated: 2026-08-28
 Birth: 1458
 Death: 1542

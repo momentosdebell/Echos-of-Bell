@@ -1,5 +1,5 @@
 ---
-Age: Died 399 years ago at 177
+Age: Died 379 years ago at 177
 Updated: 2026-08-28
 title: Aric Riverrose
 Img:

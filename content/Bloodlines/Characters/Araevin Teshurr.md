@@ -1,5 +1,5 @@
 ---
-Age: Alive, 541y/o
+Age: Alive, 521y/o
 Updated: 2026-08-28
 title: Viny
 Img:

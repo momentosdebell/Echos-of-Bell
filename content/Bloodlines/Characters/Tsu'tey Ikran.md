@@ -1,5 +1,5 @@
 ---
-Age: Died 12 years ago at 114
+Age: Alive, 106y/o
 Updated: 2026-08-28
 Birth: 1416
 Death: 1530

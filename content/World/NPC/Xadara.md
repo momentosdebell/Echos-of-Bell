@@ -1,5 +1,5 @@
 ---
-Age: Died 2105 years ago at 2225
+Age: Died 2085 years ago at 2225
 Updated: 2026-08-28
 Birth: -2788
 Death: -563

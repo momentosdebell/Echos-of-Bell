@@ -1,6 +1,6 @@
 ---
 Updated: 2026-08-28
-Age: Died 74 years ago at 337
+Age: Died 54 years ago at 337
 title: Nightingale
 Img:
 Race: Drow

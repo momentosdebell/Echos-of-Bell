@@ -4,7 +4,7 @@ title: Nook
 Img:
 Race: Goblin (House-Elf)
 Class: Sorcerer
-Age: Alive, 133y/o
+Age: Alive, 113y/o
 Gender: Female
 Occupation:
   - Lorekeeper

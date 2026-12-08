@@ -6,7 +6,7 @@ Race:
   - Human
   - Elf
 Class: Barbarian
-Age: Alive, 117y/o
+Age: Alive, 97y/o
 Gender: Female
 Occupation: Chief Boarder
 Residence: "[[Old-Hag]]"

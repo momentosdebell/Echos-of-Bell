@@ -4,7 +4,7 @@ title: Harp
 Img:
 Race: Kalashtar
 Class: Ranger
-Age: Died 74 years ago at 39
+Age: Died 54 years ago at 39
 Gender: Female
 Occupation:
   - Chief Harpooner

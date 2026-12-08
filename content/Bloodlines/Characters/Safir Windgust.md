@@ -1,5 +1,5 @@
 ---
-Age: Died 28 years ago at 88
+Age: Died 8 years ago at 88
 Updated: 2026-08-28
 Birth: 1426
 Death: 1514

@@ -1,5 +1,5 @@
 ---
-Age: Alive, 655y/o
+Age: Alive, 635y/o
 Updated: 2026-10-24
 title: Li'thiana Riverrose
 Img:

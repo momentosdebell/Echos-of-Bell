@@ -4,7 +4,7 @@ title: Doc
 Img:
 Race: Human
 Class: Fighter
-Age: Died 74 years ago at 25
+Age: Died 54 years ago at 25
 Gender: Male
 Occupation:
   - Cook

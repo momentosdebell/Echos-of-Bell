@@ -5,7 +5,7 @@ title:
 Img:
 Race:
   - Tiefling
-Birth: 1518
+Birth: 1498
 Death:
 Gender: Male
 Class: Bard

@@ -1,5 +1,5 @@
 ---
-Age: Alive, 1542y/o
+Age: Alive, 1522y/o
 Updated: 2026-08-27
 Birth: 0
 Death:

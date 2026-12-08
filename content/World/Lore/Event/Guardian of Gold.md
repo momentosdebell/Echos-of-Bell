@@ -1,6 +1,6 @@
 ---
 Updated: 2026-08-31
-Status: Happened 65 years ago
+Status: Happened 45 years ago
 title: Guardian of Gold
 Category:
   - Event

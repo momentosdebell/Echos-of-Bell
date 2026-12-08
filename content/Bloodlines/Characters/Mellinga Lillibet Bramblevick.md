@@ -1,5 +1,5 @@
 ---
-Age: Died 1 years ago at 573
+Age: Alive, 554y/o
 Updated: 2026-08-28
 Birth: 968
 Death: 1541
