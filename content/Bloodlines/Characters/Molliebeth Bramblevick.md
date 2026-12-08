@@ -29,6 +29,7 @@ Children:
   - "[[Noxie Fallow]]"
   - "[[Caleb Fallow]]"
 draft: false
+Relationship Score: 0
 ---
 
 
