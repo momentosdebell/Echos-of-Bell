@@ -19,6 +19,7 @@ draft: false
 Class: Babarian
 Origin:
   - "[[Winterfrost]]"
+Img: "[[Agnes Ekblad.png]]"
 ---
 ![[Agnes Ekblad.png]]
 ## 📜 Overview
