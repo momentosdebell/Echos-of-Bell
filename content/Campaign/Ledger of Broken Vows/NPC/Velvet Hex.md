@@ -16,6 +16,7 @@ Residence:
 Father: Kaelen Hess
 Mother: Mercy Hess
 draft: true
+Relationship Score: 0
 ---
 ![[Velvet Hex.png]]
 ## 📜 Overview
