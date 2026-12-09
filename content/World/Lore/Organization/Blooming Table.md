@@ -9,6 +9,7 @@ Alignment: Good
 Size: Significant
 Symbol: An open palm with a grain of wheat resting above it
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 The Circle of the Blooming Table (COBT) is a continent wide humanitarian organization focused on famine relief, plague containment, and disaster logistics.  

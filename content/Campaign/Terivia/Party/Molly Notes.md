@@ -5,7 +5,7 @@ draft: true
 ## Personliga Quests
 - Vad heter den groven dom stötte på Treantsen
 - Hitta någon som kan fixa Iron Pot hon fick av [[Tor-Ulv]] att fungera som en hjälm
-- Raportera till [[The Circle of the Blooming Table]] i [[Littlecost]] om [[Frodrick]] (Ge hans Ring och Nyckel till rätt person)
+- Raportera till [[Blooming Table]] i [[Littlecost]] om [[Frodrick]] (Ge hans Ring och Nyckel till rätt person)
 ## Shopping Lista
 - Mjölk
 - Äpple

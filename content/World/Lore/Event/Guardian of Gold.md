@@ -10,18 +10,18 @@ Leader: "[[Molliebeth Bramblevick]]"
 Event-Date: "1477"
 ---
 
-The **Guardian of Gold** is a high trust humanitarian title within **[[The Circle of the Blooming Table]]**, granted to Molly Fallow ([[Molliebeth Bramblevick]]) who demonstrate extraordinary control over **medicine flow, treatment access, and lifesaving resource distribution during plague or epidemic collapse events**.
+The **Guardian of Gold** is a high trust humanitarian title within **[[Blooming Table]]**, granted to Molly Fallow ([[Molliebeth Bramblevick]]) who demonstrate extraordinary control over **medicine flow, treatment access, and lifesaving resource distribution during plague or epidemic collapse events**.
 
 Despite the name, the “gold” refers not to wealth, but to **the town [[Rivergold]]**.
 
-In [[The Circle of the Blooming Table]] doctrine, medicine is treated as a resource that becomes “heavier than gold” during outbreaks.
+In [[Blooming Table]] doctrine, medicine is treated as a resource that becomes “heavier than gold” during outbreaks.
 
 ---
 
 ## 📖 Overview
 
 - **Title Type:** Epidemic response and medical logistics designation
-- **Affiliation:** [[The Circle of the Blooming Table]]
+- **Affiliation:** [[Blooming Table]]
 - **Recipient:** Then  Molly Fallow (Later [[Molliebeth Bramblevick]])
 - **Awarded for:** Large scale plague response and stabilization of medicine distribution systems
 - **Primary Domain:** Medical logistics, antidote distribution, quarantine survival support
@@ -58,7 +58,7 @@ Her actions included:
 - Converting scattered medical stockpiles into controlled rapid access hubs
 - Establishing field triage logic that reduced treatment delay time
 - Preventing hoarding of antidotes by restructuring accountability chains
-- Coordinating temporary medical distribution points alongside [[The Circle of the Blooming Table]] kitchens
+- Coordinating temporary medical distribution points alongside [[Blooming Table]] kitchens
 - Stabilizing morale in quarantine zones through structured care routines
 
 ---

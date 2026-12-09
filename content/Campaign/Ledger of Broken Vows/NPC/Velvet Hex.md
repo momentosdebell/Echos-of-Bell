@@ -15,7 +15,7 @@ Residence:
   - "[[Mirelle]]"
 Father: Kaelen Hess
 Mother: Mercy Hess
-draft: true
+draft: false
 Relationship Score:
 ---
 ![[Velvet Hex.png]]

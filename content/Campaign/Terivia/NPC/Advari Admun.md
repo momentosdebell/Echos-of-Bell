@@ -13,4 +13,4 @@ Session: "[[C2S1]]"
 ---
 
 ## 📖 Lore
-- Gave direction to local [[The Circle of the Blooming Table]] in [[Littlecost]]
+- Gave direction to local [[Blooming Table]] in [[Littlecost]]

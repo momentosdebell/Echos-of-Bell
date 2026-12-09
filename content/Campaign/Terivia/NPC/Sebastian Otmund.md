@@ -6,13 +6,13 @@ Race:
   - Human
 Gender: Male
 Occupation:
-  - "[[The Circle of the Blooming Table]]"
+  - "[[Blooming Table]]"
 Residence: "[[Littlecost]]"
 Session: "[[C2S1]]"
 draft: false
 ---
 ## 📜 Overview
 ## 📖 Lore
-- Leader of the local [[The Circle of the Blooming Table]] in [[Littlecost]]
+- Leader of the local [[Blooming Table]] in [[Littlecost]]
 - Helped us to find someone who hade some contact with [[Jack Dawmkins, Blackeye]], [[Lilliana Telith]]
 - Recognized [[Molliebeth Bramblevick]] by name 

@@ -17,13 +17,13 @@ draft: false
 ## 📜 Overview
 The Rolling Pin is best known for its sourdough bread and slow baked grain loaves, and a reputation for staying open when everything else shuts down.
 
-It is not wealthy or politically important, but it is deeply reliable, which makes it quietly essential to the city’s stability during hard seasons. It is closely associated with support efforts tied to [[The Circle of the Blooming Table]], where its steady production has helped supply field operations during shortages and crises.
+It is not wealthy or politically important, but it is deeply reliable, which makes it quietly essential to the city’s stability during hard seasons. It is closely associated with support efforts tied to [[Blooming Table]], where its steady production has helped supply field operations during shortages and crises.
 
 > “If the Rolling Pin is still warm, the city is still alive.”
 ## 🎭Reputation
 - Famous for its sourdough bread
 - Seen as a reliable source of food during hardship
-- Important supporter of [[The Circle of the Blooming Table]]
+- Important supporter of [[Blooming Table]]
 - Respected more for consistency than scale or wealth
 
 ## 🗺️ Location 
@@ -43,7 +43,7 @@ In its earliest years, the bakery served only a small cluster of workers and nea
 
 During the harsh famine cycles that shaped Ambervale’s recent history, The Rolling Pin became something more than a bakery. When supply chains broke and market stalls emptied, Thom refused to close his doors. Instead, he adapted his production to whatever grain or substitute could be sourced locally, often working through exhaustion to keep bread available even when official distribution systems failed.
 
-It was during these years that the bakery began to intersect with relief operations tied to [[The Circle of the Blooming Table]]. At first, this was informal: a shared understanding between field workers and a man who simply refused to let people go hungry. Over time, it developed into a quiet but reliable logistical connection, where surplus or emergency baked goods were distributed through Circle channels during crisis response efforts.
+It was during these years that the bakery began to intersect with relief operations tied to [[Blooming Table]]. At first, this was informal: a shared understanding between field workers and a man who simply refused to let people go hungry. Over time, it developed into a quiet but reliable logistical connection, where surplus or emergency baked goods were distributed through Circle channels during crisis response efforts.
 
 ---
 

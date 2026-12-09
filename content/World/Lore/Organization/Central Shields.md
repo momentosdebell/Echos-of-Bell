@@ -8,6 +8,7 @@ Leader: Dorian Blackwell
 Size: Large
 Symbol: A coin above a road
 draft: false
+Relationship Score: 0
 ---
 > [!infobox]+ Quickies  
 > **Type:**  City Guard

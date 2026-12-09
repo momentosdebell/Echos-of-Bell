@@ -10,6 +10,7 @@ Custodian: "[[Silas Kade]]"
 Economy:
   - 🪙🪙🪙🪙🪙
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 The Seven Cats Inn is a tavern chain built on the idea that the road should never feel unsafe or unfamiliar. Every branch offers the same core promise: warm food, clean beds, and everyday luxury.

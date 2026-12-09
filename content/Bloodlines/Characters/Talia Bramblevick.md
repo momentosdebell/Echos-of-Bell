@@ -19,7 +19,7 @@ draft: false
 
 Talia Bramblevick, commonly known as **Sourdough Tally**, is a master baker and long-time resident of [[Ambervale]]. She is best known as the owner of **[[The Rolling Pin]]**, one of the town's oldest bakeries, and as the primary mentor figure in the life of [[Molliebeth Bramblevick]].
 
-Though never formally holding a leadership position within [[The Circle of the Blooming Table]], Tally is widely respected for her previous humanitarian work, culinary expertise, and contributions to famine relief efforts throughout the region.
+Though never formally holding a leadership position within [[Blooming Table]], Tally is widely respected for her previous humanitarian work, culinary expertise, and contributions to famine relief efforts throughout the region.
 
 She is the confirmed owner of the Blooming Table Relic known as **[[Doublewake Rolling Pin]]**
 

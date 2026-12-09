@@ -7,7 +7,7 @@ Race:
 Birth:
 Death:
 Gender: Female
-Occupation: "[[The Circle of the Blooming Table]]"
+Occupation: "[[Blooming Table]]"
 Residence: "[[Ever Peak]]"
 draft: false
 ---

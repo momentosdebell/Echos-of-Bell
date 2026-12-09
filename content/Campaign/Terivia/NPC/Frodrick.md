@@ -14,4 +14,4 @@ draft: false
 Loyal and hardworking 
 ## 📖 Lore
 - Went missing from [[Redmil]] in [[Littlecost]]
-- Have conections to [[The Circle of the Blooming Table]]
+- Have conections to [[Blooming Table]]

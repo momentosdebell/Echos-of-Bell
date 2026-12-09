@@ -4,12 +4,12 @@ Updated: 2026-08-31
 title: The Bloom of the First Seed
 Category:
   - Event
-Leader: "[[The Circle of the Blooming Table]]"
+Leader: "[[Blooming Table]]"
 Size: Notable
 draft: false
 Start: "999"
 ---
-Is the most sacred, rare, and prestigious gathering held by [[The Circle of the Blooming Table]] Occurring only once every one hundred years, this legendary centennial conclave brings together the realm’s finest field chefs, logistic masters, and hedge-wizards to compete in trials of culinary craft, resourcefulness, and miracles of sustenance.
+Is the most sacred, rare, and prestigious gathering held by [[Blooming Table]] Occurring only once every one hundred years, this legendary centennial conclave brings together the realm’s finest field chefs, logistic masters, and hedge-wizards to compete in trials of culinary craft, resourcefulness, and miracles of sustenance.
 
 Unlike traditional noble tournaments that celebrate blood sports or destructive magic, the Bloom is a celebration of preservation. It tests a competitor’s ability to conjure hope from ashes, stretch meager rations into life-saving feasts, and weave subtle magic into the very food meant to sustain collapsing populations.
 
@@ -24,7 +24,7 @@ So far there has been 6 winners of this relics
 6. [[Flow Windgust]] - [[Verdant Reach Salad Bowl]]
 ## 📖 Overview
 
-- **Hosting Organization:** [[The Circle of the Blooming Table]] (COBT) 
+- **Hosting Organization:** [[Blooming Table]] (COBT) 
 - **Frequency:** Once every 100 years 
 - **Core Focus:** Crisis culinary arts, magical food stabilization, and field logistics under extreme pressure.
 - **Primary Reward:** The Blooming Table Relics (legendary humanitarian artifacts).
