@@ -53,18 +53,18 @@ Wide stone avenues wind between elegant estates, arcane colleges, public gardens
 At night, magical lanterns illuminate the streets with soft silver light while floating guide crystals drift above major roads. The skyline is dominated by elegant towers, observatories, and academy halls rather than warehouses or fortifications.
 
 The city feels wealthy, controlled, and quietly powerful.
-#### Silvergrove
+#### Silvergrove 1
 #### Roseward
 #### Foxglove
 #### Crystal Walk
-#### Blossom Plaza
-#### Moonhall
-#### Velvet Garden
+#### Blossom Plaza 1
+#### Moonhall 1
+#### Velvet Garden 1
 #### Crown Park
 #### Ivory Chapel
 #### Kingsgrove
 #### Elmward
-#### Birchfield 
+#### Birchfield 1
 
 ---
 #### 🍺 Lodge
