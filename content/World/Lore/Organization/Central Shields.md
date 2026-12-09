@@ -10,14 +10,6 @@ Symbol: A coin above a road
 draft: false
 Relationship Score: 0
 ---
-> [!infobox]+ Quickies  
-> **Type:**  City Guard
-> **Headquarters:**  [[Silvergrove City]]
-> **Leader:** Dorian Blackwell
-> **Size:** Large 
-> **Influence:** High in trade cities, moderate in rural zones
-> **Alignment:** Lawful Evil
-> **Symbol:** A coin above a road
 ## 📜 Overview
 The Central Shields, commonly called the **“Coin Stalkers”** by dock workers and merchants as a slure, are a structured security force responsible for protecting trade routes, market zones, and logistical infrastructure across key cities.
 
