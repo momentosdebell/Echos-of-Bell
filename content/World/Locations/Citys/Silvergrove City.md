@@ -54,16 +54,16 @@ At night, magical lanterns illuminate the streets with soft silver light while f
 
 The city feels wealthy, controlled, and quietly powerful.
 #### Silvergrove 1
-#### Roseward
-#### Foxglove
-#### Crystal Walk
+#### Roseward 1
+#### Foxglove 1
+#### Crystal Walk 1
 #### Blossom Plaza 1
 #### Moonhall 1
 #### Velvet Garden 1
-#### Crown Park
-#### Ivory Chapel
-#### Kingsgrove
-#### Elmward
+#### Crown Park 1
+#### Ivory Chapel 1
+#### Kingsgrove 1
+#### Elmward 1
 #### Birchfield 1
 
 ---
