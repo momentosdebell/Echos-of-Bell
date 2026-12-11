@@ -14,6 +14,7 @@ Residence: "[[Silvergrove City]]"
 Children:
   - "[[Sequoia]]"
 draft: false
+Relationship Score:
 ---
 ![[Gaganesh Orvil Amon Thorne.png]]
 

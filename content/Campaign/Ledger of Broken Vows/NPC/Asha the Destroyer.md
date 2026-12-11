@@ -10,7 +10,7 @@ Class: Metallic Dragon
 Residence: "[[World/Locations/Continents/Haarfakh|Haarfakh]]"
 Relationship Score:
 draft: true
-Birth: -3706
+Birth: -2006
 ---
 ## 📜 Overview
 ## 📖 Lore
