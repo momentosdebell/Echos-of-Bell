@@ -13,6 +13,8 @@ Cityzens:
   - Wind Genasi
 draft: true
 ---
+## 📜 Overview
+Not commonly known by pepole whos not living there, they might know the story [[World/Lore/Legends/Haarfakh|Haarfakh]]
 ## Citys 
 - [[Solhvilar]]
 - [[Virmholt]]
