@@ -13,6 +13,7 @@ Occupation:
   - Guide
 Residence:
   - "[[Velon]]"
+  - "[[Stofors]]"
 draft: false
 ---
 
