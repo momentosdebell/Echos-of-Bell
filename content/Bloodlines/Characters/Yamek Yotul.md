@@ -11,13 +11,12 @@ Race:
 Gender: Male
 Class: Ranger
 Father: "[[Scratch Yotul]]"
-Mother: "[[Ru Yotul]]"
+Mother: "[[Yana Yotul]]"
 Siblings:
   - "[[Yo Yotul]]"
   - "[[Yed'kanari Yotul]]"
 Former Partner: "[[Yo Yotul]]"
 draft: false
-
 ---
 ![[Yamek Yotul.jpeg]]
 

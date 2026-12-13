@@ -10,13 +10,12 @@ Race:
   - Goblin
 Gender: Female
 Father: "[[Scratch Yotul]]"
-Mother: "[[Ru Yotul]]"
+Mother: "[[Yana Yotul]]"
 Siblings:
   - "[[Yamek Yotul]]"
   - "[[Yed'kanari Yotul]]"
 Partner: "[[Yed'kanari Yotul]]"
 draft: false
-
 ---
 ![[Yo Yotul.jpeg]]
 

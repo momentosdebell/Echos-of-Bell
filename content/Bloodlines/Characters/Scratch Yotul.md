@@ -13,13 +13,12 @@ Father: "[[Mog Yotul]]"
 Mother: "[[Likki Nollac]]"
 Siblings:
   - "[[Hanna Nollac]]"
-Partner: "[[Ru Yotul]]"
+Partner: "[[Yana Yotul]]"
 Children:
   - "[[Yamek Yotul]]"
   - "[[Yo Yotul]]"
   - "[[Yed'kanari Yotul]]"
 draft: false
-
 ---
 ![[Scratch Yotul.jpeg]]
 
