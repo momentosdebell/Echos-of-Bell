@@ -10,6 +10,7 @@ Death:
 Gender: Female
 Class: Monk
 Occupation:
+  - Guide
 Residence:
   - "[[Velon]]"
 draft: false
@@ -40,5 +41,5 @@ draft: false
 
 ## ​📜 Overview 
 For a christmas one shot.
-The whole thing about Rudolf is widely misunderstood. One she is a female, name Ru! Dolf is her last name. Yes she worked with an old guy, but as a guid nothing els.
+The whole thing about Rudolf is widely misunderstood. One she is a female, name Ru! Dolf is her last name. Yes she worked with an old guy, but as a guide nothing els.
 Shes now sick of all this cold and just wana take an vecation on the [[Islegulf]]
