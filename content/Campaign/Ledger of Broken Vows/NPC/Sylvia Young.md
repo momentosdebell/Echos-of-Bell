@@ -7,7 +7,8 @@ Age: 19
 Gender: Female
 Orientation: Bisexual
 Class:
-Occupation: Baker
+Occupation:
+  - "[[The Sun-Bleached Gull|Store owner of The Sun-Bleached Gull]]"
 Residence:
 Relationship Score: 0
 Session:

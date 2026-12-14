@@ -1,0 +1,42 @@
+---
+Updated: 2026-12-14
+title: Nina North
+Img:
+Race: Human
+Age: 28
+Gender: Female
+Orientation: Straight
+Class:
+Occupation: Herbalist
+Residence:
+Relationship Score: 0
+Session:
+draft: true
+---
+
+```statblock
+name: Nina North
+size: Medium
+type: humanoid (Human)
+alignment: Neutral
+ac: 11
+hp: 7
+hit_dice: 2d8 + 2
+speed: 30 ft.
+stats: [12, 13, 14, 8, 10, 9]
+senses: Passive Perception 10
+languages: Common, Dwarvish
+cr: 1/8
+traits:
+  - name: Gender & Orientation
+    desc: Female, Straight.
+  - name: Quirk
+    desc: Scribbles quick notes in a tiny book.
+actions:
+  - name: Dagger
+    desc: "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+```
+
+## 📜 Overview
+
+## 📖 Lore
