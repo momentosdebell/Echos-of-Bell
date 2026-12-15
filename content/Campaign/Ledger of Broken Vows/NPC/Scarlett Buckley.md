@@ -30,6 +30,8 @@ cr: 1/8
 traits:
   - name: Gender & Orientation
     desc: Female, Bisexual.
+  - name: Appearance
+    desc: A slender character with tan skin with a relaxed posture, curved horns, a tufted tail, and brown short wavy hair, wearing worn clothes in olive and brown, carrying/wearing a pouch.
   - name: Quirk
     desc: Puffs cheeks out when holding back words.
 actions:

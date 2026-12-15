@@ -30,6 +30,8 @@ cr: 1/8
 traits:
   - name: Gender & Orientation
     desc: Female, Straight.
+  - name: Appearance
+    desc: A muscular character with a relaxed posture and brown short straight hair, wearing worn clothes in brown and tan, carrying/wearing a belt.
   - name: Quirk
     desc: Pokes arguments just to watch sparks fly.
 actions:

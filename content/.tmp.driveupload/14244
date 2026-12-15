@@ -1,0 +1,44 @@
+---
+Updated: 2026-12-15
+title: "Naomi Radcliffe"
+Img:
+Race: "Halfling"
+Age: 42
+Gender: Female
+Orientation: Straight
+Class:
+Occupation: "Guard"
+Residence:
+Relationship Score: 0
+Session:
+draft: true
+---
+
+```statblock
+name: "Naomi Radcliffe"
+size: Medium
+type: "humanoid (Halfling)"
+alignment: Lawful Neutral
+ac: 11
+hp: 6
+hit_dice: "2d8 + 1"
+speed: "25 ft."
+stats: [13, 11, 12, 9, 16, 13]
+senses: "Passive Perception 13"
+languages: "Common, Halfling"
+cr: 1/8
+traits:
+  - name: "Gender & Orientation"
+    desc: "Female, Straight."
+  - name: "Appearance"
+    desc: "A muscular halfling character with a upright posture, and brown bob messy hair, wearing simple clothes in black and orange, carrying/wearing scarf."
+  - name: "Quirk"
+    desc: "Gets sudden hiccups when eating fast."
+actions:
+  - name: "Dagger"
+    desc: "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) piercing damage."
+```
+
+## 📜 Overview
+
+## 📖 Lore

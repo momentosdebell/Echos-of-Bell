@@ -30,6 +30,8 @@ cr: 1/8
 traits:
   - name: Gender & Orientation
     desc: Female, Straight.
+  - name: Appearance
+    desc: A slender character with a relaxed posture and brown shoulder-length wavy hair, wearing worn clothes in green and tan, carrying/wearing a satchel.
   - name: Quirk
     desc: Scribbles quick notes in a tiny book.
 actions:

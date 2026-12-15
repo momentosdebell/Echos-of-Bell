@@ -1,0 +1,44 @@
+---
+Updated: 2026-12-15
+title: "Quinn Richardson"
+Img:
+Race: "Lizardfolk"
+Age: 25
+Gender: Female
+Orientation: Straight
+Class:
+Occupation: "Farmer"
+Residence:
+Relationship Score: 0
+Session:
+draft: true
+---
+
+```statblock
+name: "Quinn Richardson"
+size: Medium
+type: "humanoid (Lizardfolk)"
+alignment: Chaotic Neutral
+ac: 16
+hp: 9
+hit_dice: "2d8"
+speed: "30 ft."
+stats: [8, 9, 11, 14, 8, 9]
+senses: "Passive Perception 9"
+languages: "Common, Draconic"
+cr: 1/8
+traits:
+  - name: "Gender & Orientation"
+    desc: "Female, Straight."
+  - name: "Appearance"
+    desc: "A burly lizardfolk character with slate blue skin with a tilted posture, a whip-like tail, and white long straight hair, wearing plain clothes in violet and cream, carrying/wearing brooch."
+  - name: "Quirk"
+    desc: "Stretches arms overhead at awkward times."
+actions:
+  - name: "Unarmed Strike"
+    desc: "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1) bludgeoning damage."
+```
+
+## 📜 Overview
+
+## 📖 Lore
