@@ -1,6 +1,6 @@
 ---
 Updated: 2026-12-15
-title: Ebony New Squirrel
+title: Ebonys New Hut
 Location:
 Type: Inn
 Vibe: Old, Musty, Wild

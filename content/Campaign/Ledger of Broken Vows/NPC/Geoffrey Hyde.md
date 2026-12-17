@@ -7,7 +7,7 @@ Age: Alive, 63y/o
 Gender: Male
 Orientation: Straight
 Class:
-Occupation: "[[Ebony New Squirrel]]"
+Occupation: "[[Ebonys New Hut]]"
 Residence:
 Relationship Score: 0
 Session:
