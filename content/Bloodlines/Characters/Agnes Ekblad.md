@@ -54,7 +54,7 @@ Img: "[[Agnes Ekblad.png]]"
 **Path of the Beast (Flavor):** Agnes fights as a Path of the Beast Barbarian, though her rage manifests through fierce, animalistic behavior rather than monstrous physical mutations.
 
 - **Hair-Whip ("Tail"):** Instead of growing a beastly tail, Agnes whips and lashes out with her own hair.
-- **Natural Nails ("Claws"):** She always wears ordinary, everyday nails rather than sprouting claws, tearing into foes through sheer ferocity and strengths
+- **Natural Nails ("Claws"):** She always wears ordinary, everyday nails rather than sprouting claws, tearing into foes through sheer ferocity and strength.
 
 ## ⚔️ Equipment
 - [Alchemy Jug](https://dnd5e.wikidot.com/wondrous-items:alchemy-jug)
