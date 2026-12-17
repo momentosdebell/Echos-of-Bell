@@ -1,24 +1,22 @@
 ## Wierd
 - Cat
-- Mole
-- Cow
-- Goose
-- Chicken
-- Crow
+- Mole 0
+- Cow 0 
+- Goose 0 
+- Chicken 0 
+- Crow 0
 - Frog
-- Snail
-- Squirrel
+- Snail 0 
+- Squirrel 0
 - Goat
 - Unicorn
-- Pixie
-- Flumph
-- Kenku
+- Pixie 0
+- Flumph 0
 - Blink dog
 - Treant
-- Myconid
+- Myconid 0
 - Pseudodragon
-- Sprite
-- Faerie dragon
+- Sprite /0
 - Dryad
 - Satyr
 - Nixie
