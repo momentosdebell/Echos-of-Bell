@@ -6,7 +6,6 @@ Type: City
 Vibe:
   - Lazy
   - Merry
-  - Cold
   - Sooty
 Custodian:
 Population: 10350
