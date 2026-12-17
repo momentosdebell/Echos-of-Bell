@@ -3,7 +3,7 @@ Updated: 2026-12-15
 title: Mia Graves
 Img:
 Race: Orc
-Age: 37
+Age: Alive, 37y/o
 Gender: Female
 Orientation: Straight
 Class:
@@ -13,6 +13,7 @@ Residence:
 Relationship Score: 0
 Session:
 draft: true
+Birth: 1485
 ---
 
 ```statblock

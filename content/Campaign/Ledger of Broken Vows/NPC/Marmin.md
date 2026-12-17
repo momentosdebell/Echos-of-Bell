@@ -4,7 +4,7 @@ title:
 Img:
 Race:
   - Goblin
-Age: "167"
+Age: Alive, 167y/o
 Gender: Male
 Class: Sorcerer
 Occupation:
@@ -15,6 +15,7 @@ Session:
 Campaign: "[[Campaign/Ledger of Broken Vows/index|Ledger of Broken Vows]]"
 Links:
 Author: Isabelle Lindén
+Birth: 1355
 ---
 ## 📜 Overview
 

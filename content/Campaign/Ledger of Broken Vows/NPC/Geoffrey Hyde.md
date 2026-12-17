@@ -1,9 +1,9 @@
 ---
 Updated: 2026-12-15
-title: "Geoffrey Hyde"
+title: Geoffrey Hyde
 Img:
-Race: "Satyr"
-Age: 63
+Race: Satyr
+Age: Alive, 63y/o
 Gender: Male
 Orientation: Straight
 Class:
@@ -12,6 +12,7 @@ Residence:
 Relationship Score: 0
 Session:
 draft: true
+Birth: 1459
 ---
 
 ```statblock

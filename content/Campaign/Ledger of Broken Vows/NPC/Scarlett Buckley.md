@@ -3,7 +3,7 @@ Updated: 2026-12-14
 title: Scarlett Buckley
 Img:
 Race: Satyr
-Age: 49
+Age: Alive, 49y/o
 Gender: Female
 Orientation: Bisexual
 Class:
@@ -12,6 +12,7 @@ Residence:
 Relationship Score: 0
 Session:
 draft: true
+Birth: 1473
 ---
 
 ```statblock

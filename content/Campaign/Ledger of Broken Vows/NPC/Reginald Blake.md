@@ -3,7 +3,7 @@ Updated: 2026-12-15
 title: Reginald Blake
 Img:
 Race: Halfling
-Age: 34
+Age: Alive, 34y/o
 Gender: Male
 Orientation: Bisexual
 Class:
@@ -13,6 +13,7 @@ Residence:
 Relationship Score: 0
 Session:
 draft: true
+Birth: 1488
 ---
 
 ```statblock

@@ -3,7 +3,7 @@ Updated: 2026-12-14
 title: Nina North
 Img:
 Race: Human
-Age: 28
+Age: Alive, 28y/o
 Gender: Female
 Orientation: Straight
 Class:
@@ -12,6 +12,7 @@ Residence:
 Relationship Score: 0
 Session:
 draft: true
+Birth: 1494
 ---
 
 ```statblock

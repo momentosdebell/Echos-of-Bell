@@ -1,17 +1,18 @@
 ---
 Updated: 2026-12-15
-title: "Josephine Wood"
+title: Josephine Wood
 Img:
-Race: "Lizardfolk"
-Age: 48
+Race: Lizardfolk
+Age: Alive, 48y/o
 Gender: Female
 Orientation: Bisexual
 Class:
-Occupation: "Butcher"
+Occupation: Butcher
 Residence:
 Relationship Score: 0
 Session:
 draft: true
+Birth: 1474
 ---
 
 ```statblock

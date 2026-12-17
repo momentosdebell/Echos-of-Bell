@@ -1,17 +1,18 @@
 ---
 Updated: 2026-12-15
-title: "Godfrey Randall"
+title: Godfrey Randall
 Img:
-Race: "Tiefling"
-Age: 48
+Race: Tiefling
+Age: Alive, 48y/o
 Gender: Male
 Orientation: Asexual
 Class:
-Occupation: "Healer"
+Occupation: Healer
 Residence:
 Relationship Score: 0
 Session:
 draft: true
+Birth: 1474
 ---
 
 ```statblock

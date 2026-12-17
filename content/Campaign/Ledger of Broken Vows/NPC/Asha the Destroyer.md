@@ -4,7 +4,7 @@ title:
 Img:
 Race:
   - Dragon (White)
-Age: 3500+
+Age: Alive, 3528y/o
 Gender: Female
 Class: Metallic Dragon
 Residence: "[[World/Locations/Continents/Haarfakh|Haarfakh]]"
