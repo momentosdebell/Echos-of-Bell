@@ -7,12 +7,9 @@ Vibe:
   - Ancient
   - Breathtaking
   - Calm
-Custodian:
 Population: 17450
-Cityzens:
 Races:
   - Elf
-Economy:
 Info:
   - Tavern-Inn
   - Butcher
@@ -38,7 +35,6 @@ Info:
   - Bowyer
   - Barracks
   - Cobbler
-Session:
 draft: false
 ---
 ## 📜 Overview

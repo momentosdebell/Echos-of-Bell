@@ -8,16 +8,13 @@ Vibe:
   - Cheap
   - Glowing
   - Airy
-Custodian:
 Population: 4950
-Cityzens:
 Races:
   - Gnome
   - Halfling
   - Centaur
   - Genasi
   - Shifter
-Economy:
 Info:
   - Inn
   - Guardhouse
@@ -32,7 +29,6 @@ Info:
   - Brewer
   - Tavern
   - Shrine
-Session:
 draft: false
 ---
 ## 📜 Overview

@@ -8,14 +8,11 @@ Vibe:
   - Giggling
   - Bizarre
   - Expensive
-Custodian:
 Population: 8400
-Cityzens:
 Races:
   - Centaur
   - Gnome
   - Half-Orc
-Economy:
 Info:
   - Tavern-Inn
   - Tanner
@@ -33,7 +30,6 @@ Info:
   - Cobbler
   - Bowyer
   - Stonemason
-Session:
 draft: false
 ---
 ## 📜 Overview

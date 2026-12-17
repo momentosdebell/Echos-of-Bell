@@ -8,16 +8,13 @@ Vibe:
   - Herbal
   - Perfumed
   - Frantic
-Custodian:
 Population: 16250
-Cityzens:
 Races:
   - Tabaxi
   - Kenku
   - Elf
   - Halfling
   - Aarakocra
-Economy:
 Info:
   - Tavern-Inn
   - Stonemason
@@ -42,7 +39,6 @@ Info:
   - Butcher
   - Potter
   - Apothecary
-Session:
 draft: false
 ---
 ## 📜 Overview

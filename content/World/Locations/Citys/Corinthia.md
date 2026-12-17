@@ -8,16 +8,13 @@ Vibe:
   - Rugged
   - Unpredictable
   - Dark
-Custodian:
 Population: 23150
-Cityzens:
 Races:
   - Tiefling
   - Elf
   - Tabaxi
   - Satyr
   - Kenku
-Economy:
 Info:
   - Tavern
   - Brewer
@@ -47,7 +44,6 @@ Info:
   - Weaver
   - Guardhouse
   - Potter
-Session:
 draft: false
 ---
 ## 📜 Overview

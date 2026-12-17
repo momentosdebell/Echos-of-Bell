@@ -8,12 +8,9 @@ Vibe:
   - Old
   - Shimmering
   - Calm
-Custodian:
 Population: 15650
-Cityzens:
 Races:
   - Tiefling
-Economy:
 Info:
   - Tavern-Inn
   - Carpenter
@@ -37,7 +34,6 @@ Info:
   - Inn
   - Messenger
   - Brewer
-Session:
 draft: false
 ---
 ## 📜 Overview

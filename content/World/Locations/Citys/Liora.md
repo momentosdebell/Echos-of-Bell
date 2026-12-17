@@ -6,7 +6,6 @@ Location: "[[Keln]]"
 Vibe:
   - Mediterranean
   - Carefree
-Custodian:
 Population: "2800"
 Cityzens:
   - Human

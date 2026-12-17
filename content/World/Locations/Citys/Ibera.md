@@ -8,16 +8,13 @@ Vibe:
   - Weird
   - Narrow
   - Shimmering
-Custodian:
 Population: 18050
-Cityzens:
 Races:
   - Firbolg
   - Tortle
   - Goliath
   - Dwarf
   - Tiefling
-Economy:
 Info:
   - Tavern
   - Graveyard
@@ -43,7 +40,6 @@ Info:
   - Fletcher
   - Messenger
   - Cartographer
-Session:
 draft: false
 ---
 ## 📜 Overview

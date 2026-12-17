@@ -8,15 +8,12 @@ Vibe:
   - Dark
   - Moody
   - Clattering
-Custodian:
 Population: 15000
-Cityzens:
 Races:
   - Genasi
   - Gnome
   - Dragonborn
   - Centaur
-Economy:
 Info:
   - Tavern
   - Butcher
@@ -39,7 +36,6 @@ Info:
   - Magic Shop
   - Tanner
   - Tannery
-Session:
 draft: false
 ---
 ## 📜 Overview

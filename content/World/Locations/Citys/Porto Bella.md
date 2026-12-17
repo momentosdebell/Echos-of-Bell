@@ -8,15 +8,12 @@ Vibe:
   - Loud-mouthed
   - Ivy-covered
   - Cheap
-Custodian:
 Population: 20300
-Cityzens:
 Races:
   - Goliath
   - Shifter
   - Half-Orc
   - Tiefling
-Economy:
 Info:
   - Inn
   - Messenger
@@ -44,7 +41,6 @@ Info:
   - Pawnshop
   - Alchemist
   - Weaver
-Session:
 draft: false
 ---
 ## 📜 Overview

@@ -8,15 +8,12 @@ Vibe:
   - Cozy
   - Haunted
   - Fresh
-Custodian:
 Population: 4400
-Cityzens:
 Races:
   - Elf
   - Shifter
   - Gnome
   - Halfling
-Economy:
 Info:
   - Tavern
   - Messenger
@@ -30,7 +27,6 @@ Info:
   - Watchtower
   - Potter
   - Tanner
-Session:
 draft: true
 ---
 ## 📜 Overview
