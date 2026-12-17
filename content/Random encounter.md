@@ -17,21 +17,18 @@
 - Myconid 0
 - Pseudodragon
 - Sprite /0
-- Dryad
-- Satyr
-- Nixie
+- Nixie 0
 - Awakened shrub
 - Awakened tree
 - Giant frog
 - Giant badger
 - Giant crab
 - Giant owl
-- Changeling
-- Boggle
-- Chwinga
-- Almiraj
+- Boggle 0
+- Chwinga 0
+- Almiraj 0
 - Moorbounder
-- Tressym
+- Tressym 0
 
 ## Humanoid 
 - Commoner
