@@ -26,7 +26,7 @@ Img: "[[Agnes Ekblad.png]]"
 **Agnes Ekblad** is a tall, resilient human innkeeper in **[[Ever Peak]]** and longtime proprietor of **[[World/Locations/Venues/The Shelf]]**. Inheriting her notable stature and grit from her Goliath grandmother, she spent decades transforming a century-old hillside home alongside her husband, **[[Gustav Ekblad]]** ("GusGus"). Warm, lively, and known to every guest by name, Agnes turned the tavern she inherited from her mother, **[[Bromhilda Winterfrost]]**, into a living time capsule of stories, comfort, and community.
 
 ## 🎭 Personality
- Bubbly, warm, and tough-minded, Agnes combines a playful spark and welcoming hospitality with the stubborn grit inherited from her grandmother. She loves reminiscing about her youth and adventures with **[[Gustav Ekblad]]**, greets every guest by name, and stays steady through hard times
+ Bubbly, warm, and tough-minded, Agnes combines a playful spark and welcoming hospitality with the stubborn grit inherited from her grandmother. She loves reminiscing about her youth and adventures with **[[Gustav Ekblad]]**, greets every guest by name, and stays steady through hard times.
 
 ## 🏠 Background
 **Origin** Agnes is a human whose tall build, physical resilience, and grit trace back to her Goliath grandmother.
@@ -54,7 +54,7 @@ Img: "[[Agnes Ekblad.png]]"
 **Path of the Beast (Flavor):** Agnes fights as a Path of the Beast Barbarian, though her rage manifests through fierce, animalistic behavior rather than monstrous physical mutations.
 
 - **Hair-Whip ("Tail"):** Instead of growing a beastly tail, Agnes whips and lashes out with her own hair.
-- **Natural Nails ("Claws"):** She always wears ordinary, everyday nails rather than sprouting claws, tearing into foes through sheer ferocity and strength.
+- **Natural Nails ("Claws"):** She always wears ordinary, everyday nails rather than sprouting claws, tearing into foes through sheer ferocity and strengths
 
 ## ⚔️ Equipment
 - [Alchemy Jug](https://dnd5e.wikidot.com/wondrous-items:alchemy-jug)
