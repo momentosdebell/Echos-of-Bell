@@ -7,7 +7,7 @@ Region:
   - "[[Valanor]]"
 Leader: "[[Marmin]]"
 Size: Unknown
-Symbol: One wand, eight small  lines on top for every schools of magic.
+Symbol: One wand, eight small lines on top for every schools of magic.
 draft: false
 ---
 

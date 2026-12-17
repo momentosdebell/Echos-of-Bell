@@ -6,7 +6,7 @@ Category:
 Leader:
 Alignment: True Natural
 Size: Large
-Symbol: A rat take ring
+Symbol: A rat in a ring
 draft: false
 ---
 ## 📜 Overview
