@@ -1,7 +1,7 @@
 ---
 Updated: 2026-12-17
 title: Noria
-Location:
+Location: "[[Keln]]"
 Type: City
 Vibe:
   - Ancient
