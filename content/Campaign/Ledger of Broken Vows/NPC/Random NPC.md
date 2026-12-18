@@ -12,5 +12,8 @@ Relationship Score: -100
 Session:
 draft: true
 ---
+[[Scarlett Buckley]] - [[1A. Missing Merch]]
+[[Godfrey Randall]] - [[1B. Fake Tickets]]
+
 ## 📜 Overview
 ## 📖 Lore
