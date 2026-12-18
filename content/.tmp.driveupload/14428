@@ -1,0 +1,1342 @@
+{
+  "settings": {
+    "excludeFolders": [],
+    "trackNonMarkdown": true,
+    "defaultRangeDays": 7,
+    "minVisits": 0,
+    "visitCooldownMinutes": 5,
+    "idleThresholdMinutes": 3,
+    "trendMetric": "opens",
+    "trendDisplay": "delta",
+    "legacyLogPath": "",
+    "legacyImported": false
+  },
+  "notes": {
+    "Campaign/Ledger of Broken Vows/NPC/Geoffrey Hyde.md": {
+      "total": 7,
+      "first": "2026-12-17T11:46:15.608Z",
+      "last": "2026-12-17T19:45:23.642Z",
+      "ctime": 1797338479275,
+      "daily": {
+        "2026-12-17": 7
+      },
+      "activeSeconds": 900,
+      "activeDaily": {
+        "2026-12-17": 900
+      }
+    },
+    "private/Settings/NPC-Raser.md": {
+      "total": 1,
+      "first": "2026-12-17T11:48:23.224Z",
+      "last": "2026-12-17T11:48:23.224Z",
+      "ctime": 1797274806673,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 3165,
+      "activeDaily": {
+        "2026-12-17": 3165
+      }
+    },
+    "Random encounter.md": {
+      "total": 5,
+      "first": "2026-12-17T11:50:27.502Z",
+      "last": "2026-12-17T20:04:05.136Z",
+      "ctime": 1797502351372,
+      "daily": {
+        "2026-12-17": 5
+      },
+      "activeSeconds": 3300,
+      "activeDaily": {
+        "2026-12-17": 3300
+      }
+    },
+    "private/Settings/NPC-Looks.md": {
+      "total": 4,
+      "first": "2026-12-17T15:12:27.053Z",
+      "last": "2026-12-17T18:22:43.460Z",
+      "ctime": 1797329276546,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 840,
+      "activeDaily": {
+        "2026-12-17": 840
+      }
+    },
+    "private/Templates/NPC.md": {
+      "total": 9,
+      "first": "2026-12-17T15:29:43.108Z",
+      "last": "2026-12-17T18:19:16.940Z",
+      "ctime": 1797502349899,
+      "daily": {
+        "2026-12-17": 9
+      },
+      "activeSeconds": 1755,
+      "activeDaily": {
+        "2026-12-17": 1755
+      }
+    },
+    "World/NPC/Adoot Ironneck.md": {
+      "total": 2,
+      "first": "2026-12-17T15:30:13.720Z",
+      "last": "2026-12-17T16:07:06.115Z",
+      "ctime": 1790492338032,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 105,
+      "activeDaily": {
+        "2026-12-17": 105
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Mia Graves.md": {
+      "total": 2,
+      "first": "2026-12-17T15:55:28.057Z",
+      "last": "2026-12-17T16:05:23.082Z",
+      "ctime": 1797333126685,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "private/Settings/Settings.md": {
+      "total": 2,
+      "first": "2026-12-17T15:58:25.699Z",
+      "last": "2026-12-17T16:06:46.624Z",
+      "ctime": 1796118460908,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 360,
+      "activeDaily": {
+        "2026-12-17": 360
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Asha the Destroyer.md": {
+      "total": 2,
+      "first": "2026-12-17T16:03:08.101Z",
+      "last": "2026-12-17T19:07:16.518Z",
+      "ctime": 1796819015086,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Dementors.md": {
+      "total": 1,
+      "first": "2026-12-17T16:03:09.693Z",
+      "last": "2026-12-17T16:03:09.693Z",
+      "ctime": 1796289468950,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Godfrey Randall.md": {
+      "total": 1,
+      "first": "2026-12-17T16:03:15.559Z",
+      "last": "2026-12-17T16:03:15.559Z",
+      "ctime": 1797332968191,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Josephine Wood.md": {
+      "total": 1,
+      "first": "2026-12-17T16:04:19.467Z",
+      "last": "2026-12-17T16:04:19.467Z",
+      "ctime": 1797340563265,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Marmin.md": {
+      "total": 1,
+      "first": "2026-12-17T16:04:41.010Z",
+      "last": "2026-12-17T16:04:41.010Z",
+      "ctime": 1796289469275,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Matilda Mercer.md": {
+      "total": 1,
+      "first": "2026-12-17T16:05:04.504Z",
+      "last": "2026-12-17T16:05:04.504Z",
+      "ctime": 1797278028827,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Nina North.md": {
+      "total": 1,
+      "first": "2026-12-17T16:05:42.494Z",
+      "last": "2026-12-17T16:05:42.494Z",
+      "ctime": 1797278028827,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Reginald Blake.md": {
+      "total": 2,
+      "first": "2026-12-17T16:05:59.068Z",
+      "last": "2026-12-17T18:03:01.135Z",
+      "ctime": 1797340507882,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Scarlett Buckley.md": {
+      "total": 1,
+      "first": "2026-12-17T16:06:16.665Z",
+      "last": "2026-12-17T16:06:16.665Z",
+      "ctime": 1797278028827,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Velvet Hex.md": {
+      "total": 4,
+      "first": "2026-12-17T16:06:35.364Z",
+      "last": "2026-12-17T18:43:34.116Z",
+      "ctime": 1796554259164,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 150,
+      "activeDaily": {
+        "2026-12-17": 150
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Weeping Angel.md": {
+      "total": 1,
+      "first": "2026-12-17T16:06:40.667Z",
+      "last": "2026-12-17T16:06:40.667Z",
+      "ctime": 1797250744098,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Campaign/Ledger of Broken Vows/private/Progression.md": {
+      "total": 2,
+      "first": "2026-12-17T17:51:46.651Z",
+      "last": "2026-12-17T17:57:13.290Z",
+      "ctime": 1797329276367,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 225,
+      "activeDaily": {
+        "2026-12-17": 225
+      }
+    },
+    "Campaign/Ledger of Broken Vows/Players/Session Log.md": {
+      "total": 2,
+      "first": "2026-12-17T17:54:38.884Z",
+      "last": "2026-12-17T20:16:22.038Z",
+      "ctime": 1797530078822,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 75,
+      "activeDaily": {
+        "2026-12-17": 75
+      }
+    },
+    "Campaign/Ledger of Broken Vows/index.md": {
+      "total": 1,
+      "first": "2026-12-17T17:54:47.902Z",
+      "last": "2026-12-17T17:54:47.902Z",
+      "ctime": 1796289468748,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "Campaign/Ledger of Broken Vows/private/Campaign/1. A Hex Over Silvergrove (1-3)/1. Welcome to the City (2).md": {
+      "total": 3,
+      "first": "2026-12-17T17:59:29.256Z",
+      "last": "2026-12-17T20:15:38.285Z",
+      "ctime": 1796730484034,
+      "daily": {
+        "2026-12-17": 3
+      },
+      "activeSeconds": 285,
+      "activeDaily": {
+        "2026-12-17": 285
+      }
+    },
+    "Campaign/Ledger of Broken Vows/private/Campaign/1. A Hex Over Silvergrove (1-3)/2. The Concert.md": {
+      "total": 1,
+      "first": "2026-12-17T17:59:38.630Z",
+      "last": "2026-12-17T17:59:38.630Z",
+      "ctime": 1796961262482,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 120,
+      "activeDaily": {
+        "2026-12-17": 120
+      }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Bartholomew Appleby.md": {
+      "total": 2,
+      "first": "2026-12-17T18:00:42.489Z",
+      "last": "2026-12-17T19:07:35.018Z",
+      "ctime": 1797530441919,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "Campaign/Ledger of Broken Vows/private/Campaign/1. A Hex Over Silvergrove (1-3)/2A. Names We Keep (3).md": {
+      "total": 1,
+      "first": "2026-12-17T18:02:54.091Z",
+      "last": "2026-12-17T18:02:54.091Z",
+      "ctime": 1796730484295,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "private/Templates/Town.md": {
+      "total": 1,
+      "first": "2026-12-17T18:19:31.522Z",
+      "last": "2026-12-17T18:19:31.522Z",
+      "ctime": 1797502351394,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "private/Templates/City.md": {
+      "total": 1,
+      "first": "2026-12-17T18:19:53.627Z",
+      "last": "2026-12-17T18:19:53.627Z",
+      "ctime": 1797531593457,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 165,
+      "activeDaily": {
+        "2026-12-17": 165
+      }
+    },
+    "private/Settings/Town-Generator.md": {
+      "total": 1,
+      "first": "2026-12-17T18:22:47.516Z",
+      "last": "2026-12-17T18:22:47.516Z",
+      "ctime": 1797502351388,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "private/Settings/Town-Buildings.md": {
+      "total": 1,
+      "first": "2026-12-17T18:22:48.643Z",
+      "last": "2026-12-17T18:22:48.643Z",
+      "ctime": 1797502351386,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 210,
+      "activeDaily": {
+        "2026-12-17": 210
+      }
+    },
+    "World/Locations/Citys/Ibera.md": {
+      "total": 5,
+      "first": "2026-12-17T18:25:01.020Z",
+      "last": "2026-12-17T18:46:21.040Z",
+      "ctime": 1796379766249,
+      "daily": {
+        "2026-12-17": 5
+      },
+      "activeSeconds": 105,
+      "activeDaily": {
+        "2026-12-17": 105
+      }
+    },
+    "World/Locations/Citys/Corinthia.md": {
+      "total": 4,
+      "first": "2026-12-17T18:27:53.441Z",
+      "last": "2026-12-17T18:46:00.237Z",
+      "ctime": 1796379766077,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 105,
+      "activeDaily": {
+        "2026-12-17": 105
+      }
+    },
+    "World/Locations/Citys/Alba.md": {
+      "total": 5,
+      "first": "2026-12-17T18:19:21.001Z",
+      "last": "2026-12-17T18:45:30.478Z",
+      "ctime": 1797532155354,
+      "daily": {
+        "2026-12-17": 5
+      },
+      "activeSeconds": 75,
+      "activeDaily": {
+        "2026-12-17": 75
+      }
+    },
+    "World/Locations/Citys/Hunaja.md": {
+      "total": 4,
+      "first": "2026-12-17T18:29:59.816Z",
+      "last": "2026-12-17T18:46:16.508Z",
+      "ctime": 1796379765980,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 90,
+      "activeDaily": {
+        "2026-12-17": 90
+      }
+    },
+    "World/Locations/Citys/Serenisma.md": {
+      "total": 5,
+      "first": "2026-12-17T18:30:37.520Z",
+      "last": "2026-12-17T18:46:53.429Z",
+      "ctime": 1796379766270,
+      "daily": {
+        "2026-12-17": 5
+      },
+      "activeSeconds": 120,
+      "activeDaily": {
+        "2026-12-17": 120
+      }
+    },
+    "World/Locations/Citys/Porto Bella.md": {
+      "total": 4,
+      "first": "2026-12-17T18:32:18.154Z",
+      "last": "2026-12-17T18:46:44.114Z",
+      "ctime": 1796379766094,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 90,
+      "activeDaily": {
+        "2026-12-17": 90
+      }
+    },
+    "World/Locations/Citys/Bresisis.md": {
+      "total": 4,
+      "first": "2026-12-17T18:33:21.091Z",
+      "last": "2026-12-17T18:45:54.740Z",
+      "ctime": 1796379765942,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 90,
+      "activeDaily": {
+        "2026-12-17": 90
+      }
+    },
+    "World/Locations/Continents/Keln.md": {
+      "total": 2,
+      "first": "2026-12-17T18:34:02.536Z",
+      "last": "2026-12-17T20:01:51.510Z",
+      "ctime": 1796205288076,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Cuevas de Verde.md": {
+      "total": 4,
+      "first": "2026-12-17T18:34:50.654Z",
+      "last": "2026-12-17T18:46:04.872Z",
+      "ctime": 1796379766232,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 60,
+      "activeDaily": {
+        "2026-12-17": 60
+      }
+    },
+    "World/Locations/Citys/Noria.md": {
+      "total": 4,
+      "first": "2026-12-17T18:35:40.174Z",
+      "last": "2026-12-17T18:46:38.065Z",
+      "ctime": 1796379765901,
+      "daily": {
+        "2026-12-17": 4
+      },
+      "activeSeconds": 90,
+      "activeDaily": {
+        "2026-12-17": 90
+      }
+    },
+    "World/Locations/Citys/Aurelia.md": {
+      "total": 3,
+      "first": "2026-12-17T18:36:59.837Z",
+      "last": "2026-12-17T18:45:50.699Z",
+      "ctime": 1796379766141,
+      "daily": {
+        "2026-12-17": 3
+      },
+      "activeSeconds": 105,
+      "activeDaily": {
+        "2026-12-17": 105
+      }
+    },
+    "World/Locations/Citys/Almeria.md": {
+      "total": 3,
+      "first": "2026-12-17T18:38:47.502Z",
+      "last": "2026-12-17T18:44:24.771Z",
+      "ctime": 1796379766400,
+      "daily": {
+        "2026-12-17": 3
+      },
+      "activeSeconds": 120,
+      "activeDaily": {
+        "2026-12-17": 120
+      }
+    },
+    "World/Locations/Citys/Ambervale.md": {
+      "total": 2,
+      "first": "2026-12-17T18:39:48.753Z",
+      "last": "2026-12-17T18:45:27.923Z",
+      "ctime": 1796118460536,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "World/Locations/Citys/Ashko.md": {
+      "total": 2,
+      "first": "2026-12-17T18:39:50.757Z",
+      "last": "2026-12-17T18:45:49.302Z",
+      "ctime": 1796379766211,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 45,
+      "activeDaily": {
+        "2026-12-17": 45
+      }
+    },
+    "World/Locations/Citys/Brink.md": {
+      "total": 2,
+      "first": "2026-12-17T18:40:55.672Z",
+      "last": "2026-12-17T18:45:58.529Z",
+      "ctime": 1796379765867,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "World/Locations/Citys/Dorn’alen.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:03.574Z",
+      "last": "2026-12-17T18:46:08.174Z",
+      "ctime": 1796379766191,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Draven.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:06.013Z",
+      "last": "2026-12-17T18:46:09.684Z",
+      "ctime": 1796379766308,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Ever Peak.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:09.081Z",
+      "last": "2026-12-17T18:46:11.216Z",
+      "ctime": 1796118460526,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Gli’kor.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:11.028Z",
+      "last": "2026-12-17T18:46:13.759Z",
+      "ctime": 1796379765884,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "World/Locations/Citys/index.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:17.871Z",
+      "last": "2026-12-17T18:46:24.392Z",
+      "ctime": 1796118460557,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Kraton.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:19.372Z",
+      "last": "2026-12-17T18:46:26.837Z",
+      "ctime": 1796379766056,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Liora.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:23.110Z",
+      "last": "2026-12-17T18:46:28.037Z",
+      "ctime": 1796118460542,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "World/Locations/Citys/Lowden.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:25.493Z",
+      "last": "2026-12-17T18:46:30.364Z",
+      "ctime": 1797502351402,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "World/Locations/Citys/Luminel.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:32.310Z",
+      "last": "2026-12-17T18:46:34.237Z",
+      "ctime": 1796379766174,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/New Thalasor.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:35.445Z",
+      "last": "2026-12-17T18:46:35.887Z",
+      "ctime": 1796379765959,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Nyxk.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:39.744Z",
+      "last": "2026-12-17T18:46:42.669Z",
+      "ctime": 1796379766040,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Rillmorn.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:44.214Z",
+      "last": "2026-12-17T18:46:48.567Z",
+      "ctime": 1796379766383,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "World/Locations/Citys/Rivergold.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:46.815Z",
+      "last": "2026-12-17T18:46:50.568Z",
+      "ctime": 1796118460577,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Rotvik.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:48.116Z",
+      "last": "2026-12-17T18:46:51.854Z",
+      "ctime": 1796379766153,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Silvergrove City.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:52.797Z",
+      "last": "2026-12-17T18:50:51.491Z",
+      "ctime": 1796118460638,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Solhvilar.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:54.656Z",
+      "last": "2026-12-17T18:47:00.602Z",
+      "ctime": 1796379765845,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Sporat.md": {
+      "total": 2,
+      "first": "2026-12-17T18:41:57.351Z",
+      "last": "2026-12-17T18:47:02.665Z",
+      "ctime": 1796379766018,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "World/Locations/Citys/Syraleen.md": {
+      "total": 2,
+      "first": "2026-12-17T18:42:00.220Z",
+      "last": "2026-12-17T18:47:07.342Z",
+      "ctime": 1796379765918,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "World/Locations/Citys/Thalasor.md": {
+      "total": 2,
+      "first": "2026-12-17T18:42:02.456Z",
+      "last": "2026-12-17T18:47:09.006Z",
+      "ctime": 1796118460941,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Urel’drath.md": {
+      "total": 2,
+      "first": "2026-12-17T18:42:04.851Z",
+      "last": "2026-12-17T18:47:13.029Z",
+      "ctime": 1796379766123,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 0,
+      "activeDaily": {}
+    },
+    "World/Locations/Citys/Vaelen’thil.md": {
+      "total": 2,
+      "first": "2026-12-17T18:42:07.829Z",
+      "last": "2026-12-17T18:47:14.521Z",
+      "ctime": 1796379766111,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "World/Locations/Citys/Virmholt.md": {
+      "total": 2,
+      "first": "2026-12-17T18:42:09.827Z",
+      "last": "2026-12-17T18:47:16.469Z",
+      "ctime": 1796379766284,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 135,
+      "activeDaily": {
+        "2026-12-17": 135
+      }
+    },
+    "Bloodlines/Origin/De Rivièr.base": {
+      "total": 1,
+      "first": "2026-12-17T18:51:53.146Z",
+      "last": "2026-12-17T18:51:53.146Z",
+      "ctime": 1787840390687,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 240,
+      "activeDaily": {
+        "2026-12-17": 240
+      }
+    },
+    "Bloodlines/Origin/Dong.base": {
+      "total": 1,
+      "first": "2026-12-17T18:51:59.704Z",
+      "last": "2026-12-17T18:51:59.704Z",
+      "ctime": 1787840390697,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Bloodlines/Origin/index.md": {
+      "total": 1,
+      "first": "2026-12-17T18:52:12.490Z",
+      "last": "2026-12-17T18:52:12.490Z",
+      "ctime": 1788363880530,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 30,
+      "activeDaily": {
+        "2026-12-17": 30
+      }
+    },
+    "Campaign/Ledger of Broken Vows/private/Campaign/1. A Hex Over Silvergrove (1-3)/2C. The Stalker.md": {
+      "total": 1,
+      "first": "2026-12-17T20:03:26.576Z",
+      "last": "2026-12-17T20:03:26.576Z",
+      "ctime": 1796961262994,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 15,
+      "activeDaily": {
+        "2026-12-17": 15
+      }
+    },
+    "Bloodlines/Characters/Agnes Ekblad.md": {
+      "total": 1,
+      "first": "2026-12-17T20:18:32.158Z",
+      "last": "2026-12-17T20:18:32.158Z",
+      "ctime": 1796118456520,
+      "daily": {
+        "2026-12-17": 1
+      },
+      "activeSeconds": 510,
+      "activeDaily": {
+        "2026-12-17": 510
+      }
+    }
+  },
+  "pending": {
+    "World/Locations/Citys/Upper Gull's Gate.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T14:50:45.229Z",
+        "last": "2026-12-17T14:50:45.229Z",
+        "ctime": 1797519044687,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 45,
+        "activeDaily": {
+          "2026-12-17": 45
+        }
+      },
+      "removedAt": 1797519103734
+    },
+    "World/Locations/Citys/Crispgate.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T14:51:48.184Z",
+        "last": "2026-12-17T14:51:48.184Z",
+        "ctime": 1797519107897,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797519129546
+    },
+    "World/Locations/Citys/Lavenderpoint.md": {
+      "entry": {
+        "total": 2,
+        "first": "2026-12-17T15:10:24.192Z",
+        "last": "2026-12-17T15:10:33.259Z",
+        "ctime": 1797520224083,
+        "daily": {
+          "2026-12-17": 2
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797520254565
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Malcolm Chambers.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:10:58.497Z",
+        "last": "2026-12-17T15:10:58.497Z",
+        "ctime": 1797520258347,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 90,
+        "activeDaily": {
+          "2026-12-17": 90
+        }
+      },
+      "removedAt": 1797520340432
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Judith Drake.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:35:06.728Z",
+        "last": "2026-12-17T15:35:06.728Z",
+        "ctime": 1797521706387,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797521723531
+    },
+    "sss.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:37:39.803Z",
+        "last": "2026-12-17T15:37:39.803Z",
+        "ctime": 1797521859743,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797521891034
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Cole Parsons.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:42:36.800Z",
+        "last": "2026-12-17T15:42:36.800Z",
+        "ctime": 1797522156538,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 150,
+        "activeDaily": {
+          "2026-12-17": 150
+        }
+      },
+      "removedAt": 1797522311370
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Wyatt King.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:46:01.397Z",
+        "last": "2026-12-17T15:46:01.397Z",
+        "ctime": 1797522360985,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 0,
+        "activeDaily": {}
+      },
+      "removedAt": 1797522375353
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Edgar Corbett.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:46:49.778Z",
+        "last": "2026-12-17T15:46:49.778Z",
+        "ctime": 1797522409163,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 0,
+        "activeDaily": {}
+      },
+      "removedAt": 1797522418288
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Margot Shaw.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:47:14.098Z",
+        "last": "2026-12-17T15:47:14.098Z",
+        "ctime": 1797522433402,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797522441262
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Holly Osborne.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:47:31.297Z",
+        "last": "2026-12-17T15:47:31.297Z",
+        "ctime": 1797522450693,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 0,
+        "activeDaily": {}
+      },
+      "removedAt": 1797522458583
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Griffin Lane.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:48:11.608Z",
+        "last": "2026-12-17T15:48:11.608Z",
+        "ctime": 1797522491068,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797522506249
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Colin Fuller.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:50:13.036Z",
+        "last": "2026-12-17T15:50:13.036Z",
+        "ctime": 1797522612318,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797522619609
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Claude Swift.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:52:09.488Z",
+        "last": "2026-12-17T15:52:09.488Z",
+        "ctime": 1797522728758,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797522741296
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Oswald Smith.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:53:33.866Z",
+        "last": "2026-12-17T15:53:33.866Z",
+        "ctime": 1797522813297,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 0,
+        "activeDaily": {}
+      },
+      "removedAt": 1797522820646
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Maxwell Gardner.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:54:39.606Z",
+        "last": "2026-12-17T15:54:39.606Z",
+        "ctime": 1797522879005,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 90,
+        "activeDaily": {
+          "2026-12-17": 90
+        }
+      },
+      "removedAt": 1797523003620
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Micah Reid.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T15:56:59.062Z",
+        "last": "2026-12-17T15:56:59.062Z",
+        "ctime": 1797523018526,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797523031850
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Cordelia Sadler.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T16:00:15.271Z",
+        "last": "2026-12-17T16:00:15.271Z",
+        "ctime": 1797523214467,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 30,
+        "activeDaily": {
+          "2026-12-17": 30
+        }
+      },
+      "removedAt": 1797523235978
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Bridget Hart.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T16:02:03.502Z",
+        "last": "2026-12-17T16:02:03.502Z",
+        "ctime": 1797523322847,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 30,
+        "activeDaily": {
+          "2026-12-17": 30
+        }
+      },
+      "removedAt": 1797523352923
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Clara Stanley.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T16:02:37.438Z",
+        "last": "2026-12-17T16:02:37.438Z",
+        "ctime": 1797523356805,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 30,
+        "activeDaily": {
+          "2026-12-17": 30
+        }
+      },
+      "removedAt": 1797523384232
+    },
+    "World/NPC/Soren Pike.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T17:59:55.998Z",
+        "last": "2026-12-17T17:59:55.998Z",
+        "ctime": 1796555628236,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 30,
+        "activeDaily": {
+          "2026-12-17": 30
+        }
+      },
+      "removedAt": 1797530432421
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Lillian Ross.md": {
+      "entry": {
+        "total": 2,
+        "first": "2026-12-17T18:13:48.747Z",
+        "last": "2026-12-17T18:14:03.184Z",
+        "ctime": 1797531228000,
+        "daily": {
+          "2026-12-17": 2
+        },
+        "activeSeconds": 30,
+        "activeDaily": {
+          "2026-12-17": 30
+        }
+      },
+      "removedAt": 1797531271948
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Louisa Ludlow.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T18:18:09.654Z",
+        "last": "2026-12-17T18:18:09.654Z",
+        "ctime": 1797531489084,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 45,
+        "activeDaily": {
+          "2026-12-17": 45
+        }
+      },
+      "removedAt": 1797531532789
+    },
+    "World/Locations/Citys/Sound Shore.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T18:19:01.723Z",
+        "last": "2026-12-17T18:19:01.723Z",
+        "ctime": 1797531541136,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797531556384
+    },
+    "World/Locations/Citys/Worn Pebble.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T18:21:38.228Z",
+        "last": "2026-12-17T18:21:38.228Z",
+        "ctime": 1797531697303,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 15,
+        "activeDaily": {
+          "2026-12-17": 15
+        }
+      },
+      "removedAt": 1797531715874
+    },
+    "World/Locations/Citys/Good Ledge.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-17T18:38:10.055Z",
+        "last": "2026-12-17T18:38:10.055Z",
+        "ctime": 1797532689074,
+        "daily": {
+          "2026-12-17": 1
+        },
+        "activeSeconds": 30,
+        "activeDaily": {
+          "2026-12-17": 30
+        }
+      },
+      "removedAt": 1797532722459
+    },
+    "AGENTS.md": {
+      "entry": {
+        "total": 2,
+        "first": "2026-12-17T19:59:03.341Z",
+        "last": "2026-12-17T20:04:07.603Z",
+        "ctime": 1797537525746,
+        "daily": {
+          "2026-12-17": 2
+        },
+        "activeSeconds": 60,
+        "activeDaily": {
+          "2026-12-17": 60
+        }
+      },
+      "removedAt": 1797539282398
+    }
+  }
+}
