@@ -43,3 +43,4 @@ actions:
 ## 📜 Overview
 
 ## 📖 Lore
+- Sold faker tickets at [[Hexchella]]
