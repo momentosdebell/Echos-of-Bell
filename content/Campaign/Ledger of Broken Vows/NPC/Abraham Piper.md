@@ -1,19 +1,18 @@
 ---
 Updated: 2026-12-18
-title: "Abraham Piper"
+title: Abraham Piper
 Img:
-Race: "Human"
+Race: Human
 Birth: 1466
 Death: ""
 Age: Alive, 56y/o
 Gender: Male
 Orientation: Bisexual
-Class:
-Occupation: "Merchant"
+Occupation:
+  - "[[Central Shields|Central Shield Officer]]"
 Spy: "[[Darkane]]"
-Residence:
+Residence: "[[Silvergrove City]]"
 Relationship Score: 0
-Session:
 draft: true
 ---
 
