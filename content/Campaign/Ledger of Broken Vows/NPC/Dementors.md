@@ -10,28 +10,7 @@ draft: true
 Updated: 2026-09-27
 Campaign: "[[Campaign/Ledger of Broken Vows/index|Ledger of Broken Vows]]"
 Links:
-Author: Isabelle Lindén
 ---
-## 📜 Overview
-
----
-## 🎭 NPC
-- x
-
---- 
-## ⚔️ Quest
-### 
-
----
-## 🗓️ Aftermath
-### 
-
----
-## 📍 Locations
-- x
-
-## 🏆 Loot
-- [ ] x
 
 > *"The cold does not enter through the skin; it oozes directly into the soul, leaving only the hollow echo of your worst memories."*
 

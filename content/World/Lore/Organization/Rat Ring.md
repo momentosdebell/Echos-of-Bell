@@ -8,6 +8,7 @@ Alignment: True Natural
 Size: Large
 Symbol: A rat in a ring
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 The Rat Ring is a massive, continent-wide underground network that controls the subterranean infrastructure, sewer systems, and secret passages beneath major cities. 

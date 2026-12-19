@@ -9,6 +9,7 @@ Region:
 Size: Large
 draft: false
 Symbol: A coin token of a unicorn
+Relationship Score:
 ---
 ## 📜 Overview
 The Sunday Market is a vast, nomadic black-market syndicate that operates completely outside the realm's laws, taxes, and trade tariffs. They are not a static location, but a mobile bazaar that appears in hidden warehouses, empty ruins, or shadowed docks, often for just a single night before vanishing without a trace.

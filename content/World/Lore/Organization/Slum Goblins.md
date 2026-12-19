@@ -8,6 +8,7 @@ Region:
 Size: Medium
 Symbol: A cracked skull with pointed ears
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 The Slum Goblins are a chaotic, territorial, and surprisingly resilient street-level gang network that dominates the poorest districts, alleyways, and shantytowns of major cities. While often dismissed by high society as mere vermin or mindless thugs, their sheer numbers, unpredictability, and ruthlessness make them an unavoidable reality of urban life.

@@ -9,6 +9,7 @@ Region:
   - Valanor
 Size: Significant
 Symbol: A Broken Arrow
+Relationship Score:
 ---
 ## 📜 Overview
 The 42nd is a rogue legion of veteran soldiers, officers, and heavy infantry who collectively mutinied against a corrupt military high command. Refusing to serve as meat for a noble's pointless war, they abandoned their posts, kept their weapons, and rebranded themselves as an outlawed "free army."

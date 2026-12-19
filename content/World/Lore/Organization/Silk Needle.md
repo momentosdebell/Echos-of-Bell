@@ -8,6 +8,7 @@ Region:
 Size: Notable
 Symbol: A needle
 draft: false
+Relationship Score:
 ---
 
 ## 📜 Overview
