@@ -46,5 +46,5 @@ actions:
 
 ## 📖 Lore
 
-## 🎯 Quests
-- **A Clogged Drain:** Clear the debris blocking the street gutter outside my door before water floods the threshold. _Reward:_ Anything useful you pull out of the drain that isn't my property.
+>[!gm] ## 🎯 Quests
+> **A Clogged Drain:** Clear the debris blocking the street gutter outside my door before water floods the threshold. _Reward:_ Anything useful you pull out of the drain that isn't my property.

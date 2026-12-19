@@ -16,7 +16,7 @@ Campaign: "[[Campaign/Ledger of Broken Vows/index|Ledger of Broken Vows]]"
 Links:
 Birth: 1355
 ---
-Pengarna från [[Hexchella]] går till Marmin för att stötta [[Kin]] och det ger han en boost mot vad då inte vet evil plan
+>[!gm] Pengarna från [[Hexchella]] går till Marmin för att stötta [[Kin]] och det ger han en boost mot vad då inte vet evil plan
 ## 📜 Overview
 
 ---

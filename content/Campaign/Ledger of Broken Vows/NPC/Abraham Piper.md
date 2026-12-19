@@ -45,5 +45,5 @@ actions:
 
 ## 📖 Lore
 
-## 🎯 Quests
-**A Blown Recipe:** Collect the three handwritten recipe pages that blew out my window into the street. _Reward:_ A copy of the recipe written down for you.
+>[!gm] ## 🎯 Quests
+>**A Blown Recipe:** Collect the three handwritten recipe pages that blew out my window into the street. _Reward:_ A copy of the recipe written down for you.

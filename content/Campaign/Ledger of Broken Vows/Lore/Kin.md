@@ -8,6 +8,4 @@ Size:
 Symbol:
 draft: true
 ---
-%%
-**GM Notes**
-%%
+

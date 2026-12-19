@@ -46,5 +46,5 @@ actions:
 
 ## 📖 Lore
 
-## 🎯 Quests
-**A Tarnished Locket:** Polish the tarnished silver locket and clean the glass over its portrait. _Reward:_ The story behind the person in the portrait.
+>[!gm] ## 🎯 Quests
+>**A Tarnished Locket:** Polish the tarnished silver locket and clean the glass over its portrait. _Reward:_ The story behind the person in the portrait.

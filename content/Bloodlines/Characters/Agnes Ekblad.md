@@ -22,7 +22,6 @@ Origin:
 Img: "[[Agnes Ekblad.png]]"
 ---
 ![[Agnes Ekblad.png]]
->[!gm] test
 ## 📜 Overview
 **Agnes Ekblad** is a tall, resilient human innkeeper in **[[Ever Peak]]** and longtime proprietor of **[[World/Locations/Venues/The Shelf]]**. Inheriting her notable stature and grit from her Goliath grandmother, she spent decades transforming a century-old hillside home alongside her husband, **[[Gustav Ekblad]]** ("GusGus"). Warm, lively, and known to every guest by name, Agnes turned the tavern she inherited from her mother, **[[Bromhilda Winterfrost]]**, into a living time capsule of stories, comfort, and community.
 

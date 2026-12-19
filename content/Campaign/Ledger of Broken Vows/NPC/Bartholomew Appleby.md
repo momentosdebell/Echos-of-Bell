@@ -46,5 +46,5 @@ actions:
 
 ## 📖 Lore
 
-## 🎯 Quests
-- **A Heavy Haul:** Carry two wooden crates of goods from the wagon to my door before it rains. _Reward:_ A hot drink and a bath.
+>[!gm] ## 🎯 Quests
+>- **A Heavy Haul:** Carry two wooden crates of goods from the wagon to my door before it rains. _Reward:_ A hot drink and a bath.
