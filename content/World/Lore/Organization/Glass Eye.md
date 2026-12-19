@@ -7,6 +7,7 @@ Region:
   - Large Citys
 Size: Notable
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 Glass Eye is an elite, highly sophisticated syndicate of palace spymasters, court scribes, blackmailers, and luxury information brokers. Operating behind the velvet curtains of high society, they view secret knowledge, political scandals, and diplomatic leverage as the ultimate currency.

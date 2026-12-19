@@ -8,6 +8,7 @@ Alignment: Lawful Evil
 Size: World Wide
 Symbol: Broken Wand
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 Darkane is a world-wide anti-magic syndicate and militant order dedicated to the absolute suppression, containment, and eradication of magic. They view spellcasters not as scholars or heroes, but as unstable hazards and walking disasters waiting to breach reality.

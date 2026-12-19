@@ -8,6 +8,7 @@ Category:
 Size: Significant
 Symbol: Half a ship behind a cloud
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 Fogline is a pragmatic alliance of sea captains, dockworkers, harbor smugglers, and coastal pilots who control the waterways and sea routes. They specialize in moving people, goods, and sensitive cargo through thick fog, heavy blockades, and dangerous waters without leaving a paper trail.

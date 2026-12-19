@@ -8,6 +8,7 @@ Region:
 Size: Smal
 Symbol: Gerbera flower
 draft: false
+Relationship Score:
 ---
 ## 📜 Overview
 The Green Vein is a radical, militant eco-syndicate and wilderness preservation network. They view civilization’s rapid expansion, logging, mining, arcane pollution, and city sprawl, as a direct, corrupting cancer on the natural balance of the continent.
