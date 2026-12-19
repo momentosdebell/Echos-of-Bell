@@ -1,3 +1,7 @@
+---
+draft: true
+---
+
 ## Wierd
 - Cat
 - Mole 0
