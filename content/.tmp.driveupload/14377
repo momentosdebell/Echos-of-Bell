@@ -305,18 +305,20 @@
       "activeDaily": {}
     },
     "Campaign/Ledger of Broken Vows/private/Campaign/1. A Hex Over Silvergrove (1-3)/2. The Concert.md": {
-      "total": 16,
+      "total": 17,
       "first": "2026-12-17T17:59:38.630Z",
-      "last": "2026-12-18T19:43:40.011Z",
+      "last": "2026-12-19T11:38:55.477Z",
       "ctime": 1796961262482,
       "daily": {
         "2026-12-17": 1,
-        "2026-12-18": 15
+        "2026-12-18": 15,
+        "2026-12-19": 1
       },
-      "activeSeconds": 1515,
+      "activeSeconds": 1560,
       "activeDaily": {
         "2026-12-17": 120,
-        "2026-12-18": 1395
+        "2026-12-18": 1395,
+        "2026-12-19": 45
       }
     },
     "Campaign/Ledger of Broken Vows/NPC/Bartholomew Appleby.md": {
@@ -878,18 +880,20 @@
       }
     },
     "Bloodlines/Characters/Agnes Ekblad.md": {
-      "total": 2,
+      "total": 3,
       "first": "2026-12-17T20:18:32.158Z",
-      "last": "2026-12-18T09:44:21.134Z",
+      "last": "2026-12-19T11:39:34.062Z",
       "ctime": 1796118456520,
       "daily": {
         "2026-12-17": 1,
-        "2026-12-18": 1
+        "2026-12-18": 1,
+        "2026-12-19": 1
       },
-      "activeSeconds": 540,
+      "activeSeconds": 570,
       "activeDaily": {
         "2026-12-17": 510,
-        "2026-12-18": 30
+        "2026-12-18": 30,
+        "2026-12-19": 30
       }
     },
     "Campaign/Ledger of Broken Vows/Lore/Kin.md": {
@@ -1136,18 +1140,20 @@
       }
     },
     "Campaign/Ledger of Broken Vows/private/Campaign/1. A Hex Over Silvergrove (1-3)/1. Welcome to the City.md": {
-      "total": 20,
+      "total": 21,
       "first": "2026-12-17T17:59:29.256Z",
-      "last": "2026-12-18T19:53:41.542Z",
+      "last": "2026-12-19T11:38:15.571Z",
       "ctime": 1796730484034,
       "daily": {
         "2026-12-17": 3,
-        "2026-12-18": 17
+        "2026-12-18": 17,
+        "2026-12-19": 1
       },
-      "activeSeconds": 3270,
+      "activeSeconds": 3285,
       "activeDaily": {
         "2026-12-17": 285,
-        "2026-12-18": 2985
+        "2026-12-18": 2985,
+        "2026-12-19": 15
       }
     },
     "Campaign/Ledger of Broken Vows/private/Campaign/1. A Hex Over Silvergrove (1-3)/2B. The Stalker.md": {
@@ -1260,6 +1266,19 @@
       },
       "activeSeconds": 0,
       "activeDaily": {}
+    },
+    "Campaign/Ledger of Broken Vows/Locations/Tavern & Inns/Ebonys New Hut.md": {
+      "total": 2,
+      "first": "2026-12-17T19:59:03.341Z",
+      "last": "2026-12-17T20:04:07.603Z",
+      "ctime": 1797539339657,
+      "daily": {
+        "2026-12-17": 2
+      },
+      "activeSeconds": 60,
+      "activeDaily": {
+        "2026-12-17": 60
+      }
     }
   },
   "pending": {
@@ -1670,22 +1689,6 @@
         }
       },
       "removedAt": 1797532722459
-    },
-    "AGENTS.md": {
-      "entry": {
-        "total": 2,
-        "first": "2026-12-17T19:59:03.341Z",
-        "last": "2026-12-17T20:04:07.603Z",
-        "ctime": 1797539339655,
-        "daily": {
-          "2026-12-17": 2
-        },
-        "activeSeconds": 60,
-        "activeDaily": {
-          "2026-12-17": 60
-        }
-      },
-      "removedAt": 1797587079762
     },
     "Campaign/Ledger of Broken Vows/NPC/Ariel.md": {
       "entry": {
