@@ -1542,29 +1542,29 @@
       }
     },
     "Campaign/Terivia/Session/C2S4.md": {
-      "total": 3,
+      "total": 4,
       "first": "2026-12-20T17:26:00.654Z",
-      "last": "2026-12-20T18:26:15.436Z",
+      "last": "2026-12-20T18:37:51.229Z",
       "ctime": 1796570646016,
       "daily": {
-        "2026-12-20": 3
+        "2026-12-20": 4
       },
-      "activeSeconds": 300,
+      "activeSeconds": 330,
       "activeDaily": {
-        "2026-12-20": 300
+        "2026-12-20": 330
       }
     },
     "Campaign/Terivia/Session/C2S5.md": {
-      "total": 5,
+      "total": 7,
       "first": "2026-12-20T17:26:03.468Z",
-      "last": "2026-12-20T18:03:08.893Z",
+      "last": "2026-12-20T18:38:08.034Z",
       "ctime": 1797787563449,
       "daily": {
-        "2026-12-20": 5
+        "2026-12-20": 7
       },
-      "activeSeconds": 1320,
+      "activeSeconds": 2820,
       "activeDaily": {
-        "2026-12-20": 1320
+        "2026-12-20": 2820
       }
     },
     "Campaign/Terivia/Party/Molly Notes.md": {
