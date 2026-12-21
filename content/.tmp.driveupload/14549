@@ -1,0 +1,50 @@
+---
+Updated: 2026-12-21
+title: "Sniok Wells"
+Img:
+Race: "Changeling"
+Birth: 1483
+Death: ""
+Age: Alive, 39y/o
+Gender: Female
+Orientation: Asexual
+Class:
+Occupation: "Messenger"
+Spy: 
+Residence:
+Relationship Score: 0
+Session:
+draft: true
+---
+
+```statblock
+name: "Sniok Wells"
+size: Medium
+type: "humanoid (Changeling)"
+alignment: "Lawful Neutral"
+ac: 14
+hp: 12
+hit_dice: "2d8"
+speed: "30 ft."
+stats: [9, 13, 10, 13, 9, 16]
+senses: "Passive Perception 9"
+languages: "Common"
+cr: "1/8"
+traits:
+- name: "Gender & Orientation"
+  desc: "Female, Asexual."
+- name: "Appearance"
+  desc: "A average changeling character with a slouched posture, and white short wavy hair, wearing noble clothes in blue and charcoal, wearing a sash."
+- name: "Quirk"
+  desc: "Treats rules as optional suggestions."
+actions:
+- name: "Unarmed Strike"
+  desc: "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1) bludgeoning damage."
+```
+
+## 📜 Overview
+
+## 📖 Lore
+
+>[!gm] ## 🎯 Quests
+>**A Chalk Mark:** Identify the chalk symbol drawn on my front door last night and who drew it. _Reward:_ Information on what local gangs or factions mark doors with.

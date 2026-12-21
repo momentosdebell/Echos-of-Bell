@@ -1,0 +1,50 @@
+---
+Updated: 2026-12-21
+title: "Seth Sanctum"
+Img:
+Race: "Tiefling"
+Birth: 1451
+Death: ""
+Age: Alive, 71y/o
+Gender: Male
+Orientation: Straight
+Class:
+Occupation: "Farmer"
+Spy: 
+Residence:
+Relationship Score: 0
+Session:
+draft: true
+---
+
+```statblock
+name: "Seth Sanctum"
+size: Medium
+type: "humanoid (Tiefling)"
+alignment: "Neutral"
+ac: 11
+hp: 14
+hit_dice: "2d8 + 3"
+speed: "30 ft."
+stats: [9, 14, 16, 16, 11, 14]
+senses: "Passive Perception 10"
+languages: "Common, Infernal"
+cr: "1/8"
+traits:
+- name: "Gender & Orientation"
+  desc: "Male, Straight."
+- name: "Appearance"
+  desc: "A skinny tiefling character with crimson skin with a relaxed posture, swept-back horns, a prehensile tail, sporting a bristled broom mustache, and gray shoulder-length wavy hair, wearing simple clothes in tan and amber, wearing a hood."
+- name: "Quirk"
+  desc: "Counts things on fingers aloud."
+actions:
+- name: "Dagger"
+  desc: "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+```
+
+## 📜 Overview
+
+## 📖 Lore
+
+>[!gm] ## 🎯 Quests
+>**A Quiet Favor:** Take my place at the guild meeting for one hour while I handle a private matter. _Reward:_ Inside word on what gets decided at the meeting.

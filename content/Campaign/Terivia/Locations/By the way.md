@@ -10,4 +10,4 @@ Session:
 draft: false
 ---
 ## 📖 Lore
-- His sister lost a cat [[Lucy]], a wierd cat, that grew bones, a monster?
+- His sister lost a cat [[Campaign/Terivia/NPC/Lucy]], a wierd cat, that grew bones, a monster?

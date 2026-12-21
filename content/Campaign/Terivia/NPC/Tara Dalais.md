@@ -12,4 +12,4 @@ Siblings:
 ---
 ## 📜 Overview
 ## 📖 Lore
-- Lost her cat [[Lucy]] several months ago
+- Lost her cat [[Campaign/Terivia/NPC/Lucy]] several months ago

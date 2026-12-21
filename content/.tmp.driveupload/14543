@@ -1,0 +1,50 @@
+---
+Updated: 2026-12-21
+title: "Walter Draeielosh"
+Img:
+Race: "Centaur"
+Birth: 1492
+Death: ""
+Age: Alive, 30y/o
+Gender: Male
+Orientation: Gay
+Class:
+Occupation: "Jeweler"
+Spy: 
+Residence:
+Relationship Score: 0
+Session:
+draft: true
+---
+
+```statblock
+name: "Walter Draeielosh"
+size: Medium
+type: "humanoid (Centaur)"
+alignment: "Neutral"
+ac: 12
+hp: 8
+hit_dice: "2d8 + 2"
+speed: "40 ft."
+stats: [8, 9, 14, 13, 15, 15]
+senses: "Passive Perception 12"
+languages: "Common, Sylvan"
+cr: "1/8"
+traits:
+- name: "Gender & Orientation"
+  desc: "Male, Gay."
+- name: "Appearance"
+  desc: "A athletic centaur character with a relaxed posture, and brown long straight hair, wearing filthy clothes in blue and grey, wearing a pouch."
+- name: "Quirk"
+  desc: "Gives a quick wink at unexpected moments."
+actions:
+- name: "Improvised Weapon"
+  desc: "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) bludgeoning damage."
+```
+
+## 📜 Overview
+
+## 📖 Lore
+
+>[!gm] ## 🎯 Quests
+>**A Broken Agreement:** Convince the person who backed out of a personal deal with me to honor it. _Reward:_ Half of what they finally hand over, 25gp.
