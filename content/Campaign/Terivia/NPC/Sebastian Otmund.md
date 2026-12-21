@@ -14,5 +14,5 @@ draft: false
 ## 📜 Overview
 ## 📖 Lore
 - Leader of the local [[Blooming Table]] in [[Littlecost]]
-- Helped us to find someone who hade some contact with [[Jack Dawmkins, Blackeye]], [[Lilliana Telith]]
+- Helped us to find someone who hade some contact with [[Jack (Marcus) Dawmkins, Blackeye]], [[Lilliana Telith]]
 - Recognized [[Molliebeth Bramblevick]] by name 

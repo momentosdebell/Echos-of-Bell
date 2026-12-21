@@ -2,7 +2,7 @@
 Updated: 2026-10-28
 title:
 Campaign: "[[Campaign/Ledger of Broken Vows/index|Echoes in the Dark]]"
-draft: false
+draft: true
 Links:
   - "[[The Cell]]"
 Author: Isabelle Lindén

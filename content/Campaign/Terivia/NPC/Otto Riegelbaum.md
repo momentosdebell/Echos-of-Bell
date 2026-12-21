@@ -19,4 +19,4 @@ Super sweet nice guy, gambeling problem, overly sharing and exaggerating
 - The guy who drove us to [[Littlecost]]
 - We saved him from bandits way in to [[Littlecost]]
 - Has a horse called Billi
-- We borrowed his cart and horse to try to catch [[Jack Dawmkins, Blackeye]]
+- We borrowed his cart and horse to try to catch [[Jack (Marcus) Dawmkins, Blackeye]]

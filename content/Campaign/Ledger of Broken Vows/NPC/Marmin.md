@@ -1,6 +1,6 @@
 ---
 Updated: 2026-09-27
-title:
+title: Kin, Marmin
 Img:
 Race:
   - Goblin

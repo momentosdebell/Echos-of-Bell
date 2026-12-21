@@ -11,15 +11,15 @@ Gender: Male
 Class: Bard
 Occupation:
   - Artist
-Father: Kaelen Hess
-Mother: Mercy Hess
+Father: Kaelen Hex
+Mother: Mercy Hex
 draft: true
 Relationship Score:
 ---
 ![[Velvet Hex.png]]
 ## 📜 Overview
 
-**Velvet Hex** (born **Vernon Hess**) is a tiefling super star and entertainer from the island of **[[Mirelle]]** who tours across the whole world with his music. 
+**Velvet Hex** is a tiefling super star and entertainer from the island of **[[Mirelle]]** who tours across the whole world with his music. 
 After years of relentless grinding, he now performs roughly two concerts a month alongside lucrative private and public events, building a fortune exceeding **6,500,000 gp** and reaching his 176th  show with this third **[[Hexchella]]** tour in [[Silvergrove City]], 
 
 Boastful and self-absorbed in a warm, magnetic way, he commands any room with theatrical presence, sharp physical timing, and a song-first generosity, lifting other performers and people up alongside him rather than climbing over them. 

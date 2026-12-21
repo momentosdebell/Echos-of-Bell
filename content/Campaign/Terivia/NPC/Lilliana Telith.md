@@ -15,7 +15,7 @@ draft: false
 ## 📜 Overview
 Calm, nice, hater of cats, despise [[Mamanta]]
 ## 📖 Lore
-- Spoke to her in [[Littlecost]] regarding [[Jack Dawmkins, Blackeye]]
+- Spoke to her in [[Littlecost]] regarding [[Jack (Marcus) Dawmkins, Blackeye]]
 - Owns Luna Lanterns shop on wheels 
 - [[Balsa]] helped her sabotage [[Mamanta]] wagon, got 3 healing position for it
 - Promised to help her find her box taken by the bandits for a reward 

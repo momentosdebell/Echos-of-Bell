@@ -8,4 +8,5 @@ Size:
 Symbol:
 draft: true
 ---
-
+## 📜 Overview
+**KIN**, standing for **K**eln **I**n **N**eed, is an rebellion organisation that is trying to prevent what [[Darkane]] is doing.
