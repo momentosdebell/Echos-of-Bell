@@ -1,16 +1,16 @@
 ---
 Updated: 2026-12-29
-title: "Jane Davenport"
+title: Albus King
 Img:
-Race: "Halfling"
+Race: Halfling
 Birth: 1408
 Death: ""
 Age: Alive, 114y/o
 Gender: Female
 Orientation: Bisexual
 Class:
-Occupation: "Town Guard"
-Spy: 
+Occupation: Town Guard
+Spy:
 Residence:
 Relationship Score: 0
 Session:
@@ -18,15 +18,15 @@ draft: true
 ---
 
 ```statblock
-name: "Jane Davenport"
+name: "Albus King"
 size: Medium
-type: "humanoid (Halfling)"
+type: "humanoid (Air Genasi)"
 alignment: "Chaotic Neutral"
 ac: 14
 hp: 6
 hit_dice: "2d8 - 1"
-speed: "25 ft."
-stats: [9, 8, 9, 8, 11, 14]
+speed: "35ft., fly 5ft"
+stats: [9, 14, 12, 14, 13, 17]
 senses: "Passive Perception 10"
 languages: "Common, Halfling"
 cr: "1/8"
@@ -41,6 +41,34 @@ actions:
 - name: "Improvised Weapon"
   desc: "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) bludgeoning damage."
 ```
+
+
+name: "Numniis ''The True King'' King"
+size: Medium
+type: "humanoid (Air Genasi)"
+alignment: Neutral Evil
+ac: 13
+hp: 11
+hit_dice: "2d8 + 2"
+speed: "35ft., fly 5ft"
+stats: [9, 14, 12, 14, 13, 17]
+senses: "Passive Perception 11"
+languages: "Common, Primordial (Auran)
+cr: 1/2
+traits:
+  - name: "Gender & Orientation"
+    desc: "Male, straight"
+  - name: "Unending Breath"
+    desc: "Can hold his breath indefinitely while he is not incapacitated."
+  - name: "Appearance"
+    desc: "Middle-aged air genasi with pale sky-blue skin, faint swirling marks, silver-streaked hair, and a warm, disarming smile. Dressed in well-tailored, wind-ruffled travel clothes in warm rust, cream, and bronze."
+  - name: "Quirk"
+    desc: "Always speaks softly to servers and animals, and fiddles with a small, seemingly harmless trinket when lying."
+actions:
+  - name: "Rapier"
+    desc: "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+  - name: "Gust of Charm (1/Day)"
+    desc: "Casts charm person (spell save DC 13) disguised as a polite toast or a brief breeze."
 
 ## 📜 Overview
 
