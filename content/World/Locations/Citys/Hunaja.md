@@ -10,11 +10,9 @@ Vibe:
   - Airy
 Population: 4950
 Races:
-  - Gnome
   - Halfling
   - Centaur
-  - Genasi
-  - Shifter
+  - Satyr
 Info:
   - Inn
   - Guardhouse
