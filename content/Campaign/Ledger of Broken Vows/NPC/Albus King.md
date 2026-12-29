@@ -16,7 +16,7 @@ Residence: "[[Silvergrove City]]"
 Relationship Score: 0
 draft: false
 ---
-
+![[Albus King.jpeg]]
 ```statblock
 name: "Albus King"
 size: Medium
@@ -42,7 +42,6 @@ actions:
   desc: "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
 ```
 
-![[Albus King.jpeg]]
 ## 📜 Overview
 
 ## 📖 Lore
