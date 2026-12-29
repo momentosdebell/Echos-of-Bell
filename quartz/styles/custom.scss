@@ -294,26 +294,26 @@ article h2::before, .content-text h2::before {
 .callout[data-callout="gm"] {
   display: none;
 }
-/* Smalare D&D-kort för statblock (SCSS) */
+/* Tightare, mer kompakt D&D-kort (SCSS) */
 div:has(> code[data-language="statblock"]),
 pre:has(> code[data-language="statblock"]) {
   position: relative !important;
-  max-width: 540px !important;
+  max-width: 500px !important;
   width: 100% !important;
-  margin: 1.25rem 0 !important; // byt till "1.25rem auto" om du vill centrera
+  margin: 0.9rem 0 !important;
   background: #fdf3dc !important;
   color: #6b1d14 !important;
-  border-top: 5px solid #c88a1e !important;
-  border-bottom: 5px solid #c88a1e !important;
+  border-top: 4px solid #c88a1e !important;
+  border-bottom: 4px solid #c88a1e !important;
   border-left: 1px solid #8c5a2b !important;
   border-right: 1px solid #8c5a2b !important;
   border-radius: 2px !important;
-  padding: 0.9rem 1.05rem !important;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22) !important;
+  padding: 0.65rem 0.85rem !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2) !important;
   overflow: visible !important;
 
   .clipboard-button {
-    opacity: 0.35;
+    opacity: 0.25;
   }
 
   code[data-language="statblock"] {
@@ -321,14 +321,15 @@ pre:has(> code[data-language="statblock"]) {
     background: transparent !important;
     color: #6b1d14 !important;
     font-family: Georgia, "Times New Roman", serif !important;
-    font-size: 0.9rem !important;
-    line-height: 1.38 !important;
+    font-size: 0.86rem !important;
+    line-height: 1.22 !important;
     white-space: pre-wrap !important;
     overflow-x: visible !important;
 
     > span[data-line] {
       display: block !important;
-      padding: 0.05rem 0 !important;
+      padding: 0 !important;
+      margin: 0 !important;
       border: none !important;
       background: transparent !important;
 
@@ -342,37 +343,71 @@ pre:has(> code[data-language="statblock"]) {
         background: transparent !important;
       }
 
+      /* Rubrik */
       &:nth-child(1) {
         font-variant: small-caps !important;
-        font-size: 1.55rem !important;
+        text-transform: uppercase !important;
+        font-size: 1.5rem !important;
         font-weight: 700 !important;
-        letter-spacing: 0.03em !important;
-        margin-bottom: 0.25rem !important;
+        letter-spacing: 0.04em !important;
+        margin-bottom: 0.15rem !important;
       }
 
+      /* Undertitel: kursiv */
       &:nth-child(2),
       &:nth-child(3),
       &:nth-child(4) {
         font-style: italic !important;
-        font-size: 0.88rem !important;
+        font-size: 0.85rem !important;
       }
 
+      /* AC, HP, Speed, Senses, Languages, CR: fetare start */
+      &:nth-child(5),
+      &:nth-child(6),
+      &:nth-child(7),
+      &:nth-child(8),
+      &:nth-child(10),
+      &:nth-child(11),
+      &:nth-child(12) {
+        font-weight: 600 !important;
+      }
+
+      /* Avdelare före AC och efter stats */
       &:nth-child(5),
       &:nth-child(10) {
-        border-top: 2.5px solid #7d2214 !important;
-        margin-top: 0.5rem !important;
-        padding-top: 0.4rem !important;
+        border-top: 2px solid #7d2214 !important;
+        margin-top: 0.32rem !important;
+        padding-top: 0.25rem !important;
       }
 
+      /* Traits & actions: lite kursiv/kompakt känsla */
+      &:nth-child(13),
       &:nth-child(20) {
-        border-top: 2.5px solid #7d2214 !important;
-        border-bottom: 1px solid #7d2214 !important;
-        margin-top: 0.55rem !important;
-        margin-bottom: 0.25rem !important;
-        padding: 0.35rem 0 0.15rem !important;
         font-variant: small-caps !important;
-        font-size: 1.1rem !important;
-        letter-spacing: 0.04em !important;
+        text-transform: uppercase !important;
+        font-weight: 700 !important;
+        font-size: 1rem !important;
+        border-top: 2px solid #7d2214 !important;
+        border-bottom: 1px solid #7d2214 !important;
+        margin-top: 0.35rem !important;
+        margin-bottom: 0.12rem !important;
+        padding: 0.2rem 0 0.08rem !important;
+      }
+
+      &:nth-child(14),
+      &:nth-child(16),
+      &:nth-child(18),
+      &:nth-child(21) {
+        font-style: italic !important;
+        font-weight: 600 !important;
+      }
+
+      &:nth-child(15),
+      &:nth-child(17),
+      &:nth-child(19),
+      &:nth-child(22) {
+        padding-left: 0.6rem !important;
+        font-style: italic !important;
       }
     }
   }
