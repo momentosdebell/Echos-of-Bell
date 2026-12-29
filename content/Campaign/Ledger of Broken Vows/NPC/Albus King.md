@@ -15,6 +15,7 @@ Occupation:
 Residence: "[[Silvergrove City]]"
 Relationship Score: 0
 draft: false
+publish: "true"
 ---
 ![[Albus King.jpeg]]
 ```statblock
