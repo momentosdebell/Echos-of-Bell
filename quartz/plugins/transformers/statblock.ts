@@ -27,6 +27,13 @@ interface StatblockData {
   legendary_actions?: StatblockEntry[]
 }
 
+const escapeHtml = (val: unknown): string =>
+  String(val ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+
 const getMod = (score: number): string => {
   const mod = Math.floor((score - 10) / 2)
   return mod >= 0 ? `+${mod}` : `${mod}`
@@ -68,7 +75,7 @@ const renderEntries = (entries?: StatblockEntry[]) => {
   return entries
     .map(
       (e) =>
-        `<div class="sb-entry"><strong><em>${e.name}</em></strong> ${e.desc}</div>`
+        `<div class="sb-entry"><strong><em>${escapeHtml(e.name)}</em></strong> ${escapeHtml(e.desc)}</div>`
     )
     .join("")
 }
@@ -76,6 +83,7 @@ const renderEntries = (entries?: StatblockEntry[]) => {
 const renderStatblockHTML = (data: StatblockData): string => {
   const subtitle = [data.size, data.type, data.alignment]
     .filter(Boolean)
+    .map(escapeHtml)
     .join(", ")
 
   const stats = Array.isArray(data.stats) ? data.stats : []
@@ -84,13 +92,15 @@ const renderStatblockHTML = (data: StatblockData): string => {
     stats.length === 6
       ? `<div class="sb-abilities">
           ${abilities
-            .map(
-              (ab, i) => `
+            .map((ab, i) => {
+              const val = Number(stats[i])
+              const modText = Number.isFinite(val) ? getMod(val) : ""
+              return `
             <div class="sb-ability">
               <div class="sb-ab-name">${ab}</div>
-              <div class="sb-ab-val">${stats[i]} (${getMod(stats[i])})</div>
+              <div class="sb-ab-val">${escapeHtml(stats[i])}${modText ? ` (${modText})` : ""}</div>
             </div>`
-            )
+            })
             .join("")}
         </div>`
       : ""
@@ -101,7 +111,7 @@ const renderStatblockHTML = (data: StatblockData): string => {
 <div class="fantasy-statblock">
   <div class="sb-bar"></div>
   <div class="sb-content">
-    ${data.name ? `<h3 class="sb-name">${data.name}</h3>` : ""}
+    ${data.name ? `<h3 class="sb-name">${escapeHtml(data.name)}</h3>` : ""}
     ${subtitle ? `<div class="sb-subtitle">${subtitle}</div>` : ""}
 
     ${renderEntries(data.traits)}
@@ -109,9 +119,9 @@ const renderStatblockHTML = (data: StatblockData): string => {
     <hr class="sb-divider" />
 
     <div class="sb-props">
-      ${data.ac !== undefined ? `<div><strong>Armor Class</strong> ${data.ac}</div>` : ""}
-      ${data.hp !== undefined ? `<div><strong>Hit Points</strong> ${data.hp}${data.hit_dice ? ` (${data.hit_dice})` : ""}</div>` : ""}
-      ${data.speed ? `<div><strong>Speed</strong> ${data.speed}</div>` : ""}
+      ${data.ac !== undefined ? `<div><strong>Armor Class</strong> ${escapeHtml(data.ac)}</div>` : ""}
+      ${data.hp !== undefined ? `<div><strong>Hit Points</strong> ${escapeHtml(data.hp)}${data.hit_dice ? ` (${escapeHtml(data.hit_dice)})` : ""}</div>` : ""}
+      ${data.speed ? `<div><strong>Speed</strong> ${escapeHtml(data.speed)}</div>` : ""}
     </div>
 
     ${statsHTML ? `<hr class="sb-divider" />${statsHTML}` : ""}
@@ -119,12 +129,12 @@ const renderStatblockHTML = (data: StatblockData): string => {
     <hr class="sb-divider" />
 
     <div class="sb-props">
-      ${data.senses ? `<div><strong>Senses</strong> ${data.senses}</div>` : ""}
-      ${data.languages ? `<div><strong>Languages</strong> ${data.languages}</div>` : ""}
+      ${data.senses ? `<div><strong>Senses</strong> ${escapeHtml(data.senses)}</div>` : ""}
+      ${data.languages ? `<div><strong>Languages</strong> ${escapeHtml(data.languages)}</div>` : ""}
       ${
         data.cr !== undefined
           ? `<div class="sb-cr-row">
-              <span><strong>Challenge</strong> ${data.cr}${xp ? ` (${xp} XP)` : ""}</span>
+              <span><strong>Challenge</strong> ${escapeHtml(data.cr)}${xp ? ` (${xp} XP)` : ""}</span>
               ${pb ? `<span><strong>Proficiency Bonus</strong> ${pb}</span>` : ""}
             </div>`
           : ""
@@ -161,28 +171,56 @@ const renderStatblockHTML = (data: StatblockData): string => {
 </div>`
 }
 
+const tryParseStatblock = (raw: string): string | null => {
+  try {
+    const parsed = yaml.load(raw) as StatblockData
+    if (!parsed || typeof parsed !== "object") return null
+    return renderStatblockHTML(parsed)
+  } catch (e) {
+    console.warn("[FantasyStatblock] Kunde inte parsa YAML:", e)
+    return null
+  }
+}
+
 export const FantasyStatblock: QuartzTransformerPlugin = () => {
   return {
     name: "FantasyStatblock",
     markdownPlugins() {
       return [
-        () => {
-          return (tree) => {
-            visit(tree, "code", (node: any, index, parent) => {
-              if (node.lang !== "statblock" || !parent || index === undefined) return
-              try {
-                const parsed = yaml.load(node.value) as StatblockData
-                if (parsed && typeof parsed === "object") {
-                  parent.children[index] = {
-                    type: "html",
-                    value: renderStatblockHTML(parsed),
-                  }
-                }
-              } catch (e) {
-                console.warn("Kunde inte parsa statblock YAML:", e)
-              }
-            })
-          }
+        () => (tree) => {
+          visit(tree, "code", (node: any, index, parent) => {
+            if (node?.lang !== "statblock" || !parent || index === undefined) return
+            const html = tryParseStatblock(node.value ?? "")
+            if (html) {
+              parent.children[index] = { type: "html", value: html }
+            }
+          })
+        },
+      ]
+    },
+    htmlPlugins() {
+      return [
+        () => (tree) => {
+          visit(tree, "element", (node: any, index, parent) => {
+            if (node?.tagName !== "pre" || !parent || index === undefined) return
+            const codeEl = node.children?.find((c: any) => c?.tagName === "code")
+            if (!codeEl) return
+            const classes: string[] = Array.isArray(codeEl.properties?.className)
+              ? codeEl.properties.className
+              : []
+            const isStatblock =
+              classes.includes("language-statblock") ||
+              classes.some((c) => String(c).includes("statblock"))
+            if (!isStatblock) return
+
+            const raw = (codeEl.children ?? [])
+              .map((c: any) => c?.value ?? "")
+              .join("")
+            const html = tryParseStatblock(raw)
+            if (html) {
+              parent.children[index] = { type: "raw", value: html }
+            }
+          })
         },
       ]
     },
