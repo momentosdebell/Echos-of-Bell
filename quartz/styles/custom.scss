@@ -294,120 +294,178 @@ article h2::before, .content-text h2::before {
 .callout[data-callout="gm"] {
   display: none;
 }
-/* Tightare, mer kompakt D&D-kort (SCSS) */
+/* Maxad SCSS-illusion av D&D statblock (utan JS) */
 div:has(> code[data-language="statblock"]),
 pre:has(> code[data-language="statblock"]) {
   position: relative !important;
-  max-width: 500px !important;
+  max-width: 520px !important;
   width: 100% !important;
-  margin: 0.9rem 0 !important;
-  background: #fdf3dc !important;
+  margin: 1rem auto !important;
+  background: #fbf1da !important;
   color: #6b1d14 !important;
-  border-top: 4px solid #c88a1e !important;
-  border-bottom: 4px solid #c88a1e !important;
-  border-left: 1px solid #8c5a2b !important;
-  border-right: 1px solid #8c5a2b !important;
+  border-top: 4px solid #c98a1e !important;
+  border-bottom: 4px solid #c98a1e !important;
+  border-left: 1px solid #9e6b2b !important;
+  border-right: 1px solid #9e6b2b !important;
   border-radius: 2px !important;
-  padding: 0.65rem 0.85rem !important;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2) !important;
+  padding: 1rem 1.25rem !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25) !important;
   overflow: visible !important;
 
   .clipboard-button {
-    opacity: 0.25;
+    display: none !important;
   }
 
   code[data-language="statblock"] {
-    display: block !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.14rem !important;
     background: transparent !important;
     color: #6b1d14 !important;
     font-family: Georgia, "Times New Roman", serif !important;
-    font-size: 0.86rem !important;
-    line-height: 1.22 !important;
+    font-size: 0.96rem !important;
+    line-height: 1.38 !important;
     white-space: pre-wrap !important;
-    overflow-x: visible !important;
+    overflow: visible !important;
+
+    /* Dölj ev. line-number spans om Shiki/rehype renderar dem */
+    .line-number,
+    [data-line-number] {
+      display: none !important;
+    }
 
     > span[data-line] {
+      position: relative !important;
       display: block !important;
-      padding: 0 !important;
       margin: 0 !important;
+      padding: 0 !important;
       border: none !important;
       background: transparent !important;
 
-      &::before {
+      &::before,
+      &::after {
         content: none !important;
         display: none !important;
       }
 
+      /* Försök tona/dölja syntax-färger från Shiki så allt blir enhetligt */
       > span {
         color: #6b1d14 !important;
         background: transparent !important;
+        font-style: inherit !important;
+        font-weight: inherit !important;
       }
 
-      /* Rubrik */
+      /* 1. Namn */
       &:nth-child(1) {
         font-variant: small-caps !important;
         text-transform: uppercase !important;
-        font-size: 1.5rem !important;
+        font-size: 1.85rem !important;
         font-weight: 700 !important;
         letter-spacing: 0.04em !important;
-        margin-bottom: 0.15rem !important;
+        line-height: 1.1 !important;
+        margin-bottom: 0.2rem !important;
       }
 
-      /* Undertitel: kursiv */
+      /* 2-4. Size, type, alignment som kursiv rad */
       &:nth-child(2),
       &:nth-child(3),
       &:nth-child(4) {
+        display: inline !important;
         font-style: italic !important;
-        font-size: 0.85rem !important;
+        font-size: 0.92rem !important;
+        color: #7a291a !important;
+      }
+      &:nth-child(2)::after { content: ", " !important; display: inline !important; }
+      &:nth-child(3)::after { content: ", " !important; display: inline !important; }
+      &:nth-child(4) { margin-bottom: 0.55rem !important; display: block !important; }
+
+      /* 5. AC + röd gradering-linje ovanför */
+      &:nth-child(5) {
+        border-top: 3px solid #7d2214 !important;
+        border-image: linear-gradient(90deg, #7d2214 0%, #7d2214 72%, transparent 100%) 1 !important;
+        padding-top: 0.55rem !important;
+        font-weight: 700 !important;
       }
 
-      /* AC, HP, Speed, Senses, Languages, CR: fetare start */
-      &:nth-child(5),
+      /* 6-8. HP, hit_dice, speed */
       &:nth-child(6),
       &:nth-child(7),
-      &:nth-child(8),
+      &:nth-child(8) {
+        font-weight: 600 !important;
+      }
+
+      /* 9. Stats-rad (6 värden utspridda) */
+      &:nth-child(9) {
+        border-top: 3px solid #7d2214 !important;
+        border-bottom: 3px solid #7d2214 !important;
+        border-image: linear-gradient(90deg, #7d2214 0%, #7d2214 75%, transparent 100%) 1 !important;
+        margin: 0.55rem 0 !important;
+        padding: 0.65rem 0.25rem !important;
+        text-align: center !important;
+        font-weight: 700 !important;
+        letter-spacing: 0.08em !important;
+        word-spacing: 0.45rem !important;
+      }
+
+      /* 10-12. Senses, languages, CR */
       &:nth-child(10),
       &:nth-child(11),
       &:nth-child(12) {
         font-weight: 600 !important;
       }
-
-      /* Avdelare före AC och efter stats */
-      &:nth-child(5),
-      &:nth-child(10) {
-        border-top: 2px solid #7d2214 !important;
-        margin-top: 0.32rem !important;
-        padding-top: 0.25rem !important;
+      &:nth-child(12) {
+        padding-bottom: 0.55rem !important;
+        border-bottom: 3px solid #7d2214 !important;
+        border-image: linear-gradient(90deg, #7d2214 0%, #7d2214 75%, transparent 100%) 1 !important;
+        margin-bottom: 0.5rem !important;
       }
 
-      /* Traits & actions: lite kursiv/kompakt känsla */
-      &:nth-child(13),
+      /* 13. Dölj rå "traits:"-rad */
+      &:nth-child(13) {
+        display: none !important;
+      }
+
+      /* 14, 16, 18. Trait-namn (fet + kursiv) */
+      &:nth-child(14),
+      &:nth-child(16),
+      &:nth-child(18) {
+        font-weight: 700 !important;
+        font-style: italic !important;
+        margin-top: 0.45rem !important;
+      }
+
+      /* 15, 17, 19. Trait-beskrivning (indragen) */
+      &:nth-child(15),
+      &:nth-child(17),
+      &:nth-child(19) {
+        padding-left: 0.75rem !important;
+        font-style: normal !important;
+      }
+
+      /* 20. ACTIONS-rubrik */
       &:nth-child(20) {
         font-variant: small-caps !important;
         text-transform: uppercase !important;
-        font-weight: 700 !important;
-        font-size: 1rem !important;
-        border-top: 2px solid #7d2214 !important;
-        border-bottom: 1px solid #7d2214 !important;
-        margin-top: 0.35rem !important;
-        margin-bottom: 0.12rem !important;
-        padding: 0.2rem 0 0.08rem !important;
+        font-size: 1.35rem !important;
+        letter-spacing: 0.04em !important;
+        border-top: 3px solid #7d2214 !important;
+        border-bottom: 1.5px solid #7d2214 !important;
+        border-image: linear-gradient(90deg, #7d2214 0%, #7d2214 85%, transparent 100%) 1 !important;
+        margin-top: 0.7rem !important;
+        margin-bottom: 0.35rem !important;
+        padding: 0.45rem 0 0.2rem !important;
       }
 
-      &:nth-child(14),
-      &:nth-child(16),
-      &:nth-child(18),
+      /* 21. Action-namn */
       &:nth-child(21) {
+        font-weight: 700 !important;
         font-style: italic !important;
-        font-weight: 600 !important;
       }
 
-      &:nth-child(15),
-      &:nth-child(17),
-      &:nth-child(19),
+      /* 22. Action-beskrivning */
       &:nth-child(22) {
-        padding-left: 0.6rem !important;
-        font-style: italic !important;
+        padding-left: 0.75rem !important;
       }
     }
   }
