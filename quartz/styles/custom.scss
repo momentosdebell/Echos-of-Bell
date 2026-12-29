@@ -294,13 +294,13 @@ article h2::before, .content-text h2::before {
 .callout[data-callout="gm"] {
   display: none;
 }
-/* Jämn, kompakt och mobilvänlig SCSS-statblock */
+/* Maximalt kompakt SCSS-statblock (mobil + desktop) */
 div:has(> code[data-language="statblock"]),
 pre:has(> code[data-language="statblock"]) {
   position: relative !important;
   width: 100% !important;
-  max-width: 440px !important;
-  margin: 0.75rem auto !important;
+  max-width: 420px !important;
+  margin: 0.5rem auto !important;
   background: #fbf1da !important;
   color: #6b1d14 !important;
   border-top: 3px solid #c98a1e !important;
@@ -308,8 +308,8 @@ pre:has(> code[data-language="statblock"]) {
   border-left: 1px solid #9e6b2b !important;
   border-right: 1px solid #9e6b2b !important;
   border-radius: 2px !important;
-  padding: 0.65rem 0.85rem !important;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2) !important;
+  padding: 0.45rem 0.65rem !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
   box-sizing: border-box !important;
   overflow: hidden !important;
 
@@ -322,9 +322,9 @@ pre:has(> code[data-language="statblock"]) {
     background: transparent !important;
     color: #6b1d14 !important;
     font-family: Georgia, "Times New Roman", serif !important;
-    font-size: 0.82rem !important;
-    line-height: 1.28 !important;
-    white-space: pre-wrap !important;
+    font-size: 0 !important; // sväljer \n-textnoder mellan raderna
+    line-height: 0 !important;
+    white-space: normal !important;
     word-break: normal !important;
     overflow-wrap: break-word !important;
 
@@ -340,7 +340,8 @@ pre:has(> code[data-language="statblock"]) {
       border: none !important;
       border-image: none !important;
       background: transparent !important;
-      line-height: inherit !important;
+      font-size: 0.78rem !important;
+      line-height: 1.08 !important;
 
       &::before,
       &::after {
@@ -353,28 +354,27 @@ pre:has(> code[data-language="statblock"]) {
         background: transparent !important;
         font-style: inherit !important;
         font-weight: inherit !important;
+        line-height: inherit !important;
       }
 
-      /* Namn */
       &:nth-child(1) {
         font-variant: small-caps !important;
         text-transform: uppercase !important;
-        font-size: 1.2rem !important;
+        font-size: 1.12rem !important;
         font-weight: 700 !important;
-        line-height: 1.15 !important;
-        margin-bottom: 0.15rem !important;
+        line-height: 1.02 !important;
+        margin-bottom: 0.05rem !important;
       }
 
-      /* Size, type, alignment */
       &:nth-child(2),
       &:nth-child(3),
       &:nth-child(4) {
         font-style: italic !important;
-        font-size: 0.78rem !important;
+        font-size: 0.74rem !important;
+        line-height: 1.04 !important;
         color: #7a291a !important;
       }
 
-      /* AC, HP, speed */
       &:nth-child(5),
       &:nth-child(6),
       &:nth-child(7),
@@ -382,63 +382,58 @@ pre:has(> code[data-language="statblock"]) {
         font-weight: 600 !important;
       }
 
-      /* Stats */
       &:nth-child(9) {
-        border-top: 2px solid #7d2214 !important;
-        border-bottom: 2px solid #7d2214 !important;
-        margin: 0.28rem 0 !important;
-        padding: 0.22rem 0 !important;
+        border-top: 1.5px solid #7d2214 !important;
+        border-bottom: 1.5px solid #7d2214 !important;
+        margin: 0.1rem 0 !important;
+        padding: 0.06rem 0 !important;
         font-weight: 700 !important;
       }
 
-      /* Senses, languages, CR */
       &:nth-child(10),
       &:nth-child(11),
       &:nth-child(12) {
         font-weight: 600 !important;
       }
 
-      /* Dölj rå "traits:" */
       &:nth-child(13) {
         display: none !important;
       }
 
-      /* Traits */
       &:nth-child(14),
       &:nth-child(16),
       &:nth-child(18) {
         font-weight: 700 !important;
         font-style: italic !important;
-        margin-top: 0.18rem !important;
+        margin-top: 0.06rem !important;
       }
 
       &:nth-child(15),
       &:nth-child(17),
       &:nth-child(19) {
-        padding-left: 0.35rem !important;
+        padding-left: 0.25rem !important;
       }
 
-      /* ACTIONS */
       &:nth-child(20) {
         font-variant: small-caps !important;
         text-transform: uppercase !important;
-        font-size: 0.98rem !important;
+        font-size: 0.9rem !important;
         font-weight: 700 !important;
-        border-top: 2px solid #7d2214 !important;
+        line-height: 1.04 !important;
+        border-top: 1.5px solid #7d2214 !important;
         border-bottom: 1px solid #7d2214 !important;
-        margin-top: 0.3rem !important;
-        margin-bottom: 0.12rem !important;
-        padding-top: 0.16rem !important;
+        margin-top: 0.12rem !important;
+        margin-bottom: 0.04rem !important;
+        padding-top: 0.06rem !important;
       }
 
-      /* Action */
       &:nth-child(21) {
         font-weight: 700 !important;
         font-style: italic !important;
       }
 
       &:nth-child(22) {
-        padding-left: 0.35rem !important;
+        padding-left: 0.25rem !important;
       }
     }
   }
@@ -448,12 +443,12 @@ pre:has(> code[data-language="statblock"]) {
   div:has(> code[data-language="statblock"]),
   pre:has(> code[data-language="statblock"]) {
     max-width: 100% !important;
-    margin: 0.5rem 0 !important;
-    padding: 0.55rem 0.65rem !important;
+    margin: 0.35rem 0 !important;
+    padding: 0.38rem 0.5rem !important;
   }
 
-  code[data-language="statblock"] {
-    font-size: 0.76rem !important;
-    line-height: 1.24 !important;
+  code[data-language="statblock"] > span[data-line] {
+    font-size: 0.72rem !important;
+    line-height: 1.05 !important;
   }
 }
