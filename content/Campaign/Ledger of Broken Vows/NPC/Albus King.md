@@ -3,11 +3,11 @@ Updated: 2026-12-29
 title: Albus King
 Img:
 Race: Halfling
-Birth: 1408
+Birth: 1479
 Death: ""
-Age: Alive, 114y/o
-Gender: Female
-Orientation: Bisexual
+Age: Alive, 43y/o
+Gender: Male
+Orientation: Straight
 Class:
 Occupation: Town Guard
 Spy:
@@ -21,54 +21,27 @@ draft: true
 name: "Albus King"
 size: Medium
 type: "humanoid (Air Genasi)"
-alignment: "Chaotic Neutral"
-ac: 14
-hp: 6
-hit_dice: "2d8 - 1"
-speed: "35ft., fly 5ft"
-stats: [9, 14, 12, 14, 13, 17]
-senses: "Passive Perception 10"
-languages: "Common, Halfling"
-cr: "1/8"
-traits:
-- name: "Gender & Orientation"
-  desc: "Female, Bisexual."
-- name: "Appearance"
-  desc: "A burly halfling character with a relaxed posture, and gray shoulder-length straight hair, wearing simple clothes in green and blue, wearing a belt."
-- name: "Quirk"
-  desc: "Speaks almost exclusively in a low whisper."
-actions:
-- name: "Improvised Weapon"
-  desc: "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) bludgeoning damage."
-```
-
-
-name: "Numniis ''The True King'' King"
-size: Medium
-type: "humanoid (Air Genasi)"
-alignment: Neutral Evil
+alignment: "Neutral Evil"
 ac: 13
 hp: 11
 hit_dice: "2d8 + 2"
 speed: "35ft., fly 5ft"
 stats: [9, 14, 12, 14, 13, 17]
 senses: "Passive Perception 11"
-languages: "Common, Primordial (Auran)
-cr: 1/2
+languages: "Common, Primordial (Auran)"
+cr: "1/8"
 traits:
-  - name: "Gender & Orientation"
-    desc: "Male, straight"
-  - name: "Unending Breath"
-    desc: "Can hold his breath indefinitely while he is not incapacitated."
-  - name: "Appearance"
-    desc: "Middle-aged air genasi with pale sky-blue skin, faint swirling marks, silver-streaked hair, and a warm, disarming smile. Dressed in well-tailored, wind-ruffled travel clothes in warm rust, cream, and bronze."
-  - name: "Quirk"
-    desc: "Always speaks softly to servers and animals, and fiddles with a small, seemingly harmless trinket when lying."
+- name: "Gender & Orientation"
+  desc: "Male, Straight."
+- name: "Appearance"
+  desc: "Middle-aged air genasi with pale sky-blue skin, faint swirling marks, silver-streaked hair, and a warm, disarming smile. Dressed in well-tailored, wind-ruffled travel clothes in warm rust, cream, and bronze."
+- name: "Quirk"
+  desc: "Always speaks softly to servers and animals, and fiddles with a small, seemingly harmless trinket when lying."
 actions:
-  - name: "Rapier"
-    desc: "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
-  - name: "Gust of Charm (1/Day)"
-    desc: "Casts charm person (spell save DC 13) disguised as a polite toast or a brief breeze."
+- name: "Rapier"
+  desc: "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+```
+
 
 ## 📜 Overview
 
@@ -91,11 +64,20 @@ Xxx - heligt svek/Stal deras "största ögonblick" (tog äran)/Band dem till en 
 >Enduring Grimoire is just a book.
 >Crystals is just glas
 >
+>1. När vi börjar spela är det knappt 1 timme sedan Numniis lämna dig, en välbekant en assistent du i ca ett år nu har känt, stilig, välklädd och mycket trevlig medelårs genasi.  
+>     Han har lyckats med något ingen annan har gjort, efter många månaders slit, inte nog med att han har fixat en Enduring Grimoire (+2) spellbook till dig som kosta halva din förmögenhet, så fick du även köpa några kristaller som du inte riktigt än har räknat ut vad dom gör (2 blåa, 1 rosa och 1 orange), men de skulle hjälpa dig med ditt mål, hjälpa dig med din magi. Han berätta för dig att dom är oerhört ovanliga och får folk syn på dom så kan det komma oönskade överraskningar, de är eftertraktade, dom var dyra, men han lova att dom var hederligt införskaffade.
+>
 >## Curse
 >The dead dog, aint a dog and aint his, and aint called Edda, thats the witch.
 >He was just after the magic color.
 >
->## Bet
+>Med lågmäld röst och en sorgsen blick bad en man, en genasi, dig hämta hem sin döda hund, så att den, Edda, skulle få en värdig begravning. Du bar hem kroppen och lämnade över den till honom.  
+> Efter det har inget varit sig likt,  
+> ​Fåglar hetsar, hästar skyggar, katter fräser och vilda djur ser dig som byte.  
+> Mannen är borta med sitt tack, och du står kvar med skammen, värken och en förbannelse över dig.  
+> Det är inte bara djuren som gnager, utan även en tanke, var det äns hans hund eller ville han bara åt det, som du nu i efterhand tänker på, mycket fina halsbandet hunden hade på sig.
+>
+>## Betrayal
 >För ett tag sen precis utanför stan, var där en Twig Blight som en häxa, vid namn Edda har skapat, härja runder, den hade dödat mycket boskap och skadat flertalet människor. Du av en ren händelse var en av dom som skulle stoppa den. En genialisk plan! Inte döda, men att fånga den i en annan kropp, ni tillkallade Gaganesis, Silvergroves bästa magiker, att göra ett halsband som förvandlar bäraren till en hund.
 > Många försökte, men bara du lyckades. 
 >
