@@ -36,14 +36,14 @@ actions:
 ## 📖 Lore
 
 >[!gm] 
->## Assistent
+>## Assistent (Göran)
 >Enduring Grimoire is just a book.
 >Crystals is just glas
 >
 >När vi börjar spela är det knappt 1 timme sedan Albus lämna dig, en välbekant en assistent du i ca ett år nu har känt, stilig, välklädd och mycket trevlig medelårs genasi.  
 >Han har lyckats med något ingen annan har gjort, efter många månaders slit, inte nog med att han har fixat en Enduring Grimoire (+2) spellbook till dig som kosta halva din förmögenhet, så fick du även köpa några kristaller som du inte riktigt än har räknat ut vad dom gör (2 blåa, 1 rosa och 1 orange), men de skulle hjälpa dig med ditt mål, hjälpa dig med din magi. Han berätta för dig att dom är oerhört ovanliga och får folk syn på dom så kan det komma oönskade överraskningar, de är eftertraktade, dom var dyra, men han lova att dom var hederligt införskaffade.
 >
->## Curse
+>## Curse (Alicia)
 >The dead dog, aint a dog and aint his, and aint called Edda, thats the witch.
 >He was just after the magic color.
 >
