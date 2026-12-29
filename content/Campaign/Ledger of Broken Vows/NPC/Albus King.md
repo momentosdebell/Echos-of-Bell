@@ -1,23 +1,11 @@
 ---
-Updated: 2026-12-29
+publish: true
 title: Albus King
-Img:
-Race:
-  - Genasi (Air)
-Birth: 1479
-Death: ""
-Age: Alive, 43y/o
-Gender: Male
-Orientation: Straight
-Class:
-Occupation:
-  - Assistent
-Residence: "[[Silvergrove City]]"
-Relationship Score: 0
-draft: false
-publish: "true"
+created: 2026-12-29T10:09:21.263Z
+modified: 2026-12-29T14:10:57.407Z
 ---
-![[Albus King.jpeg]]
+
+![[Campaign/Ledger of Broken Vows/IMG/Albus King.jpeg]]
 ```statblock
 name: "Albus King"
 size: Medium
