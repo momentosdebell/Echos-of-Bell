@@ -278,13 +278,14 @@
         "2026-12-27": 1,
         "2026-12-29": 1
       },
-      "activeSeconds": 1080,
+      "activeSeconds": 1260,
       "activeDaily": {
         "2026-12-17": 150,
         "2026-12-18": 15,
         "2026-12-19": 15,
         "2026-12-20": 390,
-        "2026-12-27": 510
+        "2026-12-27": 510,
+        "2026-12-29": 180
       }
     },
     "Campaign/Ledger of Broken Vows/NPC/Weeping Angel.md": {
@@ -1724,6 +1725,19 @@
       "activeDaily": {
         "2026-12-21": 210
       }
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Numniis King.md": {
+      "total": 1,
+      "first": "2026-12-29T10:13:42.732Z",
+      "last": "2026-12-29T10:13:42.732Z",
+      "ctime": 1798538961263,
+      "daily": {
+        "2026-12-29": 1
+      },
+      "activeSeconds": 120,
+      "activeDaily": {
+        "2026-12-29": 120
+      }
     }
   },
   "pending": {
@@ -2390,6 +2404,22 @@
         }
       },
       "removedAt": 1797880678279
+    },
+    "Campaign/Ledger of Broken Vows/NPC/Jane Davenport.md": {
+      "entry": {
+        "total": 1,
+        "first": "2026-12-29T10:14:45.681Z",
+        "last": "2026-12-29T10:14:45.681Z",
+        "ctime": 1798539284711,
+        "daily": {
+          "2026-12-29": 1
+        },
+        "activeSeconds": 30,
+        "activeDaily": {
+          "2026-12-29": 30
+        }
+      },
+      "removedAt": 1798539351624
     }
   }
 }
