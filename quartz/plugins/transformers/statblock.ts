@@ -1,6 +1,6 @@
 ﻿import { QuartzTransformerPlugin } from "../types"
 import { visit } from "unist-util-visit"
-import yaml from "js-yaml"
+import * as yaml from "js-yaml"
 
 interface StatblockEntry {
   name: string
