@@ -294,13 +294,13 @@ article h2::before, .content-text h2::before {
 .callout[data-callout="gm"] {
   display: none;
 }
-/* Maximalt kompakt SCSS-statblock (mobil + desktop) */
+/* Något större, vänsterställd SCSS-statblock (mobil + desktop) */
 div:has(> code[data-language="statblock"]),
 pre:has(> code[data-language="statblock"]) {
   position: relative !important;
   width: 100% !important;
-  max-width: 420px !important;
-  margin: 0.5rem auto !important;
+  max-width: 520px !important;
+  margin: 0.65rem auto 0.65rem 0 !important;
   background: #fbf1da !important;
   color: #6b1d14 !important;
   border-top: 3px solid #c98a1e !important;
@@ -308,7 +308,7 @@ pre:has(> code[data-language="statblock"]) {
   border-left: 1px solid #9e6b2b !important;
   border-right: 1px solid #9e6b2b !important;
   border-radius: 2px !important;
-  padding: 0.45rem 0.65rem !important;
+  padding: 0.6rem 0.85rem !important;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
   box-sizing: border-box !important;
   overflow: hidden !important;
@@ -322,7 +322,7 @@ pre:has(> code[data-language="statblock"]) {
     background: transparent !important;
     color: #6b1d14 !important;
     font-family: Georgia, "Times New Roman", serif !important;
-    font-size: 0 !important; // sväljer \n-textnoder mellan raderna
+    font-size: 0 !important;
     line-height: 0 !important;
     white-space: normal !important;
     word-break: normal !important;
@@ -340,8 +340,8 @@ pre:has(> code[data-language="statblock"]) {
       border: none !important;
       border-image: none !important;
       background: transparent !important;
-      font-size: 0.78rem !important;
-      line-height: 1.08 !important;
+      font-size: 0.9rem !important;
+      line-height: 1.12 !important;
 
       &::before,
       &::after {
@@ -360,18 +360,18 @@ pre:has(> code[data-language="statblock"]) {
       &:nth-child(1) {
         font-variant: small-caps !important;
         text-transform: uppercase !important;
-        font-size: 1.12rem !important;
+        font-size: 1.32rem !important;
         font-weight: 700 !important;
-        line-height: 1.02 !important;
-        margin-bottom: 0.05rem !important;
+        line-height: 1.06 !important;
+        margin-bottom: 0.08rem !important;
       }
 
       &:nth-child(2),
       &:nth-child(3),
       &:nth-child(4) {
         font-style: italic !important;
-        font-size: 0.74rem !important;
-        line-height: 1.04 !important;
+        font-size: 0.85rem !important;
+        line-height: 1.08 !important;
         color: #7a291a !important;
       }
 
@@ -385,8 +385,8 @@ pre:has(> code[data-language="statblock"]) {
       &:nth-child(9) {
         border-top: 1.5px solid #7d2214 !important;
         border-bottom: 1.5px solid #7d2214 !important;
-        margin: 0.1rem 0 !important;
-        padding: 0.06rem 0 !important;
+        margin: 0.14rem 0 !important;
+        padding: 0.09rem 0 !important;
         font-weight: 700 !important;
       }
 
@@ -405,26 +405,26 @@ pre:has(> code[data-language="statblock"]) {
       &:nth-child(18) {
         font-weight: 700 !important;
         font-style: italic !important;
-        margin-top: 0.06rem !important;
+        margin-top: 0.08rem !important;
       }
 
       &:nth-child(15),
       &:nth-child(17),
       &:nth-child(19) {
-        padding-left: 0.25rem !important;
+        padding-left: 0.32rem !important;
       }
 
       &:nth-child(20) {
         font-variant: small-caps !important;
         text-transform: uppercase !important;
-        font-size: 0.9rem !important;
+        font-size: 1.05rem !important;
         font-weight: 700 !important;
-        line-height: 1.04 !important;
+        line-height: 1.08 !important;
         border-top: 1.5px solid #7d2214 !important;
         border-bottom: 1px solid #7d2214 !important;
-        margin-top: 0.12rem !important;
-        margin-bottom: 0.04rem !important;
-        padding-top: 0.06rem !important;
+        margin-top: 0.16rem !important;
+        margin-bottom: 0.06rem !important;
+        padding-top: 0.08rem !important;
       }
 
       &:nth-child(21) {
@@ -433,22 +433,22 @@ pre:has(> code[data-language="statblock"]) {
       }
 
       &:nth-child(22) {
-        padding-left: 0.25rem !important;
+        padding-left: 0.32rem !important;
       }
     }
   }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 560px) {
   div:has(> code[data-language="statblock"]),
   pre:has(> code[data-language="statblock"]) {
     max-width: 100% !important;
-    margin: 0.35rem 0 !important;
-    padding: 0.38rem 0.5rem !important;
+    margin: 0.45rem 0 !important;
+    padding: 0.48rem 0.65rem !important;
   }
 
   code[data-language="statblock"] > span[data-line] {
-    font-size: 0.72rem !important;
-    line-height: 1.05 !important;
+    font-size: 0.82rem !important;
+    line-height: 1.1 !important;
   }
 }
