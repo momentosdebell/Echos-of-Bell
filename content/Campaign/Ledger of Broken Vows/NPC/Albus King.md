@@ -9,14 +9,13 @@ Age: Alive, 43y/o
 Gender: Male
 Orientation: Straight
 Class:
-Occupation: Town Guard
-Spy:
-Residence:
+Occupation:
+  - Assistent
+Residence: "[[Silvergrove City]]"
 Relationship Score: 0
-Session:
-draft: true
+draft: false
 ---
-
+![[Albus King.jpeg]]
 ```statblock
 name: "Albus King"
 size: Medium
@@ -47,25 +46,13 @@ actions:
 
 ## 📖 Lore
 
->[!gm] ## 🎯 Quests
->**A Guarded Meeting:** Stand watch from across the plaza while I speak with an informant at dusk. _Reward:_ Whatever gossip or lead the informant shares with me.
-
-En NPC ala har koppling till. 
-De får inte reda på sanningen själv. 
-
-**Göran** - Blev lurad på sina förmögenhet. Köpte magiska kristaller som skulle låsa upp magi på ett helt nytt sätt, som ingen för skådat. Till det en unik spell book (Enduring Grimoire, fake). 
-
-Xxx - Dödat någon
-
-Xxx - heligt svek/Stal deras "största ögonblick" (tog äran)/Band dem till en förbannelse (cursed item, typ trasigt sköld/svärd/kläder eller djur hattar dig! Attackerar dig)
-
 >[!gm] 
 >## Assistent
 >Enduring Grimoire is just a book.
 >Crystals is just glas
 >
->1. När vi börjar spela är det knappt 1 timme sedan Numniis lämna dig, en välbekant en assistent du i ca ett år nu har känt, stilig, välklädd och mycket trevlig medelårs genasi.  
->     Han har lyckats med något ingen annan har gjort, efter många månaders slit, inte nog med att han har fixat en Enduring Grimoire (+2) spellbook till dig som kosta halva din förmögenhet, så fick du även köpa några kristaller som du inte riktigt än har räknat ut vad dom gör (2 blåa, 1 rosa och 1 orange), men de skulle hjälpa dig med ditt mål, hjälpa dig med din magi. Han berätta för dig att dom är oerhört ovanliga och får folk syn på dom så kan det komma oönskade överraskningar, de är eftertraktade, dom var dyra, men han lova att dom var hederligt införskaffade.
+>När vi börjar spela är det knappt 1 timme sedan Albus lämna dig, en välbekant en assistent du i ca ett år nu har känt, stilig, välklädd och mycket trevlig medelårs genasi.  
+>Han har lyckats med något ingen annan har gjort, efter många månaders slit, inte nog med att han har fixat en Enduring Grimoire (+2) spellbook till dig som kosta halva din förmögenhet, så fick du även köpa några kristaller som du inte riktigt än har räknat ut vad dom gör (2 blåa, 1 rosa och 1 orange), men de skulle hjälpa dig med ditt mål, hjälpa dig med din magi. Han berätta för dig att dom är oerhört ovanliga och får folk syn på dom så kan det komma oönskade överraskningar, de är eftertraktade, dom var dyra, men han lova att dom var hederligt införskaffade.
 >
 >## Curse
 >The dead dog, aint a dog and aint his, and aint called Edda, thats the witch.
@@ -85,7 +72,7 @@ Xxx - heligt svek/Stal deras "största ögonblick" (tog äran)/Band dem till en 
 >
 > Tur nog, eller rättare sagt oturligt nog kom en annan medborgare förbi just då, såg alltihop, springer fram till dig och lovar om att hämta hjälp. 
 > Du väntar i timmar, då du inte kunde gå pga skadorna så fick du även sova i skogen, en rening och kall natt. Med mycket möda kom du tillslut in till stan igen.
-> Inte nog med att du inte fick hjälp, utan allt ditt slit allt du offra, all ära och belöning låg nu i händerna som firades ljudligt i Numniis, The True King, en vit hyad person, just den människa som lova dig hjälp.
+> Inte nog med att du inte fick hjälp, utan allt ditt slit allt du offra, all ära och belöning låg nu i händerna som firades ljudligt i Albus, The True King, en vit hyad person, just den människa som lova dig hjälp.
 
 
 
