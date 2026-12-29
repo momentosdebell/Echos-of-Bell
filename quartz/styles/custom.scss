@@ -294,3 +294,91 @@ article h2::before, .content-text h2::before {
 .callout[data-callout="gm"] {
   display: none;
 }
+.fantasy-statblock {
+  background: #fdf1dc;
+  color: #1f1f1f;
+  font-family: "Noto Sans", "Segoe UI", sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  max-width: 520px;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+  .sb-bar {
+    height: 5px;
+    background: #e69a28;
+    border: 1px solid #000;
+  }
+
+  .sb-content {
+    padding: 0.85rem 1rem 1rem 1rem;
+  }
+
+  .sb-name {
+    font-family: "Libre Baskerville", "Georgia", serif;
+    font-variant: small-caps;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #58180d;
+    margin: 0 0 0.15rem 0;
+    letter-spacing: 0.03em;
+  }
+
+  .sb-subtitle {
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .sb-divider {
+    border: none;
+    height: 3px;
+    background: linear-gradient(to right, #922610, rgba(146, 38, 16, 0));
+    margin: 0.65rem 0;
+  }
+
+  .sb-props {
+    color: #58180d;
+    strong {
+      color: #58180d;
+    }
+  }
+
+  .sb-cr-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .sb-abilities {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    text-align: center;
+    color: #58180d;
+    padding: 0.25rem 0;
+
+    .sb-ab-name {
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .sb-ab-val {
+      font-size: 0.85rem;
+    }
+  }
+
+  .sb-section-title {
+    font-family: "Libre Baskerville", "Georgia", serif;
+    font-variant: small-caps;
+    font-size: 1.25rem;
+    color: #58180d;
+    border-bottom: 1px solid #922610;
+    margin: 0.75rem 0 0.4rem 0;
+    padding-bottom: 0.1rem;
+  }
+
+  .sb-entry {
+    margin: 0.35rem 0;
+    color: #1f1f1f;
+  }
+}

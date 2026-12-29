@@ -241,11 +241,12 @@
         "2026-12-19": 2,
         "2026-12-29": 1
       },
-      "activeSeconds": 210,
+      "activeSeconds": 480,
       "activeDaily": {
         "2026-12-17": 30,
         "2026-12-18": 15,
-        "2026-12-19": 165
+        "2026-12-19": 165,
+        "2026-12-29": 270
       }
     },
     "Campaign/Ledger of Broken Vows/NPC/Scarlett Buckley.md": {
@@ -1729,16 +1730,16 @@
       }
     },
     "Campaign/Ledger of Broken Vows/NPC/Albus King.md": {
-      "total": 2,
+      "total": 3,
       "first": "2026-12-29T10:13:42.732Z",
-      "last": "2026-12-29T11:15:04.609Z",
+      "last": "2026-12-29T11:22:48.930Z",
       "ctime": 1798538961263,
       "daily": {
-        "2026-12-29": 2
+        "2026-12-29": 3
       },
-      "activeSeconds": 1395,
+      "activeSeconds": 1785,
       "activeDaily": {
-        "2026-12-29": 1395
+        "2026-12-29": 1785
       }
     },
     "Campaign/Ledger of Broken Vows/Players/Untitled.md": {

@@ -12,7 +12,7 @@ Occupation:
 Residence:
 Relationship Score: 0
 Session:
-draft: false
+draft: true
 Birth: 1488
 ---
 

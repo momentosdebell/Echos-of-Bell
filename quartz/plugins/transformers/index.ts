@@ -43,3 +43,4 @@ function calculateAge(
 
   return `${currentYear - birth} y/o`
 }
+export { FantasyStatblock } from "./statblock"
