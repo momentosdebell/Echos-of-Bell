@@ -370,21 +370,23 @@
       }
     },
     "Campaign/Ledger of Broken Vows/NPC/Bartholomew Appleby.md": {
-      "total": 6,
+      "total": 7,
       "first": "2026-12-17T18:00:42.489Z",
-      "last": "2026-12-25T15:05:20.986Z",
+      "last": "2026-12-29T12:18:11.474Z",
       "ctime": 1797530441919,
       "daily": {
         "2026-12-17": 2,
         "2026-12-18": 1,
         "2026-12-19": 2,
-        "2026-12-25": 1
+        "2026-12-25": 1,
+        "2026-12-29": 1
       },
-      "activeSeconds": 195,
+      "activeSeconds": 210,
       "activeDaily": {
         "2026-12-17": 30,
         "2026-12-18": 15,
-        "2026-12-19": 150
+        "2026-12-19": 150,
+        "2026-12-29": 15
       }
     },
     "private/Templates/Town.md": {
@@ -1755,17 +1757,17 @@
         "2026-12-29": 15
       }
     },
-    "Campaign/Ledger of Broken Vows/NPC/Albus King.md": {
-      "total": 3,
+    "Campaign/Ledger of Broken Vows/NPC/Albus Kings.md": {
+      "total": 4,
       "first": "2026-12-29T10:13:42.732Z",
-      "last": "2026-12-29T11:22:48.930Z",
+      "last": "2026-12-29T12:18:24.456Z",
       "ctime": 1798538961263,
       "daily": {
-        "2026-12-29": 3
+        "2026-12-29": 4
       },
-      "activeSeconds": 2835,
+      "activeSeconds": 3375,
       "activeDaily": {
-        "2026-12-29": 2835
+        "2026-12-29": 3375
       }
     }
   },

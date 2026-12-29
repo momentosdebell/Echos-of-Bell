@@ -1,7 +1,5 @@
 import fs from "fs"
 import path from "path"
-import { QuartzTransformerPlugin } from "../types"
-export { FantasyStatblock } from "./statblock"
 
 const PEOPLE_PATH = "Family/People/"
 const SETTINGS_PATH = "World/Settings.md"
