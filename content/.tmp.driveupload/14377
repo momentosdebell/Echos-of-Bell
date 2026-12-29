@@ -1263,14 +1263,15 @@
       "activeDaily": {}
     },
     "Campaign/Ledger of Broken Vows/NPC/Abraham Piper.md": {
-      "total": 6,
+      "total": 7,
       "first": "2026-12-18T18:39:58.015Z",
-      "last": "2026-12-25T15:05:44.681Z",
+      "last": "2026-12-29T11:19:32.100Z",
       "ctime": 1797619197537,
       "daily": {
         "2026-12-18": 3,
         "2026-12-19": 2,
-        "2026-12-25": 1
+        "2026-12-25": 1,
+        "2026-12-29": 1
       },
       "activeSeconds": 390,
       "activeDaily": {
@@ -1734,9 +1735,9 @@
       "daily": {
         "2026-12-29": 2
       },
-      "activeSeconds": 1230,
+      "activeSeconds": 1275,
       "activeDaily": {
-        "2026-12-29": 1230
+        "2026-12-29": 1275
       }
     },
     "Campaign/Ledger of Broken Vows/Players/Untitled.md": {
@@ -1747,9 +1748,9 @@
       "daily": {
         "2026-12-29": 1
       },
-      "activeSeconds": 75,
+      "activeSeconds": 105,
       "activeDaily": {
-        "2026-12-29": 75
+        "2026-12-29": 105
       }
     },
     "Campaign/Ledger of Broken Vows/IMG/Albus King.jpeg": {

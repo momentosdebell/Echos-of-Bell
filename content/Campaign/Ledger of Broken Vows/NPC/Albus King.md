@@ -2,7 +2,8 @@
 Updated: 2026-12-29
 title: Albus King
 Img:
-Race: Halfling
+Race:
+  - Genasi (Air)
 Birth: 1479
 Death: ""
 Age: Alive, 43y/o

@@ -2,7 +2,8 @@
 Updated: 2026-12-29
 title: Albus King
 Img:
-Race: Halfling
+Race:
+  - Genasi (Air)
 Birth: 1479
 Death: ""
 Age: Alive, 43y/o
@@ -72,4 +73,7 @@ actions:
 >
 > Tur nog, eller rättare sagt oturligt nog kom en annan medborgare förbi just då, såg alltihop, springer fram till dig och lovar om att hämta hjälp. 
 > Du väntar i timmar, då du inte kunde gå pga skadorna så fick du även sova i skogen, en rening och kall natt. Med mycket möda kom du tillslut in till stan igen.
-> Inte nog med att du inte fick hjälp, utan allt ditt slit allt du offra, all ära och belöning låg nu i händerna som firades ljudligt i Albus, The True King, en vit hyad person, just den människa som 
+> Inte nog med att du inte fick hjälp, utan allt ditt slit allt du offra, all ära och belöning låg nu i händerna som firades ljudligt i Albus, The True King, en vit hyad person, just den människa som lova dig hjälp.
+
+
+

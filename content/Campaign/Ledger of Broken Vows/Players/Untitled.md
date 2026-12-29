@@ -3,9 +3,9 @@ Updated: 2026-08-28
 title:
 Img:
 Player: Göran
-Gender:
+Gender: Male
 Race:
-Class:
+Class: Wizard
 Age:
 Occupation:
 Residence:
