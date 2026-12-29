@@ -53,7 +53,7 @@ actions:
 > Mannen är borta med sitt tack, och du står kvar med skammen, värken och en förbannelse över dig.  
 > Det är inte bara djuren som gnager, utan även en tanke, var det äns hans hund eller ville han bara åt det, som du nu i efterhand tänker på, mycket fina halsbandet hunden hade på sig.
 >
->## Betrayal
+>## Betrayal (Sandra)
 >För ett tag sen precis utanför stan, var där en Twig Blight som en häxa, vid namn Edda har skapat, härja runder, den hade dödat mycket boskap och skadat flertalet människor. Du av en ren händelse var en av dom som skulle stoppa den. En genialisk plan! Inte döda, men att fånga den i en annan kropp, ni tillkallade Gaganesis, Silvergroves bästa magiker, att göra ett halsband som förvandlar bäraren till en hund.
 > Många försökte, men bara du lyckades. 
 >
