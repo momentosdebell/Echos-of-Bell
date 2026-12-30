@@ -10,7 +10,6 @@ Cityzens:
   - Goliath 
   - Dwarf
   - Firbolgs
-  - Air Genasi
   - Owlin
 draft: false
 ---
