@@ -10,7 +10,7 @@ Gender: Male
 Orientation: Asexual
 Class:
 Occupation:
-  - Transporter
+  - "[[Red Clever Whip]]"
 Spy:
 Residence:
 Relationship Score: 0

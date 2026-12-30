@@ -1,10 +1,11 @@
 ---
 Updated: 2026-12-21
 title: Red Clever Whip
-Location:
+Location: "[[Silvergrove City]]"
 Type: Store
 Vibe: Lit, Frantic, Old
-Custodian: "[[Marigold Proctor]]"
+Custodian:
+  - "[[Nimel]]"
 Population: Sparse
 Cityzens:
 Economy: Modest
