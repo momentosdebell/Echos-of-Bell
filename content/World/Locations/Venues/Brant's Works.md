@@ -2,7 +2,7 @@
 Updated: 2026-12-31
 title: Silver Creaky Brush-Pen
 Location:
-Type: Store
+Type: Stonemaser
 Vibe:
   - Old, Unpredictable, Messy
 Custodian: "[[Isyn]]"
