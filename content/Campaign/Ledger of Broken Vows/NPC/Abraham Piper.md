@@ -10,7 +10,6 @@ Gender: Male
 Orientation: Bisexual
 Occupation:
   - "[[Central Shields|Central Shield Officer]]"
-Spy: "[[Darkane]]"
 Residence: "[[Silvergrove City]]"
 Relationship Score: 0
 draft: true
