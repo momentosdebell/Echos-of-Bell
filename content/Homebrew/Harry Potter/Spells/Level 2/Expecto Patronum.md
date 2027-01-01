@@ -15,3 +15,4 @@ Higher Levels: When you cast this spell using a spell slot of 3rd level or highe
 Effect:
   - You summon a silvery, animalistic guardian spirit into an unoccupied space you can see within 30 feet. The spirit sheds bright light in a 15-foot radius and dim light for an additional 15 feet. For the duration, you can use a bonus action to move the spirit up to 30 feet and emit a burst of radiant energy. Every Fiend and Undead within 5 feet of the spirit must make a Wisdom saving throw, taking 2d4 Radiant damage on a failure or half as much on a success. In addition, choose 1 Undead within 5 feet of the spirit (plus any extra targets from upcasting); it must make a Wisdom saving throw, being pushed 15 feet away from the spirit on a failure, or not pushed on a success. Creatures that are neither Fiends nor Undead take no damage and aren't pushed.
 ---
+https://www.dndbeyond.com/spells/3475907-expecto-patronum
